@@ -152,13 +152,18 @@ Two tiers, same resource model, honestly labelled in every output:
    against docs.coingecko.com on 2026-12-11. Straight about the state of it:
    we did not hold a CoinGecko key while building. The hackathon Analyst
    access form was submitted on 2026-12-11 and the Analyst key arrived the
-   same day (valid to 2026-12-31); the keyed path is code-correct per the
-   docs and shares the parser live-tested below. A live smoke test of the
-   keyed path (ping + one real token fetch, source label switching to
-   "CoinGecko API onchain (analyst plan)") is run before submission and
-   this paragraph is updated with its date and result — until that update
-   lands, treat the keyed path as not yet exercised live. The demo and
-   validation below are the public tier, labelled as such.
+   same day (valid to 2026-12-31). The keyed path was then smoke-tested
+   live on 2026-12-11 14:47 WIB (07:47 UTC): `GET /api/v3/ping` on
+   `pro-api.coingecko.com` returned 200, and one real token fetch (BONK)
+   came back under the source label "CoinGecko API onchain (analyst
+   plan)" — price $0.0000018392, FDV/market cap $161,835,868, token-side
+   total reserve $1,301,665, 24h volume $407,997, CoinGecko coin id
+   `bonk`, 20 pools on the first page (deepest Bonk/USDC, $186,447), 90
+   daily OHLCV candles, and 7,975 buys / 8,708 sells in 24h. The honest
+   warnings stayed: this tier did not return a holder count, and pools
+   are the first page only. That is one ping plus one token, not a
+   re-validation — the demo and validation below remain the public tier,
+   labelled as such.
 2. **No key** → the GeckoTerminal public API
    (`https://api.geckoterminal.com/api/v2`), CoinGecko's onchain dataset,
    labelled everywhere as *"GeckoTerminal (CoinGecko onchain data, public

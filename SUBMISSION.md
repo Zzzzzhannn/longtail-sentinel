@@ -71,11 +71,15 @@ seize this token, and can you actually get out?
   Keyed Analyst path included; public GeckoTerminal tier honestly labelled.
   Straight about the key: the hackathon Analyst access form was submitted on
   2026-12-11 and the Analyst key arrived the same day (valid to 2026-12-31).
-  The keyed path is built to CoinGecko's documented hosts, headers and paths
-  and shares the parser tested on the public tier; a live smoke test of the
-  keyed path is run before submission and the README records its date and
-  result. Everything shown in the demo and validation is the public tier,
-  labelled as such.
+  The keyed path was smoke-tested live on 2026-12-11 14:47 WIB (07:47 UTC):
+  ping on `pro-api.coingecko.com` returned 200, and a real BONK fetch came
+  back labelled "CoinGecko API onchain (analyst plan)" — price
+  $0.0000018392, FDV/market cap $161,835,868, token-side total reserve
+  $1,301,665, 24h volume $407,997, 20 first-page pools (deepest Bonk/USDC,
+  $186,447), 90 daily OHLCV candles, 7,975 buys / 8,708 sells in 24h, with
+  the holder count honestly left null because this tier did not return it.
+  One ping plus one token, not a re-validation: everything shown in the demo
+  and validation is still the public tier, labelled as such.
 - **Meaningful Solana use:** mint/freeze authorities, Token-2022 extension
   state (including present-but-null transfer hooks), largest accounts, raw
   TLV parsing fallback — read-only JSON-RPC.
