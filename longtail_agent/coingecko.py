@@ -11,10 +11,11 @@ Two tiers, same resource model, honestly labelled in ``sources``:
    Endpoints: /networks/solana/tokens/{address},
    /networks/solana/tokens/{address}/pools,
    /networks/solana/pools/{pool}/ohlcv/day.
-   NOTE: we did not have a CoinGecko key while building this, so this path
-   is code-correct per the docs and shares the parser that is live-tested
-   against GeckoTerminal (the same onchain dataset and JSON:API shape),
-   but it has NOT been exercised live against api.coingecko.com yet.
+   NOTE: we did not have a CoinGecko key while building this; the hackathon
+   Analyst key arrived 2026-12-11. This path is code-correct per the docs
+   and shares the parser live-tested against GeckoTerminal (the same
+   onchain dataset and JSON:API shape); see README for the keyed-path
+   live smoke-test status.
 2. No key -> GeckoTerminal public API (CoinGecko's onchain dataset),
    https://api.geckoterminal.com/api/v2, live-tested.
 

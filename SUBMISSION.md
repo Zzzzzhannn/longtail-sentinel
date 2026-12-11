@@ -1,9 +1,8 @@
 # Superteam submission — LongTail Sentinel
 
-> The repo and video links below are filled in at submission time. Every
-> figure here traces to `validation/results.json`, the recorded snapshots, or
-> the recorded demo payloads; the CoinGecko key status is stated as it stood
-> on 2026-12-11 and will be updated if the key lands before submission.
+> Every figure here traces to `validation/results.json`, the recorded
+> snapshots, or the recorded demo payloads; the CoinGecko key status is
+> stated as it stood on 2026-12-11.
 
 **Title:** LongTail Sentinel — a due-diligence agent for Solana long-tail tokens
 
@@ -14,8 +13,8 @@ an agent that keeps watching between visits.
 
 **Track:** AI Agents (CoinGecko × Superteam Long Tail)
 
-**Repo:** <public GitHub URL — to add>
-**Demo video (≤3 min):** <video URL — to add>
+**Repo:** https://github.com/Zzzzzhannn/longtail-sentinel
+**Demo video (≤3 min):** https://youtu.be/xi_ZPziESes
 
 ## Description
 
@@ -71,11 +70,12 @@ seize this token, and can you actually get out?
   wash signals and reserve semantics handled per CoinGecko's own definitions.
   Keyed Analyst path included; public GeckoTerminal tier honestly labelled.
   Straight about the key: the hackathon Analyst access form was submitted on
-  2026-12-11 and the key had not arrived when this was written, so the keyed
-  path is built to CoinGecko's documented hosts, headers and paths and shares
-  the parser tested on the public tier, but has not yet been smoke-tested live
-  against api.coingecko.com. Everything shown in the demo and validation is
-  the public tier, labelled as such.
+  2026-12-11 and the Analyst key arrived the same day (valid to 2026-12-31).
+  The keyed path is built to CoinGecko's documented hosts, headers and paths
+  and shares the parser tested on the public tier; a live smoke test of the
+  keyed path is run before submission and the README records its date and
+  result. Everything shown in the demo and validation is the public tier,
+  labelled as such.
 - **Meaningful Solana use:** mint/freeze authorities, Token-2022 extension
   state (including present-but-null transfer hooks), largest accounts, raw
   TLV parsing fallback — read-only JSON-RPC.

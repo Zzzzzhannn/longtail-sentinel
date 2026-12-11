@@ -151,12 +151,14 @@ Two tiers, same resource model, honestly labelled in every output:
    (`COINGECKO_API_PLAN=analyst`). Hosts, headers and paths were verified
    against docs.coingecko.com on 2026-12-11. Straight about the state of it:
    we did not hold a CoinGecko key while building. The hackathon Analyst
-   access form was submitted on 2026-12-11; as of this writing the key has
-   not arrived yet (the form says it is emailed within one business day if
-   approved), so this path is code-correct per the docs and shares the parser
-   live-tested below, but it has **not yet been exercised live** against
-   api.coingecko.com. That smoke test is first on the list when the Analyst
-   key lands, and this paragraph will be updated with its date and result.
+   access form was submitted on 2026-12-11 and the Analyst key arrived the
+   same day (valid to 2026-12-31); the keyed path is code-correct per the
+   docs and shares the parser live-tested below. A live smoke test of the
+   keyed path (ping + one real token fetch, source label switching to
+   "CoinGecko API onchain (analyst plan)") is run before submission and
+   this paragraph is updated with its date and result — until that update
+   lands, treat the keyed path as not yet exercised live. The demo and
+   validation below are the public tier, labelled as such.
 2. **No key** → the GeckoTerminal public API
    (`https://api.geckoterminal.com/api/v2`), CoinGecko's onchain dataset,
    labelled everywhere as *"GeckoTerminal (CoinGecko onchain data, public
