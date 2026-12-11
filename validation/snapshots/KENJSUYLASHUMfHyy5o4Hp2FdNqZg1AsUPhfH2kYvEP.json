@@ -1,0 +1,412 @@
+{
+ "address": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
+  "symbol": "GRIFFAIN",
+  "name": "test griffain.com",
+  "label": "surviving",
+  "objective_label": "surviving",
+  "tags": [],
+  "label_reason": "earliest returned pool 768d old (>= 90d); liquidity $879,460.30, 24h volume $82,990.87; surviving: liquidity >= $100,000 and volume >= $25,000",
+  "pool_created_at": "2024-11-03T00:26:56Z",
+  "age_days_at_collection": 768,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 879460.2990943968,
+  "volume_24h_at_collection": 82990.8728509679,
+  "price_usd": 0.00822381729,
+  "fdv_usd": 8222533.60041355,
+  "collected_at": "2026-12-11T04:32:27Z",
+  "discovery": [
+   "search 'ai' p4",
+   "search 'agent' p2"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP + /pools; discovered via search 'ai' p4, search 'agent' p2"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
+    "fetched_at": "2026-12-11T04:32:27Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:32:30Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:45:36Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
+  "network": "solana",
+  "name": "test griffain.com",
+  "symbol": "GRIFFAIN",
+  "price_usd": 0.00822381729,
+  "fdv_usd": 8222533.60041355,
+  "market_cap_usd": 8222533.60041355,
+  "total_reserve_usd": 879460.2990943968,
+  "volume_24h_usd": 82990.8728509679,
+  "price_change_pct": {
+   "m5": -0.23,
+   "h1": 0.28,
+   "h6": 0.28,
+   "h24": -2.59
+  },
+  "transactions_24h": {
+   "buys": 968,
+   "sells": 1158,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g",
+    "dex": "raydium",
+    "name": "GRIFFAIN / SOL",
+    "reserve_usd": 1093244.3986,
+    "volume_24h_usd": 82862.982292556,
+    "created_at": "2024-11-03T00:26:56Z",
+    "price_change_24h_pct": -2.59,
+    "transactions_24h": {
+     "buys": 878,
+     "sells": 1106,
+     "buyers": 38,
+     "sellers": 54
+    }
+   },
+   {
+    "address": "A2oqgFvKwjGm4KX8626Dzvsj11sij8iKkbr2UwuoxrQc",
+    "dex": "meteora",
+    "name": "GRIFFAIN / swarms",
+    "reserve_usd": 106557.544,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-18T16:06:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9vaJAiGh3a2Ne812b36BDYC7VNBTgzKP5oeDXd6GKRCc",
+    "dex": "meteora",
+    "name": "GRIFFAIN / swarms",
+    "reserve_usd": 104028.2356,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-14T16:06:59Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "2GhadgBf4dGxYEAmAvpd5ng3Po7dhbz7EeJRDmmp3EUy",
+    "dex": "meteora",
+    "name": "GRIFFAIN / swarms",
+    "reserve_usd": 97384.2401,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-15T16:04:40Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "FtxNePBGK5jD18KJ6qSgPfkpmmjo7KhMpxG2xXSq3AtB",
+    "dex": "meteora",
+    "name": "GRIFFAIN / USDC",
+    "reserve_usd": 69633.2334,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-01T14:44:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "AirHNnDbaegWTDLWAjbC4ZUF4vsiPVpav8fd16jtvNw",
+    "dex": "meteora",
+    "name": "GRIFFAIN / M3M3",
+    "reserve_usd": 59432.8889,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-21T06:22:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "Ec3M7A3mtDGNHjdWRK7sE3Cpc8o1RxsgXdrdLGStpRhE",
+    "dex": "meteora",
+    "name": "LMT / GRIFFAIN",
+    "reserve_usd": 43936.2236,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-01-22T03:03:33Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "F91hwC7h8ou9K7dBTQAUdHSG8H5LtaZRMaDRZxSBQyuP",
+    "dex": "meteora",
+    "name": "GRIFFAIN / $URO",
+    "reserve_usd": 32473.355,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-18T22:41:56Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "6E5fUuhik28XN1CcsLSeXfSZyqoBa7Lqd3EtrcSsL7DK",
+    "dex": "meteora",
+    "name": "GRIFFAIN / swarms",
+    "reserve_usd": 32238.0033,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-03-15T17:41:29Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5rgr5p8rQwDKxVXjbMK4Sr7uLvHWsuagxnszpYLuStsq",
+    "dex": "meteora",
+    "name": "GRIFFAIN / koto",
+    "reserve_usd": 30315.1022,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-03-19T19:00:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5RkC6E2muEbAjpmxYUsEUYSgkuARNwPJBnx88R7e41rD",
+    "dex": "orca",
+    "name": "GRIFFAIN / FSTR",
+    "reserve_usd": 29132.6419,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-04T11:17:10Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "FLhH5e9uDJbvcA1JZnVn5xe4cXuVmk9G4rAwJR8FaHh8",
+    "dex": "meteora",
+    "name": "GRIFFAIN / USDC",
+    "reserve_usd": 26457.9635,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-25T12:42:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "Gb6MgPtS7QDXpK5fkXZbbAmeaY7WBxHig8WBgtyNQmcG",
+    "dex": "meteora",
+    "name": "GRIFFAIN / USDC",
+    "reserve_usd": 24051.6207,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-22T14:37:20Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "CgspUMFB9dcKsWTxL796xvVvrCDjp18LG5i7wgxm55Su",
+    "dex": "meteora",
+    "name": "GRIFFAIN / SEND",
+    "reserve_usd": 23091.5397,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-01-09T19:52:03Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "DykJdcb8LWkL6dtgDQX9fANdpK3we4PyrbD9jbey39d9",
+    "dex": "meteora",
+    "name": "GRIFFAIN / koto",
+    "reserve_usd": 11736.9908,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-03T00:59:33Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "FTZXgbCYGnVEVMHCTWg6w9YqFiNdjd4wpmEuydf1d7f1",
+    "dex": "orca",
+    "name": "GRIFFAIN / SOL",
+    "reserve_usd": 4563.1008,
+    "volume_24h_usd": 4.1353728597,
+    "created_at": "2025-01-03T04:07:55Z",
+    "price_change_24h_pct": -3.85,
+    "transactions_24h": {
+     "buys": 28,
+     "sells": 22,
+     "buyers": 10,
+     "sellers": 14
+    }
+   },
+   {
+    "address": "ARoW2byayvBviouHVymJyVTjHM5SzaYCjvQQeZCFSbDb",
+    "dex": "orca",
+    "name": "GRIFFAIN / SOL",
+    "reserve_usd": 3457.0262,
+    "volume_24h_usd": 104.8666881638,
+    "created_at": "2024-12-09T22:41:33Z",
+    "price_change_24h_pct": -2.54,
+    "transactions_24h": {
+     "buys": 23,
+     "sells": 10,
+     "buyers": 15,
+     "sellers": 8
+    }
+   },
+   {
+    "address": "Gm9RvdvdkPHA36UqfgeBQdS3XFJgfmkhbuZLJpSrg7GN",
+    "dex": "meteora",
+    "name": "GRIFFAIN / SOL",
+    "reserve_usd": 1381.7843,
+    "volume_24h_usd": 2.002182644,
+    "created_at": "2024-12-08T10:14:00Z",
+    "price_change_24h_pct": -2.7,
+    "transactions_24h": {
+     "buys": 11,
+     "sells": 7,
+     "buyers": 9,
+     "sellers": 6
+    }
+   },
+   {
+    "address": "Cx9bpzPHi7ofbWgC36xdRUaG3dQhaAutfoEVVakGSu3c",
+    "dex": "meteora",
+    "name": "GRIFFAIN / arc",
+    "reserve_usd": 195.5551,
+    "volume_24h_usd": 15.5224789049,
+    "created_at": "2024-12-15T06:53:42Z",
+    "price_change_24h_pct": -2.16,
+    "transactions_24h": {
+     "buys": 13,
+     "sells": 5,
+     "buyers": 9,
+     "sellers": 2
+    }
+   },
+   {
+    "address": "7GF7nYq7Efxn92Q9oDoHB5RrNVk2sECThCfjHUrgSLmx",
+    "dex": "orca",
+    "name": "GRIFFAIN / arc",
+    "reserve_usd": 168.1894,
+    "volume_24h_usd": 1.3638358395,
+    "created_at": "2024-12-20T04:10:29Z",
+    "price_change_24h_pct": -3.1,
+    "transactions_24h": {
+     "buys": 15,
+     "sells": 8,
+     "buyers": 13,
+     "sellers": 7
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "griffain",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 999843905.921575,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:32:30Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:45:36.483829Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "Reserve inconsistency as returned: token total_reserve_usd ($879,460) is less than the deepest pool's reserve ($1,093,244). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (GRIFFAIN / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

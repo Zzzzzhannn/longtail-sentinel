@@ -1,0 +1,71 @@
+{
+ "_fixture": {
+  "recorded": "2026-12-11",
+  "source": "GET .../pools/{pool}/ohlcv/day (trimmed to 5 candles)",
+  "note": "Real public API response, trimmed where noted. No keys, public data only."
+ },
+ "payload": {
+  "data": {
+   "id": "97b9fc5f-1488-4313-a828-74bd36508ecb",
+   "type": "ohlcv_request_response",
+   "attributes": {
+    "ohlcv_list": [
+     [
+      1796947200,
+      1.8670183908752462e-06,
+      1.8970074164964003e-06,
+      1.8447156221528204e-06,
+      1.8743487267418869e-06,
+      14006.220915397214
+     ],
+     [
+      1796860800,
+      1.9111854791345406e-06,
+      1.930363751023691e-06,
+      1.8449627843101183e-06,
+      1.8670183908752462e-06,
+      150468.47188578444
+     ],
+     [
+      1796774400,
+      1.8895355866540644e-06,
+      1.9739640540513928e-06,
+      1.8594216523874103e-06,
+      1.9111854791345406e-06,
+      193598.4171452272
+     ],
+     [
+      1796688000,
+      1.934941596330988e-06,
+      1.9598546469194734e-06,
+      1.8378125494620096e-06,
+      1.8895355866540644e-06,
+      219001.0815681335
+     ],
+     [
+      1796601600,
+      1.8682674669322048e-06,
+      2.0213917830839848e-06,
+      1.8682674669322048e-06,
+      1.934941596330988e-06,
+      233773.07164912182
+     ]
+    ]
+   }
+  },
+  "meta": {
+   "base": {
+    "name": "Bonk",
+    "symbol": "Bonk",
+    "coingecko_coin_id": "bonk",
+    "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+   },
+   "quote": {
+    "name": "USD Coin",
+    "symbol": "USDC",
+    "coingecko_coin_id": "usd-coin",
+    "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   }
+  }
+ }
+}

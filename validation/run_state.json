@@ -1,0 +1,22 @@
+{
+ "started_at": "2026-12-11T04:42:47Z",
+ "delay_s_per_host": 6.0,
+ "largest_extra_delay_s": 10.0,
+ "geckoterminal_stopped": {
+  "at": "2026-12-11T04:43:00Z",
+  "on": "7qN2qQtaarPZVvv51JKTkJgTnHj8u7TDBHUyT8Pspump",
+  "warnings": [
+   "GeckoTerminal (CoinGecko onchain data, public tier): HTTP 429 on OHLCV - stopped market calls this run."
+  ]
+ },
+ "solana_rpc_stopped": {
+  "at": "2026-12-11T04:47:12Z",
+  "on": "7qN2qQtaarPZVvv51JKTkJgTnHj8u7TDBHUyT8Pspump",
+  "method": "getTokenLargestAccounts"
+ },
+ "deferred": [],
+ "largest_phase": "stopped on HTTP 429 at attempt 1 (GameTheory); no further RPC requests",
+ "documented_rugs_requested": true,
+ "documented_rugs": "skipped: a provider 429-stopped on the main set",
+ "finished_at": "2026-12-11T04:47:12Z"
+}

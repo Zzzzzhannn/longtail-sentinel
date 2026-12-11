@@ -1,0 +1,185 @@
+{
+ "address": "EikyJKSVWPK28rX5FG8KyJcSzv3D2b2Qg7VodzqQoobe",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "EikyJKSVWPK28rX5FG8KyJcSzv3D2b2Qg7VodzqQoobe",
+  "symbol": "OOBE",
+  "name": "OOBE PROTOCOL",
+  "label": "borderline",
+  "objective_label": "borderline",
+  "tags": [],
+  "label_reason": "earliest returned pool 324d old (>= 90d); liquidity $10,524.85, 24h volume $1,136.73; borderline: eligible but meets neither dead nor surviving rule",
+  "pool_created_at": "2026-01-20T18:30:29Z",
+  "age_days_at_collection": 324,
+  "pool_count_returned": 5,
+  "liquidity_usd_at_collection": 10524.845151507361,
+  "volume_24h_at_collection": 1136.7292372735,
+  "price_usd": 0.0001471714596,
+  "fdv_usd": 141833.526220566,
+  "collected_at": "2026-12-11T04:28:01Z",
+  "discovery": [
+   "search 'protocol' p2"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/EikyJKSVWPK28rX5FG8KyJcSzv3D2b2Qg7VodzqQoobe + /pools; discovered via search 'protocol' p2"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EikyJKSVWPK28rX5FG8KyJcSzv3D2b2Qg7VodzqQoobe",
+    "fetched_at": "2026-12-11T04:28:01Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EikyJKSVWPK28rX5FG8KyJcSzv3D2b2Qg7VodzqQoobe/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:28:05Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:43:30Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "EikyJKSVWPK28rX5FG8KyJcSzv3D2b2Qg7VodzqQoobe",
+  "network": "solana",
+  "name": "OOBE PROTOCOL",
+  "symbol": "OOBE",
+  "price_usd": 0.0001471714596,
+  "fdv_usd": 141833.526220566,
+  "market_cap_usd": 141833.526220566,
+  "total_reserve_usd": 10524.845151507361,
+  "volume_24h_usd": 1136.7292372735,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": 0.0,
+   "h24": -2.49
+  },
+  "transactions_24h": {
+   "buys": 12,
+   "sells": 2,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "6EbfXCfcwJhfpCazVXmFLMg11waR1BygBBP4pRh6gXkJ",
+    "dex": "raydium",
+    "name": "OOBE / SOL",
+    "reserve_usd": 17655.438,
+    "volume_24h_usd": 1136.7292372735,
+    "created_at": "2026-01-20T18:30:29Z",
+    "price_change_24h_pct": -2.49,
+    "transactions_24h": {
+     "buys": 12,
+     "sells": 2,
+     "buyers": 5,
+     "sellers": 2
+    }
+   },
+   {
+    "address": "2FnNBiJLGA4SsDm9wPT6f2gaQSqaH45itWwNsSQhe5Ea",
+    "dex": "meteora-dbc",
+    "name": "POE / OOBE",
+    "reserve_usd": 3335.8834,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-09-22T21:16:37Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "G5iLqZRXN9pLx2FJVjvVG3tJJ6TE4uSJWecgJRp2CRpG",
+    "dex": "meteora-dbc",
+    "name": "STEVIE / OOBE",
+    "reserve_usd": 2877.0503,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-10-04T11:06:58Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "Bh6gZ3kMymdqC6VSuAowgQQos1Kq8NJ9iWfxxWxfgeiJ",
+    "dex": "raydium-clmm",
+    "name": "OOBE / SOL",
+    "reserve_usd": 1117.2117,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-01-20T21:08:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "CsX4dCFWR1bd9f2nRfLDZEWBpdjXor3VvMq4bjeAfJRw",
+    "dex": "meteora-damm-v2",
+    "name": "OOBE / SOL",
+    "reserve_usd": 0.004678057984,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-22T02:33:51Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "oobe-protocol",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 9,
+   "supply": 963729833.3293235,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:28:05Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:43:30.179523Z"
+   }
+  },
+  "warnings": [
+   "Reserve inconsistency as returned: token total_reserve_usd ($10,525) is less than the deepest pool's reserve ($17,655). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (OOBE / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 5 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

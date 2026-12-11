@@ -1,0 +1,410 @@
+{
+ "address": "8467ssuj6Gkw15ABv6BvxJAKnGJALXJu6dxDxt4upump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "8467ssuj6Gkw15ABv6BvxJAKnGJALXJu6dxDxt4upump",
+  "symbol": "BABYBTC",
+  "name": "Baby BitCoin",
+  "label": "borderline",
+  "objective_label": "borderline",
+  "tags": [],
+  "label_reason": "earliest returned pool 759d old (>= 90d); liquidity $15,680.56, 24h volume $3,014.12; borderline: eligible but meets neither dead nor surviving rule",
+  "pool_created_at": "2024-11-11T23:46:12Z",
+  "age_days_at_collection": 759,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 15680.5643498075,
+  "volume_24h_at_collection": 3014.1238647214,
+  "price_usd": 2.522393498e-05,
+  "fdv_usd": 25215.8060306701,
+  "collected_at": "2026-12-11T04:28:47Z",
+  "discovery": [
+   "search 'baby' p1"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/8467ssuj6Gkw15ABv6BvxJAKnGJALXJu6dxDxt4upump + /pools; discovered via search 'baby' p1"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/8467ssuj6Gkw15ABv6BvxJAKnGJALXJu6dxDxt4upump",
+    "fetched_at": "2026-12-11T04:28:47Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/8467ssuj6Gkw15ABv6BvxJAKnGJALXJu6dxDxt4upump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:28:51Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:43:12Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "8467ssuj6Gkw15ABv6BvxJAKnGJALXJu6dxDxt4upump",
+  "network": "solana",
+  "name": "Baby BitCoin",
+  "symbol": "BABYBTC",
+  "price_usd": 2.522393498e-05,
+  "fdv_usd": 25215.8060306701,
+  "market_cap_usd": 25223.9349813585,
+  "total_reserve_usd": 15680.5643498075,
+  "volume_24h_usd": 3014.1238647214,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": -19.27,
+   "h24": -2.64
+  },
+  "transactions_24h": {
+   "buys": 29,
+   "sells": 29,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "FxaUZ2gWfUn8hCaqZrhppvL4rLLrqwuLyYVwug3pgGJh",
+    "dex": "raydium",
+    "name": "BABYBTC / SOL",
+    "reserve_usd": 14557.5871,
+    "volume_24h_usd": 2938.4393451019,
+    "created_at": "2024-11-11T23:46:12Z",
+    "price_change_24h_pct": -2.64,
+    "transactions_24h": {
+     "buys": 22,
+     "sells": 23,
+     "buyers": 14,
+     "sellers": 22
+    }
+   },
+   {
+    "address": "3YFP5ytqH3CH3XSMWxxr6TcZkLiePcU7gsc2mWQ9euM8",
+    "dex": "meteora",
+    "name": "BABYBTC / SOL",
+    "reserve_usd": 3897.2581,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-13T04:08:48Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9e3cwznhA5b1BWrBbHq4HAzTcgRbi9Tx9UcLxhKCN25t",
+    "dex": "raydium",
+    "name": "BABYBTC / ETF500",
+    "reserve_usd": 3878.6107,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-28T06:59:42Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "GpBVpYte6dgzSWpW2J7xMWSitsX4jRupnJNtByVqvAan",
+    "dex": "raydium",
+    "name": "BABYBTC / WBTC",
+    "reserve_usd": 3057.4303,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-22T10:30:17Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9tYiHfiN4ozTUPwodHvMySkg86h8kNNpd3gwR9JvxMXn",
+    "dex": "orca",
+    "name": "BABYBTC / WBTC",
+    "reserve_usd": 1097.5599,
+    "volume_24h_usd": 75.6845196195,
+    "created_at": "2024-11-16T16:38:00Z",
+    "price_change_24h_pct": -7.33,
+    "transactions_24h": {
+     "buys": 7,
+     "sells": 6,
+     "buyers": 7,
+     "sellers": 4
+    }
+   },
+   {
+    "address": "8CaJDGVBAxqhopjT6AG6dmqBAEPcn8Z9KxW3iwVpzANh",
+    "dex": "raydium",
+    "name": "BABYBTC / LABUBU",
+    "reserve_usd": 772.8246,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-21T04:55:21Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "Ec8v7sp7GMtgsS6A3D4bbVZaUXFobUGkpLMMAYXDVZmy",
+    "dex": "raydium",
+    "name": "BABYBTC / aura",
+    "reserve_usd": 698.6532,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-21T03:49:41Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "4Pk5dpjmp1pFAtRTRWsMpT5H8zJtvMU2RzBz3d4kT8qT",
+    "dex": "raydium",
+    "name": "BABYBTC / Butthole",
+    "reserve_usd": 641.0222,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-28T19:04:15Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "66NwdmoHtKTyNm6QPpJYxNsPLj1knFGjSutF9JSeXUor",
+    "dex": "raydium",
+    "name": "pep / BABYBTC",
+    "reserve_usd": 564.7192,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-28T19:05:04Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "nVW3mQkPMu4SPY98S3xoTaxawszU62rehRttgLU8tdD",
+    "dex": "raydium",
+    "name": "BABYBTC / YZY",
+    "reserve_usd": 564.0533,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-28T19:06:06Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9HuyPtjmzL8YVLCWUXxejkW6JQ7v32d6YWWzk3nvpSkn",
+    "dex": "raydium",
+    "name": "BABYBTC / $1",
+    "reserve_usd": 545.4703,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-28T19:07:09Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "BHPy7WrKiYfX1xbUDErUDevGJqfoouCuWtiCckbWnBzJ",
+    "dex": "raydium",
+    "name": "BABYBTC / JUP",
+    "reserve_usd": 481.7049,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-12T16:36:52Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "D8hh7JsAu3Lw2QJRxEdwip7wxx6UBDtmzsr9sLit2QMN",
+    "dex": "raydium",
+    "name": "BABYBTC / USELESS",
+    "reserve_usd": 214.817,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-21T03:51:37Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8wDnRwyecKokMiPWTN7aQAoUbfW3NF1KvULdUwfVP6Vn",
+    "dex": "raydium",
+    "name": "Luigi / BABYBTC",
+    "reserve_usd": 185.3734,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-28T19:03:19Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "2Zf3tdvPQq4fLtoKaSsrFdcT9VH3tx8dTxUgaEyhu61o",
+    "dex": "meteora",
+    "name": "BABYBTC / $slop",
+    "reserve_usd": 169.7535,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-19T16:32:01Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "7GvQAEVu9BQQLpmmVpyKHxch14hVp2CWyme6hp4LhxmC",
+    "dex": "orca",
+    "name": "ORCA / BABYBTC",
+    "reserve_usd": 76.3246,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-13T04:40:00Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "B4LNvYkCcMG89VgqkGyYZo991HTuSbAcuaQHGgaEH3U9",
+    "dex": "meteora",
+    "name": "BABYBTC / SOL",
+    "reserve_usd": 40.1371,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-16T13:00:02Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "4vtxndEEWHdugdpDUkheNUQBjLcjjCNqgHzLGqHffjm7",
+    "dex": "orca",
+    "name": "BABYBTC / SOL",
+    "reserve_usd": 25.3965,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-12T16:21:21Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5Q8Qou4qoKuQPRXzwNduoZNrGgHLjhVCoBgc2T5NJXvB",
+    "dex": "raydium",
+    "name": "RAY / BABYBTC",
+    "reserve_usd": 13.1866,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-13T03:06:32Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "F3x2gTwHsWMXdqbWuAbG8FdecLHbv6nVMEukhDARPJem",
+    "dex": "orca",
+    "name": "RAY / BABYBTC",
+    "reserve_usd": 5.2018,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-12T16:31:38Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "baby-bitcoin-2",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 999677728.685297,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:28:51Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:43:12.243276Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "price_change_pct is from the deepest pool (BABYBTC / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

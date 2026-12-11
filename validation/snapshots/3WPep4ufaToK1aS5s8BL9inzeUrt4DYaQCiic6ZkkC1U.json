@@ -1,0 +1,410 @@
+{
+ "address": "3WPep4ufaToK1aS5s8BL9inzeUrt4DYaQCiic6ZkkC1U",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "3WPep4ufaToK1aS5s8BL9inzeUrt4DYaQCiic6ZkkC1U",
+  "symbol": "GIKO",
+  "name": "Giko Cat",
+  "label": "borderline",
+  "objective_label": "borderline",
+  "tags": [],
+  "label_reason": "earliest returned pool 974d old (>= 90d); liquidity $152,228.28, 24h volume $252.44; borderline: eligible but meets neither dead nor surviving rule",
+  "pool_created_at": "2024-04-11T02:04:00Z",
+  "age_days_at_collection": 974,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 152228.28379143507,
+  "volume_24h_at_collection": 252.4414411571,
+  "price_usd": 0.01802043471,
+  "fdv_usd": 180170.86601552,
+  "collected_at": "2026-12-11T04:29:52Z",
+  "discovery": [
+   "search 'cat' p4"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/3WPep4ufaToK1aS5s8BL9inzeUrt4DYaQCiic6ZkkC1U + /pools; discovered via search 'cat' p4"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/3WPep4ufaToK1aS5s8BL9inzeUrt4DYaQCiic6ZkkC1U",
+    "fetched_at": "2026-12-11T04:29:52Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/3WPep4ufaToK1aS5s8BL9inzeUrt4DYaQCiic6ZkkC1U/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:29:56Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:44:00Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "3WPep4ufaToK1aS5s8BL9inzeUrt4DYaQCiic6ZkkC1U",
+  "network": "solana",
+  "name": "Giko Cat",
+  "symbol": "GIKO",
+  "price_usd": 0.01802043471,
+  "fdv_usd": 180170.86601552,
+  "market_cap_usd": 180170.86601552,
+  "total_reserve_usd": 152228.28379143507,
+  "volume_24h_usd": 252.4414411571,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.83,
+   "h6": 0.31,
+   "h24": -3.16
+  },
+  "transactions_24h": {
+   "buys": 6,
+   "sells": 4,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "A1wy7BBM3vaNbTFg9sQSXmYJPf17T3Y1UGwLMd35NKXZ",
+    "dex": "raydium",
+    "name": "GIKO / SOL",
+    "reserve_usd": 55769.6501,
+    "volume_24h_usd": 259.823188164,
+    "created_at": "2024-04-11T02:04:00Z",
+    "price_change_24h_pct": -3.16,
+    "transactions_24h": {
+     "buys": 6,
+     "sells": 3,
+     "buyers": 6,
+     "sellers": 3
+    }
+   },
+   {
+    "address": "vyn6icWCkQqrYp3MzT93mwA56puvXKHzhfvQqT8uGsb",
+    "dex": "meteora",
+    "name": "GIKO / SOL",
+    "reserve_usd": 46274.9288,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-01T02:07:09Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "6qBzihzZHJASF1PQX4HNsWuK4PaYtztHrQGaCsmCJBZ6",
+    "dex": "orca",
+    "name": "GIKO / SOL",
+    "reserve_usd": 41343.6576,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-20T15:04:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "4aPKvgeERcqJppK93KrzX25YtoMDFg1cFP1iXAhDS3hp",
+    "dex": "meteora",
+    "name": "arc / GIKO",
+    "reserve_usd": 38646.2722,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-09T17:48:01Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "4XP9X9fitXL5c4ad5XH7AgknM1sFSZ48LF9ZdTg62y9g",
+    "dex": "meteora",
+    "name": "GIKO / TROLL",
+    "reserve_usd": 35827.3522,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-14T22:30:32Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "FCrnvmyaJP3BxRL9gTym86Lpv3MDvVqvccAjwSnLqoB3",
+    "dex": "meteora",
+    "name": "KIRA / GIKO",
+    "reserve_usd": 35440.7011,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-07-19T20:31:00Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "2vpJJq97sZDJPG6BZEsdCK92fukeQmmShrXT1eSEedz7",
+    "dex": "meteora",
+    "name": "GIKO / SOL",
+    "reserve_usd": 35094.1709,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-01T16:12:02Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "G2UMqyprePku2a4WBGRSmUxPHCto4dmfash2fcbpnPB8",
+    "dex": "meteora",
+    "name": "GIKO / TROLL",
+    "reserve_usd": 29486.4852,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-12T13:25:35Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "Ev6jppcSs2nYWmuX27U1WPyDtEj2yCUebK8ueo28eopi",
+    "dex": "meteora",
+    "name": "GIKO / WYAC",
+    "reserve_usd": 26355.0326,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-06-11T13:10:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "ErRoD8jW9J1VozMJya2iCYqLfsXpAhTu297Ny8nKi96Y",
+    "dex": "meteora",
+    "name": "METAV / GIKO",
+    "reserve_usd": 26303.6264,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-31T22:52:01Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9dL7CMHWboLAM9vdWmTtQthkX4z63Wrj2Kwy1ouGoRGR",
+    "dex": "meteora",
+    "name": "GIKO / arc",
+    "reserve_usd": 24491.8679,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-21T03:25:35Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "Hhkzw9iNwasf7GLCFWedGqu8rexjn7m1hM4dtZSjYALZ",
+    "dex": "meteora",
+    "name": "GIKO / SOL",
+    "reserve_usd": 22657.3025,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-05-10T10:50:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "7mNFWy7MrBw7dfTxuA2DFtG3gzXRDNrjru4BBFJThRzk",
+    "dex": "meteora",
+    "name": "GIKO / PESTO",
+    "reserve_usd": 14391.8079,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-09-25T23:21:48Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "HXdt9QeuBXFNsaYDNLvcR5CR9Cg759LB9UUZf6CkC9Rx",
+    "dex": "meteora",
+    "name": "GIKO / GIGA",
+    "reserve_usd": 13423.921,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-10T23:19:39Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "4nh2jNuquTpyz8FNgjQMUtvqidYD8WHTsRFGqioQU128",
+    "dex": "meteora",
+    "name": "GIKO / POPCAT",
+    "reserve_usd": 11070.6242,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-10T23:19:39Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "72kMfLwumjQ4vfjeiWoSf9NXTEiLR7ZnvJ7FswduzQ8S",
+    "dex": "meteora",
+    "name": "SPARK / GIKO",
+    "reserve_usd": 11058.0503,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-19T01:14:55Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "3bpFLwu7eLTdnYmsMsWFRa6Pe9rmDbepmJ7jbXYsACzY",
+    "dex": "meteora",
+    "name": "GIKO / DOLAN",
+    "reserve_usd": 10668.1068,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-31T14:40:02Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "GvPQFA3Y9tsjammFj9TdHzd1oJsXLrHdfYSqx3mGiywy",
+    "dex": "meteora",
+    "name": "GIKO / LOCKIN",
+    "reserve_usd": 9463.4887,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-10T07:07:38Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "6BumbfrhNkkhMpFYvgTA8Yrmh5sn7z2XXvYPb5ZADYzj",
+    "dex": "meteora",
+    "name": "GIKO / SOL",
+    "reserve_usd": 4086.385,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-01-30T11:12:17Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9gWKeJpj7kqLUUGFRQ7Eoz4Pwd6CseAMJhPtfwbJ4ENG",
+    "dex": "meteora",
+    "name": "GIKO / LOCKIN",
+    "reserve_usd": 606.5315,
+    "volume_24h_usd": 4.25826118,
+    "created_at": "2024-12-22T07:54:01Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 1,
+     "buyers": 0,
+     "sellers": 1
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "giko-cat",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 9,
+   "supply": 9998142.05144793,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:29:56Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:44:00.426929Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "price_change_pct is from the deepest pool (GIKO / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

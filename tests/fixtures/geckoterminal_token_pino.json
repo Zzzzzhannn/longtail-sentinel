@@ -1,0 +1,54 @@
+{
+ "_fixture": {
+  "recorded": "2026-12-11",
+  "source": "GET api.geckoterminal.com/api/v2/networks/solana/tokens/{address}",
+  "note": "Real public API response, trimmed where noted. No keys, public data only."
+ },
+ "payload": {
+  "data": {
+   "id": "solana_6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+   "type": "token",
+   "attributes": {
+    "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+    "name": "Pino",
+    "symbol": "PINO",
+    "decimals": 6,
+    "image_url": "https://assets.geckoterminal.com/e1zmjxxhce8wjb6et3nqq3w9bx8k",
+    "coingecko_coin_id": null,
+    "total_supply": "924009198033142.0",
+    "normalized_total_supply": "924009198.033142",
+    "price_usd": "0.001576580505",
+    "fdv_usd": "1456774.88828113",
+    "total_reserve_in_usd": "55929.872762947949982200307002",
+    "volume_usd": {
+     "h24": "469926.880684171"
+    },
+    "market_cap_usd": null,
+    "launchpad_details": {
+     "graduation_percentage": 100.0,
+     "completed": true,
+     "completed_at": "2026-09-29T20:03:28.000Z",
+     "migrated_destination_pool_address": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD"
+    }
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
+       "type": "pool"
+      },
+      {
+       "id": "solana_7r2SQ9Pbs3GLqEF6qcyKoG89hywWsVcEhoqo5h1CpZBf",
+       "type": "pool"
+      },
+      {
+       "id": "solana_6cKcocn2vg7LUmZpQdbKmY54mAXtU3ZTUTcEtEZNwP9K",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

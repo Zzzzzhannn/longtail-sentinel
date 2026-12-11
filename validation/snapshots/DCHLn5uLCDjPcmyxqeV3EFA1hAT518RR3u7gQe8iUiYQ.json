@@ -1,0 +1,156 @@
+{
+ "address": "DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ",
+  "symbol": "DHC",
+  "name": "Doge Head Coin",
+  "label": "borderline",
+  "objective_label": "borderline",
+  "tags": [],
+  "label_reason": "earliest returned pool 466d old (>= 90d); liquidity $201,472.43, 24h volume $2,250.81; borderline: eligible but meets neither dead nor surviving rule",
+  "pool_created_at": "2025-08-31T18:36:47Z",
+  "age_days_at_collection": 466,
+  "pool_count_returned": 2,
+  "liquidity_usd_at_collection": 201472.43264472467,
+  "volume_24h_at_collection": 2250.814795634,
+  "price_usd": 1.1471299935,
+  "fdv_usd": 11324491.3159371,
+  "collected_at": "2026-12-11T04:27:38Z",
+  "discovery": [
+   "search 'dog' p2"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ + /pools; discovered via search 'dog' p2"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ",
+    "fetched_at": "2026-12-11T04:27:38Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:27:41Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:44:54Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ",
+  "network": "solana",
+  "name": "Doge Head Coin",
+  "symbol": "DHC",
+  "price_usd": 1.1471299935,
+  "fdv_usd": 11324491.3159371,
+  "market_cap_usd": 11324491.3159371,
+  "total_reserve_usd": 201472.43264472467,
+  "volume_24h_usd": 2250.814795634,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": 0.0,
+   "h24": -0.58
+  },
+  "transactions_24h": {
+   "buys": 5,
+   "sells": 8,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "7ZRtFcgfxKcUfdACiWf9abqBs9mVy569VeDLdLxb7Ztx",
+    "dex": "raydium",
+    "name": "DHC / SOL",
+    "reserve_usd": 401793.6792,
+    "volume_24h_usd": 2250.814795634,
+    "created_at": "2025-08-31T18:36:47Z",
+    "price_change_24h_pct": -0.58,
+    "transactions_24h": {
+     "buys": 5,
+     "sells": 8,
+     "buyers": 2,
+     "sellers": 8
+    }
+   },
+   {
+    "address": "68X3egoB8PJbrD4V8LreZYzc5GqGLaraRvPH1nhTcPLn",
+    "dex": "raydium-clmm",
+    "name": "DHC / SOL",
+    "reserve_usd": 1670.2343,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-04T09:09:38Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "doge-head-coin",
+  "onchain": {
+   "program": "token-2022",
+   "decimals": 9,
+   "supply": 9872020.939620132,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [
+    "metadataPointer",
+    "tokenMetadata"
+   ],
+   "extension_details": {
+    "metadataPointer": {
+     "authority": null,
+     "metadataAddress": "DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ"
+    },
+    "tokenMetadata": {
+     "additionalMetadata": [],
+     "mint": "DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ",
+     "name": "Doge Head Coin",
+     "symbol": "DHC",
+     "updateAuthority": null,
+     "uri": "https://ipfs.filebase.io/ipfs/QmWnNTr1MKB7BVojCmD7581735p7xQXJSsdKezN4v3zTeP"
+    }
+   },
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:27:41Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:44:54.247238Z"
+   }
+  },
+  "warnings": [
+   "Reserve inconsistency as returned: token total_reserve_usd ($201,472) is less than the deepest pool's reserve ($401,794). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (DHC / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 2 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

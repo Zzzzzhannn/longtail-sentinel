@@ -1,0 +1,412 @@
+{
+ "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+  "symbol": "Fartcoin",
+  "name": "Fartcoin",
+  "label": "surviving",
+  "objective_label": "surviving",
+  "tags": [],
+  "label_reason": "earliest returned pool 783d old (>= 90d); liquidity $4,216,384.07, 24h volume $422,755.95; surviving: liquidity >= $100,000 and volume >= $25,000",
+  "pool_created_at": "2024-10-18T06:09:47Z",
+  "age_days_at_collection": 783,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 4216384.0690122275,
+  "volume_24h_at_collection": 422755.947526737,
+  "price_usd": 0.05663988241,
+  "fdv_usd": 56634979.9529862,
+  "collected_at": "2026-12-11T04:27:30Z",
+  "discovery": [
+   "search 'ai' p2",
+   "search 'agent' p1",
+   "search 'agent' p2"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump + /pools; discovered via search 'ai' p2, search 'agent' p1, search 'agent' p2"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+    "fetched_at": "2026-12-11T04:27:30Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:27:34Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:44:30Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+  "network": "solana",
+  "name": "Fartcoin",
+  "symbol": "Fartcoin",
+  "price_usd": 0.05663988241,
+  "fdv_usd": 56634979.9529862,
+  "market_cap_usd": 56634979.9532178,
+  "total_reserve_usd": 4216384.0690122275,
+  "volume_24h_usd": 422755.947526737,
+  "price_change_pct": {
+   "m5": -0.37,
+   "h1": 0.83,
+   "h6": -0.7,
+   "h24": -3.0
+  },
+  "transactions_24h": {
+   "buys": 6229,
+   "sells": 6508,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+    "dex": "raydium",
+    "name": "Fartcoin / SOL",
+    "reserve_usd": 3546244.4111,
+    "volume_24h_usd": 323537.41502503,
+    "created_at": "2024-10-18T06:09:47Z",
+    "price_change_24h_pct": -3.0,
+    "transactions_24h": {
+     "buys": 676,
+     "sells": 681,
+     "buyers": 80,
+     "sellers": 128
+    }
+   },
+   {
+    "address": "Tuy6gMupGQN7wCZ8rVP1EuLRYB132VSo9Smy4AJvQgn",
+    "dex": "orca",
+    "name": "Fartcoin / SOL",
+    "reserve_usd": 406778.1056,
+    "volume_24h_usd": 65892.3300918915,
+    "created_at": "2025-06-03T19:41:28Z",
+    "price_change_24h_pct": -2.48,
+    "transactions_24h": {
+     "buys": 812,
+     "sells": 835,
+     "buyers": 195,
+     "sellers": 168
+    }
+   },
+   {
+    "address": "C9U2Ksk6KKWvLEeo5yUQ7Xu46X7NzeBJtd9PBfuXaUSM",
+    "dex": "orca",
+    "name": "Fartcoin / SOL",
+    "reserve_usd": 91726.0981,
+    "volume_24h_usd": 1819.0463145361,
+    "created_at": "2026-05-01T00:01:49Z",
+    "price_change_24h_pct": -2.82,
+    "transactions_24h": {
+     "buys": 1743,
+     "sells": 1885,
+     "buyers": 126,
+     "sellers": 141
+    }
+   },
+   {
+    "address": "6wJ7W3oHj7ex6MVFp2o26NSof3aey7U8Brs8E371WCXA",
+    "dex": "meteora",
+    "name": "Fartcoin / SOL",
+    "reserve_usd": 51597.8866,
+    "volume_24h_usd": 3175.2393087733,
+    "created_at": "2024-10-28T17:17:21Z",
+    "price_change_24h_pct": -2.63,
+    "transactions_24h": {
+     "buys": 126,
+     "sells": 104,
+     "buyers": 27,
+     "sellers": 7
+    }
+   },
+   {
+    "address": "56jyDYmrQo5mFZUEbuUDNYiWGFGPsyr3gQhoTcyzQ96g",
+    "dex": "orca",
+    "name": "Fartcoin / Buttcoin",
+    "reserve_usd": 38681.5414,
+    "volume_24h_usd": 20252.7700076091,
+    "created_at": "2026-07-21T17:16:34Z",
+    "price_change_24h_pct": -2.69,
+    "transactions_24h": {
+     "buys": 440,
+     "sells": 576,
+     "buyers": 173,
+     "sellers": 196
+    }
+   },
+   {
+    "address": "FwzRabYpaNEbQBCTXsRZyExP9cjiw2zLasQTs5SnMind",
+    "dex": "orca",
+    "name": "Fartcoin / USELESS",
+    "reserve_usd": 16887.8611,
+    "volume_24h_usd": 620.7690867261,
+    "created_at": "2025-06-18T10:15:27Z",
+    "price_change_24h_pct": -2.36,
+    "transactions_24h": {
+     "buys": 224,
+     "sells": 200,
+     "buyers": 48,
+     "sellers": 39
+    }
+   },
+   {
+    "address": "7wkFP7EHYTgeUG5ouX64ftTsMuXpR1gFCJK6knyp22Rd",
+    "dex": "meteora",
+    "name": "Fartcoin / USDC",
+    "reserve_usd": 16138.914,
+    "volume_24h_usd": 2017.3832009676,
+    "created_at": "2024-12-19T02:54:00Z",
+    "price_change_24h_pct": -2.35,
+    "transactions_24h": {
+     "buys": 254,
+     "sells": 241,
+     "buyers": 118,
+     "sellers": 102
+    }
+   },
+   {
+    "address": "CDsYRLCJU7MCvgmvTfKzedcgqnJCq2DtqcZc5tamCWgN",
+    "dex": "meteora",
+    "name": "FSTR / Fartcoin",
+    "reserve_usd": 10712.1879,
+    "volume_24h_usd": 139.4249913941,
+    "created_at": "2025-08-09T14:18:51Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 38,
+     "sells": 0,
+     "buyers": 12,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "7RLNLxVdVevhdh46ARajyaUkBkVLUx6yen7zWeBxLmPx",
+    "dex": "raydium",
+    "name": "Fartcoin / STINK",
+    "reserve_usd": 10481.3598,
+    "volume_24h_usd": 334.5567857144,
+    "created_at": "2026-09-07T03:51:54Z",
+    "price_change_24h_pct": -2.28,
+    "transactions_24h": {
+     "buys": 4,
+     "sells": 3,
+     "buyers": 4,
+     "sellers": 3
+    }
+   },
+   {
+    "address": "6sbt9LnjtEZac17fQkNCjBcq6F5ZGnzq22W4ir1RLkDi",
+    "dex": "raydium-clmm",
+    "name": "Fartcoin / JitoSOL",
+    "reserve_usd": 9726.8755,
+    "volume_24h_usd": 126.0661230344,
+    "created_at": "2025-04-08T03:54:25Z",
+    "price_change_24h_pct": -2.89,
+    "transactions_24h": {
+     "buys": 53,
+     "sells": 15,
+     "buyers": 13,
+     "sellers": 6
+    }
+   },
+   {
+    "address": "J5jzvT22u1Mt6de4gkBhEsTSTjBfYS7A6aF5jzu9ihkC",
+    "dex": "orca",
+    "name": "Fartcoin / USDC",
+    "reserve_usd": 9296.1422,
+    "volume_24h_usd": 617.3500175831,
+    "created_at": "2026-05-01T00:00:07Z",
+    "price_change_24h_pct": -2.54,
+    "transactions_24h": {
+     "buys": 1373,
+     "sells": 1439,
+     "buyers": 574,
+     "sellers": 521
+    }
+   },
+   {
+    "address": "4wRT4yYS3k5yysMuABGvNp3Kg5R43c3dxLPv8fvEn29N",
+    "dex": "raydium-clmm",
+    "name": "PYUSD / Fartcoin",
+    "reserve_usd": 8513.9239,
+    "volume_24h_usd": 246.5463119414,
+    "created_at": "2024-12-19T08:11:23Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 46,
+     "sells": 113,
+     "buyers": 18,
+     "sellers": 42
+    }
+   },
+   {
+    "address": "BdrMFJ9QsyP9ESjXbsntqDK73tCFH5tn3sc2u46QYskU",
+    "dex": "raydium-clmm",
+    "name": "mSOL / Fartcoin",
+    "reserve_usd": 8137.2315,
+    "volume_24h_usd": 108.1999442833,
+    "created_at": "2024-12-19T06:44:47Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 55,
+     "sells": 14,
+     "buyers": 18,
+     "sellers": 8
+    }
+   },
+   {
+    "address": "jNyK1NpdRC5KmeQPPYy5FhW4avFJKfxtuRCHw4jZbZ4",
+    "dex": "orca",
+    "name": "LBR / Fartcoin",
+    "reserve_usd": 7548.2389,
+    "volume_24h_usd": 158.9659358481,
+    "created_at": "2025-11-30T10:21:13Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 171,
+     "sells": 205,
+     "buyers": 50,
+     "sellers": 65
+    }
+   },
+   {
+    "address": "YxyQcW66neHiMYLfThmVs776SHFczwFMjJh1Noi4BQv",
+    "dex": "orca",
+    "name": "Fartcoin / FSTR",
+    "reserve_usd": 7105.9346,
+    "volume_24h_usd": 24.8364458538,
+    "created_at": "2025-02-05T04:28:00Z",
+    "price_change_24h_pct": 0.49,
+    "transactions_24h": {
+     "buys": 9,
+     "sells": 0,
+     "buyers": 4,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "AZ82R741qr3k6xA2xciK2AQecqpGQWU3TBg7wjcde4Kk",
+    "dex": "raydium",
+    "name": "QUEEF / Fartcoin",
+    "reserve_usd": 4519.0316,
+    "volume_24h_usd": 328.672570161,
+    "created_at": "2026-09-20T04:53:38Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 7,
+     "sells": 4,
+     "buyers": 5,
+     "sellers": 4
+    }
+   },
+   {
+    "address": "AmmpSnW5xVeKHTAU9fMjyKEMPgrzmUj3ah5vgvHhAB5J",
+    "dex": "pumpswap",
+    "name": "Fartcoin / SOL",
+    "reserve_usd": 4058.2339,
+    "volume_24h_usd": 222.0519360674,
+    "created_at": "2025-03-20T17:00:51Z",
+    "price_change_24h_pct": -2.18,
+    "transactions_24h": {
+     "buys": 131,
+     "sells": 135,
+     "buyers": 48,
+     "sellers": 59
+    }
+   },
+   {
+    "address": "ErA8VMGF57NomHij8Gyzpjj3RcZW2vB9JKcbn3uzhgEq",
+    "dex": "meteora-damm-v2",
+    "name": "GAS / Fartcoin",
+    "reserve_usd": 3771.0788,
+    "volume_24h_usd": 59.2833406293,
+    "created_at": "2026-10-11T15:34:25Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 65,
+     "sells": 56,
+     "buyers": 18,
+     "sellers": 19
+    }
+   },
+   {
+    "address": "85aGuq5zEUUU6n16FbRLHBA8Y2GpN1rXnr5RZLgnsZmq",
+    "dex": "raydium",
+    "name": "FARTCAT / Fartcoin",
+    "reserve_usd": 3058.2984,
+    "volume_24h_usd": 56.4506963481,
+    "created_at": "2026-09-09T10:20:08Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 1,
+     "buyers": 0,
+     "sellers": 1
+    }
+   },
+   {
+    "address": "B8NtSUpSxg9kdHu96Xk1RPPyLWASwHpchSqPeGfFWchm",
+    "dex": "pump-fun",
+    "name": "CI / Fartcoin",
+    "reserve_usd": 2518.6326,
+    "volume_24h_usd": 574.5430261773,
+    "created_at": "2026-12-11T04:18:59Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 2,
+     "sells": 1,
+     "buyers": 1,
+     "sellers": 1
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "fartcoin",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 999913445.055378,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:27:34Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:44:30.253133Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "price_change_pct is from the deepest pool (Fartcoin / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

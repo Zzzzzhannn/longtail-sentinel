@@ -1,0 +1,71 @@
+{
+ "_fixture": {
+  "recorded": "2026-12-11",
+  "source": "GET .../pools/{pool}/ohlcv/day (trimmed to 5 candles)",
+  "note": "Real public API response, trimmed where noted. No keys, public data only."
+ },
+ "payload": {
+  "data": {
+   "id": "6a79e8b6-8a6b-428a-9a6b-7774af289239",
+   "type": "ohlcv_request_response",
+   "attributes": {
+    "ohlcv_list": [
+     [
+      1796947200,
+      1.0008609314766892,
+      1.0065861815939974,
+      0.9906057562722819,
+      0.9993744824849722,
+      280456.66950056265
+     ],
+     [
+      1796860800,
+      1.0025632108917628,
+      1.0110826525632084,
+      0.9898247422427028,
+      1.0008609314766892,
+      4142502.6644044304
+     ],
+     [
+      1796774400,
+      1.0001111153254505,
+      1.0126984132278893,
+      0.9866796508251154,
+      1.0025632108917628,
+      5990798.762095727
+     ],
+     [
+      1796688000,
+      0.9993448071691599,
+      1.0072915214502691,
+      0.9931681712306499,
+      1.0001111153254505,
+      1513262.8005305005
+     ],
+     [
+      1796601600,
+      1.001111360506028,
+      1.006265238364486,
+      0.9920008115712149,
+      0.9993448071691599,
+      458441.69475794915
+     ]
+    ]
+   }
+  },
+  "meta": {
+   "base": {
+    "name": "CASH",
+    "symbol": "CASH",
+    "coingecko_coin_id": "cash-4",
+    "address": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH"
+   },
+   "quote": {
+    "name": "USD Coin",
+    "symbol": "USDC",
+    "coingecko_coin_id": "usd-coin",
+    "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   }
+  }
+ }
+}

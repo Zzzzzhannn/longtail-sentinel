@@ -1,0 +1,410 @@
+{
+ "address": "bS532krUcXBMNqXURPtGqYA7dhEsenYe2z9QKkcEASY",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "bS532krUcXBMNqXURPtGqYA7dhEsenYe2z9QKkcEASY",
+  "symbol": "CPX",
+  "name": "CapIX Protocol",
+  "label": "dead",
+  "objective_label": "dead",
+  "tags": [],
+  "label_reason": "earliest returned pool 182d old (>= 90d); liquidity $9,864.66, 24h volume $20.69; dead: volume < $100 at any liquidity",
+  "pool_created_at": "2026-06-11T14:11:40Z",
+  "age_days_at_collection": 182,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 9864.663899657937,
+  "volume_24h_at_collection": 20.6946742839,
+  "price_usd": 1.055850731e-05,
+  "fdv_usd": 10557.8300558624,
+  "collected_at": "2026-12-11T04:31:17Z",
+  "discovery": [
+   "search 'protocol' p3"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/bS532krUcXBMNqXURPtGqYA7dhEsenYe2z9QKkcEASY + /pools; discovered via search 'protocol' p3"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/bS532krUcXBMNqXURPtGqYA7dhEsenYe2z9QKkcEASY",
+    "fetched_at": "2026-12-11T04:31:17Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/bS532krUcXBMNqXURPtGqYA7dhEsenYe2z9QKkcEASY/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:31:21Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:44:48Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "bS532krUcXBMNqXURPtGqYA7dhEsenYe2z9QKkcEASY",
+  "network": "solana",
+  "name": "CapIX Protocol",
+  "symbol": "CPX",
+  "price_usd": 1.055850731e-05,
+  "fdv_usd": 10557.8300558624,
+  "market_cap_usd": 6034.651143547,
+  "total_reserve_usd": 9864.663899657937,
+  "volume_24h_usd": 20.6946742839,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": 0.0,
+   "h24": 0.0
+  },
+  "transactions_24h": {
+   "buys": 0,
+   "sells": 1,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "CRHCWU3y44NuNXZsRh2Bx1Szkvxj7WUu7XvjjbtfZArw",
+    "dex": "meteora-damm-v2",
+    "name": "CPX / SOL",
+    "reserve_usd": 9204.1411,
+    "volume_24h_usd": 20.6946742839,
+    "created_at": "2026-06-11T14:16:42Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 1,
+     "buyers": 0,
+     "sellers": 1
+    }
+   },
+   {
+    "address": "dNcSoG7bM3oCVGVAXj8Lpqp7rdZNwDHDinJ5yYHoQtq",
+    "dex": "meteora",
+    "name": "CPX / SOL",
+    "reserve_usd": 6999.8006,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-25T22:51:39Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "TDsZ9rDZLbzcjqPAvJstasShp9CVFWgzaNEvoqq4c7i",
+    "dex": "meteora",
+    "name": "CPX / SOL",
+    "reserve_usd": 4234.6804,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-07-02T07:42:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "F8QUnmEdKiajuYnnFVyez8aVFWpSi5WNT2eCMbzbWVMa",
+    "dex": "meteora",
+    "name": "CPX / SOL",
+    "reserve_usd": 3198.0247,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-25T07:10:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "38fahLCBnxmmfCSA6UVKNHG7nNGVMeXfrVtFAZ3FZ2qk",
+    "dex": "meteora",
+    "name": "CPX / VSK",
+    "reserve_usd": 1723.0636,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-25T16:51:53Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "7m1zc3BNeKSfsp81NfxU9PwxiaZvBamTjajmEhk8EmRb",
+    "dex": "meteora",
+    "name": "CPX / SOL",
+    "reserve_usd": 1332.1305,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-26T23:51:24Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "7NGg18wXPcjcZGbyv3XRLtqtdis7Bo2aiSJjipg6jAp8",
+    "dex": "meteora",
+    "name": "VSK / CPX",
+    "reserve_usd": 1220.0107,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-26T23:55:09Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "3Yi3piFZoMLgncRRWJABcS7Wkim4VfrYiGeW1eaJHQ6G",
+    "dex": "meteora",
+    "name": "CPX / SOL",
+    "reserve_usd": 1151.7445,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-26T12:19:07Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "G2A6xLhvb6zf5qZxfnLswhrFuheWH4aFiDr3LnjNJxUs",
+    "dex": "meteora",
+    "name": "CPX / SOL",
+    "reserve_usd": 992.7086,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-30T19:09:24Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5yxRKawqQPYbNAPWSqniAiRmKBYc9awz14LGeRZ8Wgmt",
+    "dex": "meteora",
+    "name": "CPX / SWCH",
+    "reserve_usd": 833.7118,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-07-06T09:41:59Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "7cLGe12otsKdxsA49jiGMomAENu5E19RmLZ9pwpMsu5o",
+    "dex": "meteora",
+    "name": "CPX / SOL",
+    "reserve_usd": 472.0376,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-26T22:12:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "FpDq1B5jZy6rwskp3kWLTtZwk9c9frHkwZvsqXoN98Ve",
+    "dex": "meteora",
+    "name": "CPX / SOL",
+    "reserve_usd": 341.6654,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-22T07:43:03Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "F9AnQs2zjbqvrHJH5YiF2QQzdFgcdTKKy7KZkKVj9Zvr",
+    "dex": "meteora",
+    "name": "CPX / USDC",
+    "reserve_usd": 111.0874,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-29T19:04:42Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "3z6CkqSKsfoZAijoZFH5DdVGA6HaVPP6iwUMCyb7B4Cr",
+    "dex": "defituna",
+    "name": "CPX / SOL",
+    "reserve_usd": 89.0332,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-26T21:11:22Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "BqECbt3GktAn8QjbcptqAKB8dZifjA6QUibhmZTtvchy",
+    "dex": "meteora",
+    "name": "CPX / USDC",
+    "reserve_usd": 12.4454,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-26T17:55:36Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "J9dc5eZjZTth7NBP5WxWzdogbtubW4c9iJFvqSbsNBzZ",
+    "dex": "meteora-damm-v2",
+    "name": "CPX / SOL",
+    "reserve_usd": 2.5733,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-11T14:16:49Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9FQ9wQsJaoyS586RiEDucpnTDxqfPQevWyihjG3juKXj",
+    "dex": "meteora-damm-v2",
+    "name": "CSR / CPX",
+    "reserve_usd": 1.6824,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-07-12T03:47:07Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "3ucoY27C1B6y6eu5v3spGT4SaR8kXZXqxxokWwR3U1gM",
+    "dex": "meteora",
+    "name": "AgenC / CPX",
+    "reserve_usd": 0.1679,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-27T15:30:44Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "HCTK4fubZ5nenjCf71ZFQjKocGQ8cX3EWsA6KMH2J2yM",
+    "dex": "meteora-damm-v2",
+    "name": "REL / CPX",
+    "reserve_usd": 1.04704821942736e-07,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-27T02:46:37Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "22Hk8tJvF7zhbu94maXGuc6STUwrfnGxWbZWGWVE33K8",
+    "dex": "meteora-dbc",
+    "name": "CPX / SOL",
+    "reserve_usd": 0.0,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-06-11T14:11:40Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "capix-protocol",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 999935856.87122,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:31:21Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:44:48.253209Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "price_change_pct is from the deepest pool (CPX / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

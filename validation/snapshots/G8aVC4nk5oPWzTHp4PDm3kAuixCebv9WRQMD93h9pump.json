@@ -1,0 +1,230 @@
+{
+ "address": "G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump",
+  "symbol": "RWA",
+  "name": "Real World AI",
+  "label": "borderline",
+  "objective_label": "borderline",
+  "tags": [],
+  "label_reason": "earliest returned pool 778d old (>= 90d); liquidity $56,321.56, 24h volume $6,922.70; borderline: eligible but meets neither dead nor surviving rule",
+  "pool_created_at": "2024-10-24T01:26:11Z",
+  "age_days_at_collection": 778,
+  "pool_count_returned": 8,
+  "liquidity_usd_at_collection": 56321.561988847636,
+  "volume_24h_at_collection": 6922.7027992396,
+  "price_usd": 0.001432726066,
+  "fdv_usd": 1382543.66258916,
+  "collected_at": "2026-12-11T04:29:06Z",
+  "discovery": [
+   "search 'ai' p1"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump + /pools; discovered via search 'ai' p1"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump",
+    "fetched_at": "2026-12-11T04:29:06Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:29:10Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:46:36Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "G8aVC4nk5oPWzTHp4PDm3kAuixCebv9WRQMD93h9pump",
+  "network": "solana",
+  "name": "Real World AI",
+  "symbol": "RWA",
+  "price_usd": 0.001432726066,
+  "fdv_usd": 1382543.66258916,
+  "market_cap_usd": 1382543.66258916,
+  "total_reserve_usd": 56321.561988847636,
+  "volume_24h_usd": 6922.7027992396,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": -1.34,
+   "h24": -7.67
+  },
+  "transactions_24h": {
+   "buys": 14,
+   "sells": 23,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "D7rYGDh5RyP4UXPtW2dSUvg8BYkdPSB1ZdAdBKW1zqnX",
+    "dex": "raydium",
+    "name": "RWA / SOL",
+    "reserve_usd": 112308.3545,
+    "volume_24h_usd": 6922.7027992396,
+    "created_at": "2024-10-24T01:26:11Z",
+    "price_change_24h_pct": -7.67,
+    "transactions_24h": {
+     "buys": 14,
+     "sells": 23,
+     "buyers": 12,
+     "sellers": 17
+    }
+   },
+   {
+    "address": "CnisLGncabUGqxNqkcb74semRDkZfxEMeAwkAYabvtkw",
+    "dex": "meteora",
+    "name": "RWA / SOL",
+    "reserve_usd": 74.2893,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-18T11:20:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "3HaaTJBGePg5XgZ4aLR19JDbq9HPmGAh6dNR51doctrm",
+    "dex": "raydium-clmm",
+    "name": "GME / RWA",
+    "reserve_usd": 30.4606,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-18T07:31:46Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9YGYUv7pkrRfUeu1HanHr19vWpRfRrsUGyTS4XjNAh1T",
+    "dex": "raydium-clmm",
+    "name": "TT / RWA",
+    "reserve_usd": 28.3133,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-05T19:49:51Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "7SynFB6hkcdCgMnivwNJHdrJQigQDWAq22TQs3RQ55iu",
+    "dex": "raydium-clmm",
+    "name": "TSUKI / RWA",
+    "reserve_usd": 15.5392,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-27T06:09:54Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "DkP9wxWZX2AJAnJcvsZtoesFkpYumSwErXGMtorKLS2H",
+    "dex": "meteora",
+    "name": "RWA / SOL",
+    "reserve_usd": 9.5083,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-24T19:13:50Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "ANEPSNGA6n9ACWtvfu8p4fppXd7eMtVFHepSVL6Pv3RM",
+    "dex": "raydium-clmm",
+    "name": "RWA / SOL",
+    "reserve_usd": 9.5029,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-25T13:29:49Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "CfapnWUrUMhfsEEXfL6XST2qXdy9CyJPTpchU8NLAyN5",
+    "dex": "raydium-clmm",
+    "name": "gil / RWA",
+    "reserve_usd": 5.2525,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-26T07:26:01Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "real-world-ai",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 964974181.02883,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:29:10Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:46:36.147493Z"
+   }
+  },
+  "warnings": [
+   "Reserve inconsistency as returned: token total_reserve_usd ($56,322) is less than the deepest pool's reserve ($112,308). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (RWA / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 8 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

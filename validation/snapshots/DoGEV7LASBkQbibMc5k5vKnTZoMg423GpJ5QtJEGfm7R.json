@@ -1,0 +1,412 @@
+{
+ "address": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+  "symbol": "DOGE",
+  "name": "Dogecoin",
+  "label": "surviving",
+  "objective_label": "surviving",
+  "tags": [],
+  "label_reason": "earliest returned pool 94d old (>= 90d); liquidity $415,733.34, 24h volume $324,778.52; surviving: liquidity >= $100,000 and volume >= $25,000",
+  "pool_created_at": "2026-09-07T14:40:24Z",
+  "age_days_at_collection": 94,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 415733.3383745295,
+  "volume_24h_at_collection": 324778.523277565,
+  "price_usd": 0.04766187796,
+  "fdv_usd": 920041.880727955,
+  "collected_at": "2026-12-11T04:31:56Z",
+  "discovery": [
+   "search 'dog' p1",
+   "search 'dog' p3",
+   "search 'dog' p4"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R + /pools; discovered via search 'dog' p1, search 'dog' p3, search 'dog' p4"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+    "fetched_at": "2026-12-11T04:31:56Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:32:00Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:46:12Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+  "network": "solana",
+  "name": "Dogecoin",
+  "symbol": "DOGE",
+  "price_usd": 0.04766187796,
+  "fdv_usd": 920041.880727955,
+  "market_cap_usd": null,
+  "total_reserve_usd": 415733.3383745295,
+  "volume_24h_usd": 324778.523277565,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 1.47,
+   "h6": 1.64,
+   "h24": -2.22
+  },
+  "transactions_24h": {
+   "buys": 2645,
+   "sells": 2626,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "4n9rkpKkPUGFquBh6UXqNYbaCNyBcFq9VwNbutwGX5d6",
+    "dex": "meteora",
+    "name": "DOGE / SOL",
+    "reserve_usd": 113639.7637,
+    "volume_24h_usd": 162748.838821604,
+    "created_at": "2026-09-07T15:12:17Z",
+    "price_change_24h_pct": -2.22,
+    "transactions_24h": {
+     "buys": 551,
+     "sells": 449,
+     "buyers": 271,
+     "sellers": 302
+    }
+   },
+   {
+    "address": "7s9GwyhHTmszPpzYtLaUDFW3LYfuS6XCnFWrGqUk5X4n",
+    "dex": "raydium-clmm",
+    "name": "DOGE / USDC",
+    "reserve_usd": 38610.9844,
+    "volume_24h_usd": 16702.0957440916,
+    "created_at": "2026-09-07T14:40:24Z",
+    "price_change_24h_pct": -2.48,
+    "transactions_24h": {
+     "buys": 562,
+     "sells": 513,
+     "buyers": 66,
+     "sellers": 76
+    }
+   },
+   {
+    "address": "9zuA8cjRTpTksweegVRFFuF7RgoWZ7FiVeU1bsTx8VxC",
+    "dex": "raydium-clmm",
+    "name": "DOGE / SOL",
+    "reserve_usd": 24476.5591,
+    "volume_24h_usd": 17907.1347389018,
+    "created_at": "2026-09-09T20:24:40Z",
+    "price_change_24h_pct": -2.2,
+    "transactions_24h": {
+     "buys": 315,
+     "sells": 217,
+     "buyers": 77,
+     "sellers": 85
+    }
+   },
+   {
+    "address": "EMHscJNh5YAxD7zXEcPiJgniLDdgM8rCbrJBNTnJbakw",
+    "dex": "pumpswap",
+    "name": "Ginnan / DOGE",
+    "reserve_usd": 17789.095,
+    "volume_24h_usd": 2643.9041316356,
+    "created_at": "2026-10-26T15:19:18Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 14,
+     "sells": 12,
+     "buyers": 12,
+     "sellers": 10
+    }
+   },
+   {
+    "address": "4tdiWAfestHKtTSyaaaS3smVyC994a5xyqH47RXvyupz",
+    "dex": "meteora",
+    "name": "DOGE / SOL",
+    "reserve_usd": 13582.5683,
+    "volume_24h_usd": 55984.2866797431,
+    "created_at": "2026-10-22T03:14:58Z",
+    "price_change_24h_pct": -2.44,
+    "transactions_24h": {
+     "buys": 548,
+     "sells": 643,
+     "buyers": 221,
+     "sellers": 283
+    }
+   },
+   {
+    "address": "YX55Rr5rpeE6yryKPc9XiyfQTVu3X9VG5XaL9Vz3HCw",
+    "dex": "meteora",
+    "name": "cbLTC / DOGE",
+    "reserve_usd": 11178.6973,
+    "volume_24h_usd": 2972.7119575477,
+    "created_at": "2026-10-18T20:10:02Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 70,
+     "sells": 159,
+     "buyers": 34,
+     "sellers": 28
+    }
+   },
+   {
+    "address": "CY2UG2rZxL9MLVQTqGtLeRkkhX21QoWZ7DxQQWiwGS4u",
+    "dex": "pump-fun",
+    "name": "DIGGY / DOGE",
+    "reserve_usd": 5298.8835,
+    "volume_24h_usd": 10596.6864427013,
+    "created_at": "2026-12-10T15:24:30Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 109,
+     "sells": 214,
+     "buyers": 52,
+     "sellers": 102
+    }
+   },
+   {
+    "address": "EUWR28SjrjH4py4NB7ycGnkuatEfMJk8MzTL1awtqqEr",
+    "dex": "pump-fun",
+    "name": "DOGEMAS / DOGE",
+    "reserve_usd": 2826.9045,
+    "volume_24h_usd": 1165.6993726117,
+    "created_at": "2026-12-10T14:07:13Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 13,
+     "sells": 5,
+     "buyers": 5,
+     "sellers": 4
+    }
+   },
+   {
+    "address": "A5vxR9mxMtxmB23pq4nS8NF8PD9k8w6wW6M7AfqUMi1x",
+    "dex": "pump-fun",
+    "name": "RIPNDIP / DOGE",
+    "reserve_usd": 2805.1183,
+    "volume_24h_usd": 1138.8545872122,
+    "created_at": "2026-12-11T02:12:06Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 6,
+     "sells": 4,
+     "buyers": 4,
+     "sellers": 3
+    }
+   },
+   {
+    "address": "C5gkDaN2x1BHR599Jh7C3MB79RBrUEpCs6ck7geLjkrd",
+    "dex": "pump-fun",
+    "name": "mDOGE / DOGE",
+    "reserve_usd": 2670.3237,
+    "volume_24h_usd": 2985.4384272623,
+    "created_at": "2026-12-11T03:15:43Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 22,
+     "sells": 19,
+     "buyers": 15,
+     "sellers": 15
+    }
+   },
+   {
+    "address": "Hwi6uxFMLC96F41SUDLWkNP8JyZtFn9qT4CEqjSVdaSw",
+    "dex": "pump-fun",
+    "name": "NOGE / DOGE",
+    "reserve_usd": 2578.4917,
+    "volume_24h_usd": 6679.7593096361,
+    "created_at": "2026-12-10T12:42:04Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 80,
+     "sells": 85,
+     "buyers": 69,
+     "sellers": 69
+    }
+   },
+   {
+    "address": "9wf1ryNy9UFDxA9YPXi6MSS3QfuyqdGJzQcyNYyL4mht",
+    "dex": "pump-fun",
+    "name": "DOGEMAS / DOGE",
+    "reserve_usd": 2494.6985,
+    "volume_24h_usd": 3380.2056203151,
+    "created_at": "2026-12-10T17:31:57Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 29,
+     "sells": 15,
+     "buyers": 8,
+     "sellers": 8
+    }
+   },
+   {
+    "address": "HcHqyjyRSEJ8zD8BRFpDxuWvzY4EtCn8AdGQiQW7qJ4b",
+    "dex": "pump-fun",
+    "name": "SPOT / DOGE",
+    "reserve_usd": 2463.9235,
+    "volume_24h_usd": 1255.9779369193,
+    "created_at": "2026-12-09T22:27:15Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 14,
+     "sells": 15,
+     "buyers": 13,
+     "sellers": 9
+    }
+   },
+   {
+    "address": "7LMxZycbHMQCvmMWwnDpLgdcVz5pedDHnaz237BbFysv",
+    "dex": "pump-fun",
+    "name": "Koda / DOGE",
+    "reserve_usd": 2452.1479,
+    "volume_24h_usd": 1825.5112801634,
+    "created_at": "2026-12-10T23:09:30Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 18,
+     "sells": 12,
+     "buyers": 11,
+     "sellers": 10
+    }
+   },
+   {
+    "address": "CCK1EPvmgrBjYDG7aUFcR3A4iLFVyhGdeExseT87eCx4",
+    "dex": "pump-fun",
+    "name": "PECKS / DOGE",
+    "reserve_usd": 2452.0056,
+    "volume_24h_usd": 1362.506750381,
+    "created_at": "2026-12-11T00:30:37Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 9,
+     "sells": 8,
+     "buyers": 8,
+     "sellers": 7
+    }
+   },
+   {
+    "address": "DBPaUqES2qorUWqW68pzUgBTcB6DK3P5C2ZrjQa4stoc",
+    "dex": "pump-fun",
+    "name": "DOGEMAS / DOGE",
+    "reserve_usd": 2433.5174,
+    "volume_24h_usd": 2347.3593513746,
+    "created_at": "2026-12-10T13:02:57Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 44,
+     "sells": 33,
+     "buyers": 26,
+     "sellers": 24
+    }
+   },
+   {
+    "address": "7PvioYZaPah5tD8X87r83CWw16pi3nwHGjSGgW67B5eC",
+    "dex": "pump-fun",
+    "name": "dogemas / DOGE",
+    "reserve_usd": 2425.8276,
+    "volume_24h_usd": 8861.5577724443,
+    "created_at": "2026-12-10T12:57:35Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 87,
+     "sells": 84,
+     "buyers": 60,
+     "sellers": 60
+    }
+   },
+   {
+    "address": "GxHhZ949ycHKyKAP69opkRNjXH1fk3UzP4jPa2hXdit9",
+    "dex": "pump-fun",
+    "name": "Koda / DOGE",
+    "reserve_usd": 2421.8486,
+    "volume_24h_usd": 5193.2843489338,
+    "created_at": "2026-12-10T23:08:38Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 63,
+     "sells": 61,
+     "buyers": 42,
+     "sellers": 43
+    }
+   },
+   {
+    "address": "BXMbXmSjNdHrL46WTTKqDj8bhcpsvMGqwAZRAAPCrtXv",
+    "dex": "pump-fun",
+    "name": "DOGEMAS / DOGE",
+    "reserve_usd": 2375.0768,
+    "volume_24h_usd": 2776.8017699947,
+    "created_at": "2026-12-10T13:02:02Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 35,
+     "sells": 33,
+     "buyers": 32,
+     "sellers": 32
+    }
+   },
+   {
+    "address": "GHPeF51Nu8V4RQtv5jLybKHWYWuFCweFju2bXWwboT2f",
+    "dex": "pump-fun",
+    "name": "Dodgy / DOGE",
+    "reserve_usd": 2370.0781,
+    "volume_24h_usd": 3534.2756364199,
+    "created_at": "2026-12-10T09:53:31Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 56,
+     "sells": 45,
+     "buyers": 36,
+     "sellers": 35
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": null,
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 8,
+   "supply": 19303503.92093795,
+   "mint_authority": "FCBW5Xs4grHRpDPtfEgtYrBc97QSwBvKUxwJkbt3ZdJZ",
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:32:00Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:46:12.600965Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "price_change_pct is from the deepest pool (DOGE / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

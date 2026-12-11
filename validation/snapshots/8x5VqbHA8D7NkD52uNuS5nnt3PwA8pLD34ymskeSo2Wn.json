@@ -1,0 +1,412 @@
+{
+ "address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+  "symbol": "ZEREBRO",
+  "name": "zerebro",
+  "label": "surviving",
+  "objective_label": "surviving",
+  "tags": [],
+  "label_reason": "earliest returned pool 773d old (>= 90d); liquidity $1,465,779.69, 24h volume $287,728.45; surviving: liquidity >= $100,000 and volume >= $25,000",
+  "pool_created_at": "2024-10-28T19:08:28Z",
+  "age_days_at_collection": 773,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 1465779.6902229008,
+  "volume_24h_at_collection": 287728.448890825,
+  "price_usd": 0.02231546362,
+  "fdv_usd": 22314227.5313746,
+  "collected_at": "2026-12-11T04:31:09Z",
+  "discovery": [
+   "search 'ai' p3",
+   "search 'agent' p1"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn + /pools; discovered via search 'ai' p3, search 'agent' p1"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+    "fetched_at": "2026-12-11T04:31:09Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:31:13Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:43:06Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+  "network": "solana",
+  "name": "zerebro",
+  "symbol": "ZEREBRO",
+  "price_usd": 0.02231546362,
+  "fdv_usd": 22314227.5313746,
+  "market_cap_usd": 22314227.5313746,
+  "total_reserve_usd": 1465779.6902229008,
+  "volume_24h_usd": 287728.448890825,
+  "price_change_pct": {
+   "m5": -0.05,
+   "h1": 0.38,
+   "h6": -0.69,
+   "h24": -4.67
+  },
+  "transactions_24h": {
+   "buys": 2602,
+   "sells": 3305,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
+    "dex": "raydium",
+    "name": "ZEREBRO / SOL",
+    "reserve_usd": 2001551.8614,
+    "volume_24h_usd": 278866.057438818,
+    "created_at": "2024-10-28T19:08:28Z",
+    "price_change_24h_pct": -4.67,
+    "transactions_24h": {
+     "buys": 2065,
+     "sells": 2749,
+     "buyers": 135,
+     "sellers": 157
+    }
+   },
+   {
+    "address": "H6ksMxhWVN916K9E4XLB9JVDPWD69GPk9K4UmxnpMGFU",
+    "dex": "orca",
+    "name": "ZEREBRO / Coinomi",
+    "reserve_usd": 15034.036,
+    "volume_24h_usd": 219.7817622901,
+    "created_at": "2026-05-07T12:32:22Z",
+    "price_change_24h_pct": -5.13,
+    "transactions_24h": {
+     "buys": 61,
+     "sells": 80,
+     "buyers": 21,
+     "sellers": 24
+    }
+   },
+   {
+    "address": "HJaE5WCx4VNrbUa7GhNXNTTe11syxFuLd7YkSWLuvK5E",
+    "dex": "orca",
+    "name": "ZEREBRO / SOL",
+    "reserve_usd": 5703.4869,
+    "volume_24h_usd": 24.7571833445,
+    "created_at": "2024-11-07T22:43:02Z",
+    "price_change_24h_pct": -5.24,
+    "transactions_24h": {
+     "buys": 24,
+     "sells": 9,
+     "buyers": 7,
+     "sellers": 8
+    }
+   },
+   {
+    "address": "45Msjbfm5dS9pwrN1dXyD6guB7fTpKceNgBm2Biye5ht",
+    "dex": "raydium-clmm",
+    "name": "ZEREBRO / SOL",
+    "reserve_usd": 2767.2228,
+    "volume_24h_usd": 40.1249194933,
+    "created_at": "2024-11-19T15:33:35Z",
+    "price_change_24h_pct": -4.94,
+    "transactions_24h": {
+     "buys": 62,
+     "sells": 66,
+     "buyers": 31,
+     "sellers": 28
+    }
+   },
+   {
+    "address": "GHmkQcXZZnsQZJkbf4puaoJZWd2EnVxLdg6yd86mUTu4",
+    "dex": "pump-fun",
+    "name": "QEREBRO / ZEREBRO",
+    "reserve_usd": 2432.8913,
+    "volume_24h_usd": 527.7518820257,
+    "created_at": "2026-12-11T03:25:30Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 9,
+     "sells": 8,
+     "buyers": 8,
+     "sellers": 8
+    }
+   },
+   {
+    "address": "2FDHGS4gs1VYnp73bMfkb7zDAkHCS3h3DbP1WQAGVnsv",
+    "dex": "meteora",
+    "name": "ZEREBRO / SOL",
+    "reserve_usd": 2369.8314,
+    "volume_24h_usd": 169.9695478366,
+    "created_at": "2024-10-31T04:30:00Z",
+    "price_change_24h_pct": -6.64,
+    "transactions_24h": {
+     "buys": 13,
+     "sells": 6,
+     "buyers": 11,
+     "sellers": 6
+    }
+   },
+   {
+    "address": "8Bi5qq1kAs9QSXw5NRuzCxAJ4n65Fx3D9SWf6zXFS3yL",
+    "dex": "pump-fun",
+    "name": "QEREBRO / ZEREBRO",
+    "reserve_usd": 2350.2582,
+    "volume_24h_usd": 480.4359496631,
+    "created_at": "2026-12-10T04:41:37Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 8,
+     "sells": 13,
+     "buyers": 8,
+     "sellers": 8
+    }
+   },
+   {
+    "address": "HYLSNRHpKyghNAKGTA3wwsVfMxXU4FbFawbQauVDzFW1",
+    "dex": "meteora",
+    "name": "ZEREBRO / USDC",
+    "reserve_usd": 1240.741,
+    "volume_24h_usd": 83.072741099,
+    "created_at": "2024-11-24T16:32:31Z",
+    "price_change_24h_pct": -4.88,
+    "transactions_24h": {
+     "buys": 58,
+     "sells": 111,
+     "buyers": 40,
+     "sellers": 66
+    }
+   },
+   {
+    "address": "BdCKbT3SYsjtE89LQWEmr6zE6HKkwUpo8mCh6REiWf3",
+    "dex": "raydium-clmm",
+    "name": "ZEREBRO / SOL",
+    "reserve_usd": 1144.4014,
+    "volume_24h_usd": 7.1141317654,
+    "created_at": "2024-10-29T12:49:48Z",
+    "price_change_24h_pct": -5.06,
+    "transactions_24h": {
+     "buys": 39,
+     "sells": 15,
+     "buyers": 23,
+     "sellers": 10
+    }
+   },
+   {
+    "address": "BXvwBbCN4YSzu4nRfUwAPCN1xtu4DapKNdWjxUsduKEe",
+    "dex": "orca",
+    "name": "ZEREBRO / SOL",
+    "reserve_usd": 845.1249,
+    "volume_24h_usd": 37.4635783814,
+    "created_at": "2024-12-03T11:23:37Z",
+    "price_change_24h_pct": -5.48,
+    "transactions_24h": {
+     "buys": 78,
+     "sells": 83,
+     "buyers": 30,
+     "sellers": 32
+    }
+   },
+   {
+    "address": "4QVFthabaf3mpLmbY3Kh5YwCXovtSSVjWxWMWEKQSpFh",
+    "dex": "raydium-clmm",
+    "name": "ZEREBRO / LIQENG",
+    "reserve_usd": 413.0899,
+    "volume_24h_usd": 0.6963250941,
+    "created_at": "2026-07-03T01:03:36Z",
+    "price_change_24h_pct": -4.52,
+    "transactions_24h": {
+     "buys": 6,
+     "sells": 7,
+     "buyers": 3,
+     "sellers": 5
+    }
+   },
+   {
+    "address": "Hz28bcGzyqc6KQzEmyFUCsrMFGEAk56PVN556f7rdNmf",
+    "dex": "meteora",
+    "name": "arc / ZEREBRO",
+    "reserve_usd": 347.6784,
+    "volume_24h_usd": 35.433797659,
+    "created_at": "2025-01-02T11:19:28Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 34,
+     "sells": 10,
+     "buyers": 12,
+     "sellers": 4
+    }
+   },
+   {
+    "address": "MFXyvQji1MmMHC13oEFjd51ytZNiZ227UnesSGTAsfa",
+    "dex": "meteora",
+    "name": "ZEREBRO / SOL",
+    "reserve_usd": 342.6514,
+    "volume_24h_usd": 9.3431502211,
+    "created_at": "2024-12-14T08:22:00Z",
+    "price_change_24h_pct": -4.38,
+    "transactions_24h": {
+     "buys": 3,
+     "sells": 2,
+     "buyers": 3,
+     "sellers": 2
+    }
+   },
+   {
+    "address": "ASabJibAaE96ZSQu5WCVAmKgvhfeJaZ3hxytAH7QaKXZ",
+    "dex": "meteora",
+    "name": "ZEREBRO / USDT",
+    "reserve_usd": 293.3269,
+    "volume_24h_usd": 46.2071787717,
+    "created_at": "2026-10-03T08:26:41Z",
+    "price_change_24h_pct": -2.55,
+    "transactions_24h": {
+     "buys": 83,
+     "sells": 100,
+     "buyers": 52,
+     "sellers": 58
+    }
+   },
+   {
+    "address": "HzTqFyhWV2a6zzUfTG8AD1zaW1xrtsuBADrnrCVRmDhz",
+    "dex": "meteora",
+    "name": "GOAT / ZEREBRO",
+    "reserve_usd": 257.5992,
+    "volume_24h_usd": 18.8150166423,
+    "created_at": "2024-11-25T22:08:27Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 3,
+     "sells": 9,
+     "buyers": 3,
+     "sellers": 7
+    }
+   },
+   {
+    "address": "DzcRFKrhJXEQRs6auu515swnkdGKntBtpyDXMYcxg9Yo",
+    "dex": "meteora",
+    "name": "ZEREBRO / SOL",
+    "reserve_usd": 207.3084,
+    "volume_24h_usd": 21.1634030884,
+    "created_at": "2024-11-10T02:35:41Z",
+    "price_change_24h_pct": -4.95,
+    "transactions_24h": {
+     "buys": 23,
+     "sells": 13,
+     "buyers": 18,
+     "sellers": 9
+    }
+   },
+   {
+    "address": "Brys9zMezq6uFAqH2D2fSz33yerSzRZRBUSCroHZRxyB",
+    "dex": "raydium",
+    "name": "ZEREBRO / ChatDJT",
+    "reserve_usd": 163.8906,
+    "volume_24h_usd": 1.92621534,
+    "created_at": "2024-11-28T06:18:14Z",
+    "price_change_24h_pct": -3.96,
+    "transactions_24h": {
+     "buys": 8,
+     "sells": 5,
+     "buyers": 2,
+     "sellers": 4
+    }
+   },
+   {
+    "address": "HXXuuUnhpfBEDeLMSajR1Wg9WXPKLKb4Rcv1tR5HDguw",
+    "dex": "orca",
+    "name": "arc / ZEREBRO",
+    "reserve_usd": 53.3392,
+    "volume_24h_usd": 1.6799940609,
+    "created_at": "2024-12-20T04:36:00Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 15,
+     "sells": 9,
+     "buyers": 8,
+     "sellers": 7
+    }
+   },
+   {
+    "address": "Bepp6gPUxXKHgCsa9acKZi8iBvhZuHsrU4PppbV8F6rP",
+    "dex": "raydium-clmm",
+    "name": "ZEREBRO / USDC",
+    "reserve_usd": 32.9456,
+    "volume_24h_usd": 0.6031692076,
+    "created_at": "2025-01-24T05:59:23Z",
+    "price_change_24h_pct": -5.07,
+    "transactions_24h": {
+     "buys": 6,
+     "sells": 9,
+     "buyers": 2,
+     "sellers": 7
+    }
+   },
+   {
+    "address": "8vsh8ng5LqY8auuKRutjyimiaeJVzEGD2mNcMiLqq9Ge",
+    "dex": "meteora",
+    "name": "arc / ZEREBRO",
+    "reserve_usd": 22.3352,
+    "volume_24h_usd": 1.3955288276,
+    "created_at": "2025-01-03T03:40:03Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 4,
+     "sells": 1,
+     "buyers": 2,
+     "sellers": 1
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "zerebro",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 999944608.623894,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:31:13Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:43:06.331306Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "Reserve inconsistency as returned: token total_reserve_usd ($1,465,780) is less than the deepest pool's reserve ($2,001,552). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (ZEREBRO / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

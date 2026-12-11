@@ -1,0 +1,413 @@
+{
+ "address": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+  "symbol": "arc",
+  "name": "AI Rig Complex",
+  "label": "surviving",
+  "objective_label": "surviving",
+  "tags": [],
+  "label_reason": "earliest returned pool 730d old (>= 90d); liquidity $1,620,432.04, 24h volume $281,651.66; surviving: liquidity >= $100,000 and volume >= $25,000",
+  "pool_created_at": "2024-12-10T21:40:00Z",
+  "age_days_at_collection": 730,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 1620432.0406995066,
+  "volume_24h_at_collection": 281651.663519031,
+  "price_usd": 0.02681540088,
+  "fdv_usd": 26814910.2094061,
+  "collected_at": "2026-12-11T04:30:39Z",
+  "discovery": [
+   "search 'ai' p1",
+   "search 'ai' p2",
+   "search 'agent' p1"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump + /pools; discovered via search 'ai' p1, search 'ai' p2, search 'agent' p1"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+    "fetched_at": "2026-12-11T04:30:39Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:30:43Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:45:06Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+  "network": "solana",
+  "name": "AI Rig Complex",
+  "symbol": "arc",
+  "price_usd": 0.02681540088,
+  "fdv_usd": 26814910.2094061,
+  "market_cap_usd": 26814910.2094061,
+  "total_reserve_usd": 1620432.0406995066,
+  "volume_24h_usd": 281651.663519031,
+  "price_change_pct": {
+   "m5": -0.16,
+   "h1": -0.29,
+   "h6": -1.51,
+   "h24": -6.94
+  },
+  "transactions_24h": {
+   "buys": 2249,
+   "sells": 2659,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "J3b6dvheS2Y1cbMtVz5TCWXNegSjJDbUKxdUVDPoqmS7",
+    "dex": "raydium",
+    "name": "arc / SOL",
+    "reserve_usd": 2230341.522,
+    "volume_24h_usd": 277843.912629498,
+    "created_at": "2026-05-01T00:00:00Z",
+    "price_change_24h_pct": -6.94,
+    "transactions_24h": {
+     "buys": 1595,
+     "sells": 1937,
+     "buyers": 73,
+     "sellers": 45
+    }
+   },
+   {
+    "address": "FAijmttYim75twHhCKyNCH7sEU5QQkiqD3mcg6jF95Eb",
+    "dex": "meteora",
+    "name": "arc / USDC",
+    "reserve_usd": 23707.5546,
+    "volume_24h_usd": 3.9171135229,
+    "created_at": "2024-12-10T22:47:52Z",
+    "price_change_24h_pct": -8.12,
+    "transactions_24h": {
+     "buys": 8,
+     "sells": 27,
+     "buyers": 7,
+     "sellers": 15
+    }
+   },
+   {
+    "address": "57mP5WoNrg3uiGFUdoeYr2CPUZak1L2ZgFtyFwoT7K6G",
+    "dex": "orca",
+    "name": "arc / SOL",
+    "reserve_usd": 15331.9443,
+    "volume_24h_usd": 3381.2255075446,
+    "created_at": "2025-01-03T04:04:15Z",
+    "price_change_24h_pct": -6.32,
+    "transactions_24h": {
+     "buys": 492,
+     "sells": 354,
+     "buyers": 148,
+     "sellers": 90
+    }
+   },
+   {
+    "address": "2B8DWvMRMrhYqK32b8jhQZemtA8MZ1e38tpz14mnw7BY",
+    "dex": "orca",
+    "name": "arc / Coinomi",
+    "reserve_usd": 9047.1946,
+    "volume_24h_usd": 204.2086676827,
+    "created_at": "2026-05-09T16:14:07Z",
+    "price_change_24h_pct": -9.09,
+    "transactions_24h": {
+     "buys": 52,
+     "sells": 99,
+     "buyers": 16,
+     "sellers": 36
+    }
+   },
+   {
+    "address": "8THeK8hdXCUzbrqYXP92CXwP1GoqMh3cb3b2XBopvMLQ",
+    "dex": "orca",
+    "name": "arc / SOL",
+    "reserve_usd": 7610.5439,
+    "volume_24h_usd": 0.877685266,
+    "created_at": "2024-12-10T21:59:08Z",
+    "price_change_24h_pct": -2.29,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 16,
+     "buyers": 0,
+     "sellers": 14
+    }
+   },
+   {
+    "address": "4qLjN2jnhCqS741hkkSP1DnznLNe5wA5buJRSUtbSWk7",
+    "dex": "meteora",
+    "name": "arc / SOL",
+    "reserve_usd": 4847.1287,
+    "volume_24h_usd": 43.5762050533,
+    "created_at": "2024-12-10T21:56:09Z",
+    "price_change_24h_pct": -6.69,
+    "transactions_24h": {
+     "buys": 10,
+     "sells": 15,
+     "buyers": 7,
+     "sellers": 10
+    }
+   },
+   {
+    "address": "Gbm2NtASYarSKuhZQjAmL3ZdoULghD4ZBYq8vayuQFR4",
+    "dex": "meteora",
+    "name": "arc / SOL",
+    "reserve_usd": 2322.1129,
+    "volume_24h_usd": 19.050869347,
+    "created_at": "2024-12-10T21:40:16Z",
+    "price_change_24h_pct": -7.06,
+    "transactions_24h": {
+     "buys": 7,
+     "sells": 7,
+     "buyers": 4,
+     "sellers": 3
+    }
+   },
+   {
+    "address": "92J3X46dbnoPs25Vc3fr5m1xt9GVrQddqiPD9uzXQHH",
+    "dex": "meteora",
+    "name": "arc / SOL",
+    "reserve_usd": 2101.7964,
+    "volume_24h_usd": 64.0903748705,
+    "created_at": "2025-01-12T15:28:58Z",
+    "price_change_24h_pct": -6.72,
+    "transactions_24h": {
+     "buys": 25,
+     "sells": 22,
+     "buyers": 10,
+     "sellers": 8
+    }
+   },
+   {
+    "address": "9T9YJUY3yoi4rAF3FCukHDHTiYJ1UA1S8q8VgwxJVSHA",
+    "dex": "raydium-clmm",
+    "name": "arc / SOL",
+    "reserve_usd": 1899.0658,
+    "volume_24h_usd": 0.9906627686,
+    "created_at": "2024-12-10T21:40:00Z",
+    "price_change_24h_pct": -3.64,
+    "transactions_24h": {
+     "buys": 4,
+     "sells": 13,
+     "buyers": 4,
+     "sellers": 12
+    }
+   },
+   {
+    "address": "5azpePhMvTTkpDvc7pykmSZ75HBLGaSycKwVCwFmQ6Pa",
+    "dex": "meteora-damm-v2",
+    "name": "Circuit / arc",
+    "reserve_usd": 776.4465,
+    "volume_24h_usd": 2.5332966489,
+    "created_at": "2025-08-11T01:10:02Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 7,
+     "buyers": 0,
+     "sellers": 6
+    }
+   },
+   {
+    "address": "Hz28bcGzyqc6KQzEmyFUCsrMFGEAk56PVN556f7rdNmf",
+    "dex": "meteora",
+    "name": "arc / ZEREBRO",
+    "reserve_usd": 347.6784,
+    "volume_24h_usd": 35.433797659,
+    "created_at": "2025-01-02T11:19:28Z",
+    "price_change_24h_pct": -7.94,
+    "transactions_24h": {
+     "buys": 10,
+     "sells": 34,
+     "buyers": 4,
+     "sellers": 12
+    }
+   },
+   {
+    "address": "Cx9bpzPHi7ofbWgC36xdRUaG3dQhaAutfoEVVakGSu3c",
+    "dex": "meteora",
+    "name": "GRIFFAIN / arc",
+    "reserve_usd": 195.2339,
+    "volume_24h_usd": 15.5224789049,
+    "created_at": "2024-12-15T06:53:42Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 5,
+     "sells": 13,
+     "buyers": 2,
+     "sellers": 9
+    }
+   },
+   {
+    "address": "7GF7nYq7Efxn92Q9oDoHB5RrNVk2sECThCfjHUrgSLmx",
+    "dex": "orca",
+    "name": "GRIFFAIN / arc",
+    "reserve_usd": 167.8142,
+    "volume_24h_usd": 1.3638358395,
+    "created_at": "2024-12-20T04:10:29Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 8,
+     "sells": 15,
+     "buyers": 7,
+     "sellers": 13
+    }
+   },
+   {
+    "address": "3rhR9SS88de6epMgYCprNk8NLvBx1aAnFmarZeEngvyS",
+    "dex": "orca",
+    "name": "arc / Fartcoin",
+    "reserve_usd": 133.8394,
+    "volume_24h_usd": 7.8672064587,
+    "created_at": "2025-01-03T16:26:27Z",
+    "price_change_24h_pct": -5.35,
+    "transactions_24h": {
+     "buys": 12,
+     "sells": 32,
+     "buyers": 8,
+     "sellers": 15
+    }
+   },
+   {
+    "address": "LskB5o8G7piBuudchGcKBg5JL4AwoKc6urnWdo5wH5y",
+    "dex": "meteora",
+    "name": "arc / Anon",
+    "reserve_usd": 117.4867,
+    "volume_24h_usd": 3.2438365014,
+    "created_at": "2025-03-14T14:05:42Z",
+    "price_change_24h_pct": 0.69,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 2,
+     "buyers": 0,
+     "sellers": 2
+    }
+   },
+   {
+    "address": "D3PonjYXnjcGLjVrALumqNz6uA2AK96THPWZ6NLqNpSd",
+    "dex": "meteora",
+    "name": "Pawel / arc",
+    "reserve_usd": 82.125,
+    "volume_24h_usd": 2.1374865878,
+    "created_at": "2025-01-02T10:08:00Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 7,
+     "sells": 16,
+     "buyers": 4,
+     "sellers": 12
+    }
+   },
+   {
+    "address": "F7K8qTwiNaD4WG1iZAMDY42jt8nC8UjcJt6Ug9F6EB2h",
+    "dex": "meteora",
+    "name": "AVA / arc",
+    "reserve_usd": 75.1081,
+    "volume_24h_usd": 9.0833607203,
+    "created_at": "2025-01-14T15:39:39Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 2,
+     "sells": 16,
+     "buyers": 2,
+     "sellers": 6
+    }
+   },
+   {
+    "address": "9gPSZht4FjvdiP3Kdr2TX7fhsuy6YivwPMWfWdqwX97Z",
+    "dex": "meteora",
+    "name": "AVA / arc",
+    "reserve_usd": 58.9782,
+    "volume_24h_usd": 4.667057592,
+    "created_at": "2025-01-17T11:38:03Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 1,
+     "sells": 15,
+     "buyers": 1,
+     "sellers": 9
+    }
+   },
+   {
+    "address": "HXXuuUnhpfBEDeLMSajR1Wg9WXPKLKb4Rcv1tR5HDguw",
+    "dex": "orca",
+    "name": "arc / ZEREBRO",
+    "reserve_usd": 53.2202,
+    "volume_24h_usd": 1.7779873949,
+    "created_at": "2024-12-20T04:36:00Z",
+    "price_change_24h_pct": -6.29,
+    "transactions_24h": {
+     "buys": 10,
+     "sells": 15,
+     "buyers": 8,
+     "sellers": 8
+    }
+   },
+   {
+    "address": "8vsh8ng5LqY8auuKRutjyimiaeJVzEGD2mNcMiLqq9Ge",
+    "dex": "meteora",
+    "name": "arc / ZEREBRO",
+    "reserve_usd": 22.3352,
+    "volume_24h_usd": 1.3955288276,
+    "created_at": "2025-01-03T03:40:03Z",
+    "price_change_24h_pct": -7.8,
+    "transactions_24h": {
+     "buys": 1,
+     "sells": 4,
+     "buyers": 1,
+     "sellers": 2
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "ai-rig-complex",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 999981701.725697,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:30:43Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:45:06.160478Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "Reserve inconsistency as returned: token total_reserve_usd ($1,620,432) is less than the deepest pool's reserve ($2,230,342). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (arc / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

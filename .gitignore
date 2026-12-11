@@ -1,0 +1,25 @@
+# Secrets: never
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Runtime caches and watch state (recorded validation snapshots/results ARE
+# committed, for reproducibility; response caches are not)
+.cache/
+validation/.cache/
+watchlist.txt
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# Locally generated demo renders (the submitted video is hosted separately;
+# docs/DEMO_SCRIPT.md and docs/screenshots/ are the tracked record)
+demo/
+alerts/
+*.mp4

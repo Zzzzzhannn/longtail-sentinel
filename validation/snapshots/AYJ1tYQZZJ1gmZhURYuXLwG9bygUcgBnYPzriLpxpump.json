@@ -1,0 +1,171 @@
+{
+ "address": "AYJ1tYQZZJ1gmZhURYuXLwG9bygUcgBnYPzriLpxpump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "AYJ1tYQZZJ1gmZhURYuXLwG9bygUcgBnYPzriLpxpump",
+  "symbol": "MOONDOGECOIN",
+  "name": "Moon Doge Coin",
+  "label": "dead",
+  "objective_label": "dead",
+  "tags": [],
+  "label_reason": "earliest returned pool 133d old (>= 90d); liquidity $1,710.71, 24h volume $1,387.16; dead: liquidity < $2,000 and volume < $5,000",
+  "pool_created_at": "2026-07-30T13:53:00Z",
+  "age_days_at_collection": 133,
+  "pool_count_returned": 3,
+  "liquidity_usd_at_collection": 1710.7107198316803,
+  "volume_24h_at_collection": 1387.1622569828,
+  "price_usd": 2.117913107e-06,
+  "fdv_usd": 2101.212203794,
+  "collected_at": "2026-12-11T04:30:11Z",
+  "discovery": [
+   "search 'moon' p1"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/AYJ1tYQZZJ1gmZhURYuXLwG9bygUcgBnYPzriLpxpump + /pools; discovered via search 'moon' p1"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/AYJ1tYQZZJ1gmZhURYuXLwG9bygUcgBnYPzriLpxpump",
+    "fetched_at": "2026-12-11T04:30:11Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/AYJ1tYQZZJ1gmZhURYuXLwG9bygUcgBnYPzriLpxpump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:30:15Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:43:18Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "AYJ1tYQZZJ1gmZhURYuXLwG9bygUcgBnYPzriLpxpump",
+  "network": "solana",
+  "name": "Moon Doge Coin",
+  "symbol": "MOONDOGECOIN",
+  "price_usd": 2.117913107e-06,
+  "fdv_usd": 2101.212203794,
+  "market_cap_usd": 2101.212203794,
+  "total_reserve_usd": 1710.7107198316803,
+  "volume_24h_usd": 1387.1622569828,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": -0.09,
+   "h24": -30.76
+  },
+  "transactions_24h": {
+   "buys": 22,
+   "sells": 26,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "5rCqL4src5PYcbd7VoMWvCh4oZyaFDEmyiCD7RaFGmaY",
+    "dex": "pumpswap",
+    "name": "MOONDOGECOIN / SOL",
+    "reserve_usd": 2419.663,
+    "volume_24h_usd": 1387.1622569828,
+    "created_at": "2026-07-30T13:53:00Z",
+    "price_change_24h_pct": -30.76,
+    "transactions_24h": {
+     "buys": 22,
+     "sells": 26,
+     "buyers": 18,
+     "sellers": 24
+    }
+   },
+   {
+    "address": "HUAxRZC79AHnsndftyA2GNSNi15BhkCGFddDTCk3iMmn",
+    "dex": "meteora",
+    "name": "MOONDOGECOIN / SOL",
+    "reserve_usd": 2.2842,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-07-30T19:19:55Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "CFnZ851LGgR9VJW2j8PbYZ5eqiLML3ZKkMfccPvsfDt4",
+    "dex": "pump-fun",
+    "name": "MOONDOGECOIN / SOL",
+    "reserve_usd": 0.0,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-07-30T13:53:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "moon-doge-coin",
+  "onchain": {
+   "program": "token-2022",
+   "decimals": 6,
+   "supply": 992114453.124705,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [
+    "metadataPointer",
+    "tokenMetadata"
+   ],
+   "extension_details": {
+    "metadataPointer": {
+     "authority": null,
+     "metadataAddress": "AYJ1tYQZZJ1gmZhURYuXLwG9bygUcgBnYPzriLpxpump"
+    },
+    "tokenMetadata": {
+     "additionalMetadata": [],
+     "mint": "AYJ1tYQZZJ1gmZhURYuXLwG9bygUcgBnYPzriLpxpump",
+     "name": "Moon Doge Coin",
+     "symbol": "MOONDOGECOIN",
+     "updateAuthority": null,
+     "uri": "https://ipfs.io/ipfs/bafkreigedcf7awjalxmi4kwe2ur6yeveiezk6ydnxwcz2rdf7l3zrahjqq"
+    }
+   },
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:30:15Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:43:18.300891Z"
+   }
+  },
+  "warnings": [
+   "Reserve inconsistency as returned: token total_reserve_usd ($1,711) is less than the deepest pool's reserve ($2,420). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (MOONDOGECOIN / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 3 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "address": "6x4G1SqbPTWkqmZ4VAWVgoZ1jmA7TqJUSHnKyqsHpump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "6x4G1SqbPTWkqmZ4VAWVgoZ1jmA7TqJUSHnKyqsHpump",
+  "symbol": "PEPARK",
+  "name": "PEPE Parker",
+  "label": "dead",
+  "objective_label": "dead",
+  "tags": [],
+  "label_reason": "earliest returned pool 130d old (>= 90d); liquidity $16,176.60, 24h volume $70.18; dead: volume < $100 at any liquidity",
+  "pool_created_at": "2026-08-02T11:46:39Z",
+  "age_days_at_collection": 130,
+  "pool_count_returned": 2,
+  "liquidity_usd_at_collection": 16176.597371858568,
+  "volume_24h_at_collection": 70.1758594916,
+  "price_usd": 6.309845222e-05,
+  "fdv_usd": 55270.8617670479,
+  "collected_at": "2026-12-11T04:30:19Z",
+  "discovery": [
+   "search 'pepe' p4"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/6x4G1SqbPTWkqmZ4VAWVgoZ1jmA7TqJUSHnKyqsHpump + /pools; discovered via search 'pepe' p4"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/6x4G1SqbPTWkqmZ4VAWVgoZ1jmA7TqJUSHnKyqsHpump",
+    "fetched_at": "2026-12-11T04:30:19Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/6x4G1SqbPTWkqmZ4VAWVgoZ1jmA7TqJUSHnKyqsHpump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:30:23Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:44:36Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "6x4G1SqbPTWkqmZ4VAWVgoZ1jmA7TqJUSHnKyqsHpump",
+  "network": "solana",
+  "name": "PEPE Parker",
+  "symbol": "PEPARK",
+  "price_usd": 6.309845222e-05,
+  "fdv_usd": 55270.8617670479,
+  "market_cap_usd": 55270.8617670479,
+  "total_reserve_usd": 16176.597371858568,
+  "volume_24h_usd": 70.1758594916,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 1.38,
+   "h6": -0.46,
+   "h24": -3.72
+  },
+  "transactions_24h": {
+   "buys": 79,
+   "sells": 58,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "HCAZia1gVGy1hrfWR2FyLAXZFzC1REfDcPwC2MHao5rm",
+    "dex": "pumpswap",
+    "name": "PEPARK / SOL",
+    "reserve_usd": 30442.311,
+    "volume_24h_usd": 70.1758594916,
+    "created_at": "2026-08-04T01:28:30Z",
+    "price_change_24h_pct": -3.72,
+    "transactions_24h": {
+     "buys": 79,
+     "sells": 58,
+     "buyers": 35,
+     "sellers": 44
+    }
+   },
+   {
+    "address": "5KSFC65T79CDX4PdCQL599FaNt8DVp6XH8ybLeoZqrUJ",
+    "dex": "pump-fun",
+    "name": "PEPARK / SOL",
+    "reserve_usd": 0.0,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-08-02T11:46:39Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "pepe-parker",
+  "onchain": {
+   "program": "token-2022",
+   "decimals": 6,
+   "supply": 875946395.17948,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [
+    "metadataPointer",
+    "tokenMetadata"
+   ],
+   "extension_details": {
+    "metadataPointer": {
+     "authority": null,
+     "metadataAddress": "6x4G1SqbPTWkqmZ4VAWVgoZ1jmA7TqJUSHnKyqsHpump"
+    },
+    "tokenMetadata": {
+     "additionalMetadata": [],
+     "mint": "6x4G1SqbPTWkqmZ4VAWVgoZ1jmA7TqJUSHnKyqsHpump",
+     "name": "PEPE Parker",
+     "symbol": "PEPARK",
+     "updateAuthority": null,
+     "uri": "https://ipfs.io/ipfs/bafkreie3xir7aysjs4s7kbqvkups7puqhcdxwt3xmoawijjaxzfcleij6q"
+    }
+   },
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:30:23Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:44:36.173578Z"
+   }
+  },
+  "warnings": [
+   "Reserve inconsistency as returned: token total_reserve_usd ($16,177) is less than the deepest pool's reserve ($30,442). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (PEPARK / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 2 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

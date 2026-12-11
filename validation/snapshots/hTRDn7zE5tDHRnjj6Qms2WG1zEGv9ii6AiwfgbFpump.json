@@ -1,0 +1,395 @@
+{
+ "address": "hTRDn7zE5tDHRnjj6Qms2WG1zEGv9ii6AiwfgbFpump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "hTRDn7zE5tDHRnjj6Qms2WG1zEGv9ii6AiwfgbFpump",
+  "symbol": "DEEP",
+  "name": "Deep AI",
+  "label": "dead",
+  "objective_label": "dead",
+  "tags": [],
+  "label_reason": "earliest returned pool 666d old (>= 90d); liquidity $12,651.89, 24h volume $17.61; dead: volume < $100 at any liquidity",
+  "pool_created_at": "2025-02-12T09:13:32Z",
+  "age_days_at_collection": 666,
+  "pool_count_returned": 19,
+  "liquidity_usd_at_collection": 12651.885946232387,
+  "volume_24h_at_collection": 17.6115734062,
+  "price_usd": 1.541972522e-05,
+  "fdv_usd": 15356.2469222383,
+  "collected_at": "2026-12-11T04:32:19Z",
+  "discovery": [
+   "search 'ai' p4"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/hTRDn7zE5tDHRnjj6Qms2WG1zEGv9ii6AiwfgbFpump + /pools; discovered via search 'ai' p4"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hTRDn7zE5tDHRnjj6Qms2WG1zEGv9ii6AiwfgbFpump",
+    "fetched_at": "2026-12-11T04:32:19Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hTRDn7zE5tDHRnjj6Qms2WG1zEGv9ii6AiwfgbFpump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:32:23Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:45:30Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "hTRDn7zE5tDHRnjj6Qms2WG1zEGv9ii6AiwfgbFpump",
+  "network": "solana",
+  "name": "Deep AI",
+  "symbol": "DEEP",
+  "price_usd": 1.541972522e-05,
+  "fdv_usd": 15356.2469222383,
+  "market_cap_usd": 15356.2469222383,
+  "total_reserve_usd": 12651.885946232387,
+  "volume_24h_usd": 17.6115734062,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": 0.0,
+   "h24": -2.05
+  },
+  "transactions_24h": {
+   "buys": 2,
+   "sells": 4,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "3eGxLTiyoDwoRc9vnzSERz2yqf66xgBQgHBJu4EDSNWt",
+    "dex": "raydium",
+    "name": "DEEP / SOL",
+    "reserve_usd": 18117.1885,
+    "volume_24h_usd": 17.6115734062,
+    "created_at": "2025-02-12T09:13:32Z",
+    "price_change_24h_pct": -2.05,
+    "transactions_24h": {
+     "buys": 2,
+     "sells": 4,
+     "buyers": 1,
+     "sellers": 4
+    }
+   },
+   {
+    "address": "7eEanpkWJ1HCewqixQAmN4ohMfqAHFVMPJ9kV1McyqdR",
+    "dex": "meteora",
+    "name": "DEEP / SOL",
+    "reserve_usd": 3037.5253,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-14T16:47:51Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "DxJNpmmHKKpussNKdCqU6QxNM4aeYChGvg99hYU4WnB9",
+    "dex": "orca",
+    "name": "DEEP / SOL",
+    "reserve_usd": 1019.5454,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-16T11:55:36Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "CXCAS7JsRPz5ptdHsHY9pwSSFnBfPH5StyRngCDFPwEy",
+    "dex": "meteora",
+    "name": "DEEP / SOL",
+    "reserve_usd": 327.9625,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-16T08:22:57Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9eAJyp5VtqT5TuZUBGsA9EwP9qJKP9op48q7mj8bzR1M",
+    "dex": "meteora",
+    "name": "DEEP / SOL",
+    "reserve_usd": 287.0358,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-12T09:19:26Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "Bb7JmGUu2ZscMa6gqXEVJgL14fgZmiFLbbSHfD54NPKj",
+    "dex": "orca",
+    "name": "DEEP / SOL",
+    "reserve_usd": 124.0251,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-14T16:33:31Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "GxvAsEYxABax7jzS36rnB9cP2p9TcEmcunBKjnKyTEeU",
+    "dex": "meteora",
+    "name": "DEEP / SOL",
+    "reserve_usd": 111.7156,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-14T10:23:32Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "AmzteUutbLYtzbGeJ4GSNnp9PD3isuTUCvvMBK7akZY9",
+    "dex": "meteora",
+    "name": "DEEP / USDC",
+    "reserve_usd": 101.1438,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-12T10:30:03Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "AeeXivGCxcqA4AzqnXzVWdQcf5WXtUHcQo1Y7My3CEwa",
+    "dex": "raydium-clmm",
+    "name": "DEEP / SOL",
+    "reserve_usd": 72.171,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-15T00:36:46Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "GYzFn2L3kkQ685stT8m1NvBQE4dQaUTZG66ombSqVYj7",
+    "dex": "raydium-clmm",
+    "name": "DEEP / SOL",
+    "reserve_usd": 60.7808,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-15T10:32:40Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "J6gHq1aNzR8hJumWPVNirydLxBZ4AZqRYtLPMWYbsMFc",
+    "dex": "raydium-clmm",
+    "name": "DEEP / SOL",
+    "reserve_usd": 39.5026,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-14T20:43:21Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "Af2MCj5FjiroEoTu6DMfCbXk2MtRaWbjCX18VV5bUqdH",
+    "dex": "raydium-clmm",
+    "name": "DEEP / SOL",
+    "reserve_usd": 26.3696,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-03-08T02:13:30Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "2rJgAzSAeksZKGY4coiD2CrRCVNySmGiaAHsmC7uzJCG",
+    "dex": "raydium-clmm",
+    "name": "DEEP / SOL",
+    "reserve_usd": 23.6321,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-14T16:15:59Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "FSi3ZzeWLYPy5UTPY4uK27F6H3ukQKFWdQ6iDbRY8hrz",
+    "dex": "meteora",
+    "name": "DEEP / SOL",
+    "reserve_usd": 22.8235,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-15T11:24:02Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "BjU21ZkLoGGPAfNbshXMR6wKuSLsKwTBjdxaszU372fp",
+    "dex": "meteora",
+    "name": "DEEP / SOL",
+    "reserve_usd": 19.766,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-12T10:23:23Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "2Tju65N4Q1atCuGqpHqa5dXwvwdWyLiQWFP8GiTuUa7d",
+    "dex": "orca",
+    "name": "DEEP / IMT",
+    "reserve_usd": 1.189,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-08-22T08:39:51Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "A9o2C4VH4nphkYZyL1sqKRsz3ctAqzRKsV3YxtHqr1dY",
+    "dex": "pumpswap",
+    "name": "DEEP / IMT",
+    "reserve_usd": 0.9167,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-08-02T04:25:29Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "ESj9CjfUkQ6JTSPMRVLv2W4g9RAHQz8JirtrzUMPAFwD",
+    "dex": "pumpswap",
+    "name": "IMT / DEEP",
+    "reserve_usd": 0.8374,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-06-08T18:25:08Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "DBvcysGg7J3CRmbE4goSD4xYwJ26H4rcN2pNm8AfDVEJ",
+    "dex": "raydium",
+    "name": "DEEP / SOL",
+    "reserve_usd": 0.0479,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-16T12:02:13Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "deep-ai",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 995883305.304647,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:32:23Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:45:30.488064Z"
+   }
+  },
+  "warnings": [
+   "Reserve inconsistency as returned: token total_reserve_usd ($12,652) is less than the deepest pool's reserve ($18,117). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (DEEP / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 19 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

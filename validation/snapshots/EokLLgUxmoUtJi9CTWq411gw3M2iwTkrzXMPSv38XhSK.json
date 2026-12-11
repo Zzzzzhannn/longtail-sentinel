@@ -1,0 +1,201 @@
+{
+ "address": "EokLLgUxmoUtJi9CTWq411gw3M2iwTkrzXMPSv38XhSK",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "EokLLgUxmoUtJi9CTWq411gw3M2iwTkrzXMPSv38XhSK",
+  "symbol": "GFD",
+  "name": "Golden Fish DAO",
+  "label": "dead",
+  "objective_label": "dead",
+  "tags": [],
+  "label_reason": "earliest returned pool 744d old (>= 90d); liquidity $3,379.41, 24h volume $72.72; dead: volume < $100 at any liquidity",
+  "pool_created_at": "2024-11-26T15:50:07Z",
+  "age_days_at_collection": 744,
+  "pool_count_returned": 5,
+  "liquidity_usd_at_collection": 3379.4140757087216,
+  "volume_24h_at_collection": 72.7237700176,
+  "price_usd": 8.024324009e-06,
+  "fdv_usd": 8723.285017016,
+  "collected_at": "2026-12-11T04:31:01Z",
+  "discovery": [
+   "search 'dao' p2"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/EokLLgUxmoUtJi9CTWq411gw3M2iwTkrzXMPSv38XhSK + /pools; discovered via search 'dao' p2"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EokLLgUxmoUtJi9CTWq411gw3M2iwTkrzXMPSv38XhSK",
+    "fetched_at": "2026-12-11T04:31:01Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EokLLgUxmoUtJi9CTWq411gw3M2iwTkrzXMPSv38XhSK/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:31:05Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:46:00Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "EokLLgUxmoUtJi9CTWq411gw3M2iwTkrzXMPSv38XhSK",
+  "network": "solana",
+  "name": "Golden Fish DAO",
+  "symbol": "GFD",
+  "price_usd": 8.024324009e-06,
+  "fdv_usd": 8723.285017016,
+  "market_cap_usd": null,
+  "total_reserve_usd": 3379.4140757087216,
+  "volume_24h_usd": 72.7237700176,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": 0.0,
+   "h24": 0.0
+  },
+  "transactions_24h": {
+   "buys": 1,
+   "sells": 1,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "9nWUubAfG6dCLCuRsCSq1DbCcGD42Yu4YULtSX9vqK9A",
+    "dex": "daos-fun",
+    "name": "GFD / SOL",
+    "reserve_usd": 5235.1369,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-26T16:17:29Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8Mvt7yVCF8FCMTT6aPzwh8wbLQoVNno5wV7syEKBCx7h",
+    "dex": "raydium",
+    "name": "GFD / SOL",
+    "reserve_usd": 1687.1617,
+    "volume_24h_usd": 72.7237700176,
+    "created_at": "2025-05-25T23:41:24Z",
+    "price_change_24h_pct": 0.56,
+    "transactions_24h": {
+     "buys": 1,
+     "sells": 1,
+     "buyers": 1,
+     "sellers": 1
+    }
+   },
+   {
+    "address": "hABErE3deAmC5bfPKC2vLPH7sofng82EdkyxXETGur3",
+    "dex": "raydium-clmm",
+    "name": "GFD / SOL",
+    "reserve_usd": 51.8298,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-26T16:49:49Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8KTneKjS6T8kNteKr4wXoxgFYncZEdvMYH8ZYx5VKaJ7",
+    "dex": "raydium",
+    "name": "GFD / SOL",
+    "reserve_usd": 25.5305,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-26T16:21:19Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "EzcxkgUksuPx2uLMAeP1LLS8BoYmekxhWbSPe1S3q4xM",
+    "dex": "raydium",
+    "name": "GFD / SOL",
+    "reserve_usd": 0.7327,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-26T15:50:07Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": null,
+  "onchain": {
+   "program": "token-2022",
+   "decimals": 9,
+   "supply": 1086558047.683658,
+   "mint_authority": "BNjgYzah39gVt2kDvvniwMTGSQtqtVGAky2KsHz5mfff",
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [
+    "metadataPointer",
+    "tokenMetadata"
+   ],
+   "extension_details": {
+    "metadataPointer": {
+     "authority": null,
+     "metadataAddress": "EokLLgUxmoUtJi9CTWq411gw3M2iwTkrzXMPSv38XhSK"
+    },
+    "tokenMetadata": {
+     "additionalMetadata": [],
+     "mint": "EokLLgUxmoUtJi9CTWq411gw3M2iwTkrzXMPSv38XhSK",
+     "name": "Golden Fish DAO",
+     "symbol": "GFD",
+     "updateAuthority": "BNjgYzah39gVt2kDvvniwMTGSQtqtVGAky2KsHz5mfff",
+     "uri": "https://ipfs.io/ipfs/bafkreiaxtafgh4vzhy2u4ufe7azdrcltcccc7qg43u4x6ghpvqbf7mvtxu"
+    }
+   },
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:31:05Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:46:00.130865Z"
+   }
+  },
+  "warnings": [
+   "Reserve inconsistency as returned: token total_reserve_usd ($3,379) is less than the deepest pool's reserve ($5,235). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (GFD / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 5 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "address": "2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d",
+  "symbol": "$FROGE",
+  "name": "FROGE",
+  "label": "dead",
+  "objective_label": "dead",
+  "tags": [],
+  "label_reason": "earliest returned pool 386d old (>= 90d); liquidity $2,290.16, 24h volume $51.55; dead: volume < $100 at any liquidity",
+  "pool_created_at": "2025-11-19T18:38:08Z",
+  "age_days_at_collection": 386,
+  "pool_count_returned": 9,
+  "liquidity_usd_at_collection": 2290.160974238775,
+  "volume_24h_at_collection": 51.5489897024,
+  "price_usd": 3.893556269e-06,
+  "fdv_usd": 3893.5562692709,
+  "collected_at": "2026-12-11T04:29:37Z",
+  "discovery": [
+   "search 'frog' p3"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d + /pools; discovered via search 'frog' p3"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d",
+    "fetched_at": "2026-12-11T04:29:37Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:29:41Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:45:00Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "2bNQko1C2wYfexfe9MBnd7SwwaQC6vyEXdhMkhBWEN4d",
+  "network": "solana",
+  "name": "FROGE",
+  "symbol": "$FROGE",
+  "price_usd": 3.893556269e-06,
+  "fdv_usd": 3893.5562692709,
+  "market_cap_usd": null,
+  "total_reserve_usd": 2290.160974238775,
+  "volume_24h_usd": 51.5489897024,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": 0.0,
+   "h24": 0.0
+  },
+  "transactions_24h": {
+   "buys": 1,
+   "sells": 1,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "3XnMJfeacAw611QURhReab6MMh3KTkeKKJhAihQx2ciW",
+    "dex": "meteora-damm-v2",
+    "name": "$FROGE / SOL",
+    "reserve_usd": 4304.7805,
+    "volume_24h_usd": 51.5489897024,
+    "created_at": "2025-11-19T18:38:08Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 1,
+     "sells": 1,
+     "buyers": 1,
+     "sellers": 1
+    }
+   },
+   {
+    "address": "DDCfNi337bwo6DHDDRuZuyZ9kkQU1CFqJJpKdUx76Pqg",
+    "dex": "meteora",
+    "name": "$FROGE / SOL",
+    "reserve_usd": 2761.8152,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-02-26T19:57:28Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9t89z2bD4FJZxf7H39x2xfi6aCF9wpM7NgDAGogNJb5w",
+    "dex": "meteora",
+    "name": "$FROGE / SOL",
+    "reserve_usd": 88.0254,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-02-13T12:07:56Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "566Q7kYexAvnc3LoG8uAzUUumHTc1ZmCtmXpmyCFavRs",
+    "dex": "raydium",
+    "name": "$FROGE / SOL",
+    "reserve_usd": 32.6557,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-11-19T19:28:06Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "71ASSW7q3Cfs6xtqqga67jQKnVSpZBKWwWWDHQQAY7MQ",
+    "dex": "meteora-damm-v2",
+    "name": "$FROGE / SOL",
+    "reserve_usd": 8.2086,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-03-25T23:42:33Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "87dBqeiBNzZarRQDRTAahoi2Kh9cpNnr2hEQrRPmrvEt",
+    "dex": "meteora-damm-v2",
+    "name": "$FROGE / SOL",
+    "reserve_usd": 3.9774,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-11-19T18:45:05Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "AgZXBuKv3vtBC8vEorfqUw4hJJd6g2JTWSjsdevVtNK",
+    "dex": "meteora-damm-v2",
+    "name": "$FROGE / SOL",
+    "reserve_usd": 1.6714,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-11-19T18:41:47Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "55VsDyJuVBKSSFwoT9R6HZ62kKcDvuzcUv86tS2ShQXk",
+    "dex": "meteora-damm-v2",
+    "name": "ESR / $FROGE",
+    "reserve_usd": 1.1183,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-07-28T19:17:31Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "E2KwFzASLeYw3WMcsycxqwY4aufC25GZWMYbbKvTNHK7",
+    "dex": "raydium",
+    "name": "$FROGE / SOL",
+    "reserve_usd": 0.3167,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-11-19T19:05:52Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": null,
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 9,
+   "supply": 799994075.9728346,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:29:41Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:45:00.132004Z"
+   }
+  },
+  "warnings": [
+   "Reserve inconsistency as returned: token total_reserve_usd ($2,290) is less than the deepest pool's reserve ($4,305). Both kept verbatim.",
+   "price_change_pct is from the deepest pool ($FROGE / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 9 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

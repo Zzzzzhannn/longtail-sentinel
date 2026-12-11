@@ -1,0 +1,410 @@
+{
+ "address": "GVwpWU5PtJFHS1mH35sHmsRN1XWUwRV3Qo94h5Lepump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "GVwpWU5PtJFHS1mH35sHmsRN1XWUwRV3Qo94h5Lepump",
+  "symbol": "CATGF",
+  "name": "cat girl",
+  "label": "dead",
+  "objective_label": "dead",
+  "tags": [],
+  "label_reason": "earliest returned pool 783d old (>= 90d); liquidity $33,603.20, 24h volume $3.32; dead: volume < $100 at any liquidity",
+  "pool_created_at": "2024-10-18T20:09:24Z",
+  "age_days_at_collection": 783,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 33603.20034869041,
+  "volume_24h_at_collection": 3.3231026122,
+  "price_usd": 1.329024759e-05,
+  "fdv_usd": 13284.4205493602,
+  "collected_at": "2026-12-11T04:29:14Z",
+  "discovery": [
+   "search 'cat' p2"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/GVwpWU5PtJFHS1mH35sHmsRN1XWUwRV3Qo94h5Lepump + /pools; discovered via search 'cat' p2"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/GVwpWU5PtJFHS1mH35sHmsRN1XWUwRV3Qo94h5Lepump",
+    "fetched_at": "2026-12-11T04:29:14Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/GVwpWU5PtJFHS1mH35sHmsRN1XWUwRV3Qo94h5Lepump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:29:18Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:44:42Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "GVwpWU5PtJFHS1mH35sHmsRN1XWUwRV3Qo94h5Lepump",
+  "network": "solana",
+  "name": "cat girl",
+  "symbol": "CATGF",
+  "price_usd": 1.329024759e-05,
+  "fdv_usd": 13284.4205493602,
+  "market_cap_usd": 13284.4205493602,
+  "total_reserve_usd": 33603.20034869041,
+  "volume_24h_usd": 3.3231026122,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": 0.0,
+   "h24": 0.0
+  },
+  "transactions_24h": {
+   "buys": 0,
+   "sells": 1,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "84ZbKMoM8snwqVEv5sHPc4rTMTENpcpn78fUgVnTUrkB",
+    "dex": "meteora",
+    "name": "CATGF / BOBAOPPA",
+    "reserve_usd": 23728.2755,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-24T07:16:55Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "FpLPLeBe7fLhwvTYERhx62E5Hf8H5jGJwdo75AcgfMp7",
+    "dex": "meteora",
+    "name": "CATGF / USDC",
+    "reserve_usd": 22595.359,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-22T03:32:01Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "H6tmQge2jJ9JNd5tQ8Tkx3PZvLAQRBMjGGsidoANrYpF",
+    "dex": "raydium",
+    "name": "CATGF / SOL",
+    "reserve_usd": 17378.2042,
+    "volume_24h_usd": 3.3231026122,
+    "created_at": "2024-10-18T20:09:24Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 1,
+     "buyers": 0,
+     "sellers": 1
+    }
+   },
+   {
+    "address": "3ocXpE2Eb67onwJnZapdEPzC82C6sYLW1PHuu3fM2mXv",
+    "dex": "raydium",
+    "name": "CATGF / SOL",
+    "reserve_usd": 3257.7437,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-24T01:31:49Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9Vx8oZNvMtpZ49pyW4yw7jY7UYF7uJF81BZ5gmJEmog1",
+    "dex": "meteora",
+    "name": "CATGF / SOL",
+    "reserve_usd": 2599.2747,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-20T07:58:32Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "hBTKycrG7r7viquD9v58gU5Tt5eRuHkwn5Her7WMZkY",
+    "dex": "meteora",
+    "name": "CATGF / SOL",
+    "reserve_usd": 2249.4262,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-20T07:24:02Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "2DZLN55f4SH9vgniWaM4kyFY4BYKfMmSWgmao3YPuvYn",
+    "dex": "meteora",
+    "name": "CATGF / USDC",
+    "reserve_usd": 1725.6687,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-24T22:02:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "BwhaWGxUGoqqcKa9WVDh3oEtrMvJ4D8Gt2gbzYqznvCH",
+    "dex": "meteora",
+    "name": "CATGF / SOL",
+    "reserve_usd": 845.7119,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-20T00:52:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5TCkTTDtgWjNtjNrzwi5dCpMZCD3VCunvLnSJga6sKTs",
+    "dex": "raydium",
+    "name": "CATGF / GMika",
+    "reserve_usd": 567.1541,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-23T13:00:25Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "FM8NCqbgtQ2sw5iN9WKPwd6MBAGV4byVuVKAHruZ1qU5",
+    "dex": "meteora",
+    "name": "CATGF / SOL",
+    "reserve_usd": 283.2319,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-20T04:14:33Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8vEFqh54inXgrkKTrZ78Z2PVe78rwrwMErL33pn2BxHK",
+    "dex": "meteora",
+    "name": "CATGF / WMM",
+    "reserve_usd": 217.8457,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-23T13:14:01Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "EDSSxCjNcsmNVYgHLsyjGNgwSikFEH79VKCm6oqqnWVc",
+    "dex": "meteora",
+    "name": "SPOOKY / CATGF",
+    "reserve_usd": 214.5239,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-19T05:10:02Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "HCZDihTDrzUcwpcmMCaZVsNCc7Vtb64EEG9XPmTNaFJZ",
+    "dex": "meteora",
+    "name": "CATGF / SOL",
+    "reserve_usd": 169.4905,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-01T03:52:04Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8kfzh7DjoeQ6XkFnoUnE9XpZRQtpEhXWkoNSNan4w625",
+    "dex": "meteora",
+    "name": "Pepe / CATGF",
+    "reserve_usd": 123.4178,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-19T23:18:02Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "C5bXn63SmdrmsP6W184i2eJBKjVCErons16Vy2gv2Tru",
+    "dex": "meteora",
+    "name": "CATGF / SOL",
+    "reserve_usd": 120.4882,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-20T00:54:43Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "GqYrc2UF94gGUXYvwHAJJdNUYBD9UFpnqX5MYSJQy4b7",
+    "dex": "raydium-clmm",
+    "name": "CATGF / SOL",
+    "reserve_usd": 96.4816,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-22T14:44:42Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "FZbj2hQWksNPFKN3BJ9ZpJJpH8nRd8zNkPocmMKVzmV7",
+    "dex": "meteora",
+    "name": "CATGF / SOL",
+    "reserve_usd": 93.9443,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-25T10:16:38Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "2EQNLqb5jEzPFR7eQUK8q578LA2phWDMZ6ZesM5MPFbF",
+    "dex": "meteora",
+    "name": "Aurora / CATGF",
+    "reserve_usd": 93.4961,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-19T13:50:02Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "6y6voageLxqa4hjtTEafFezaYUf8mc4Sj4iWz6oC2t9V",
+    "dex": "meteora",
+    "name": "GOTHGF / CATGF",
+    "reserve_usd": 92.7122,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-26T22:26:02Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "Hwr11xHUUzAWcKy7k7UDavERv5TDvAZSiBWToiuNgJKN",
+    "dex": "meteora",
+    "name": "CATGF / SOL",
+    "reserve_usd": 72.243,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-10-20T00:42:42Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "cat-girl",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 999561555.511639,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:29:18Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:44:42.237975Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "price_change_pct is from the deepest pool (CATGF / BOBAOPPA), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

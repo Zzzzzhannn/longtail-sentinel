@@ -1,0 +1,411 @@
+{
+ "address": "EfPoo4wWgxKVToit7yX5VtXXBrhao4G8L7vrbKy6pump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "EfPoo4wWgxKVToit7yX5VtXXBrhao4G8L7vrbKy6pump",
+  "symbol": "DEXTER",
+  "name": "Dexter AI",
+  "label": "borderline",
+  "objective_label": "borderline",
+  "tags": [],
+  "label_reason": "earliest returned pool 420d old (>= 90d); liquidity $38,630.30, 24h volume $3,511.82; borderline: eligible but meets neither dead nor surviving rule",
+  "pool_created_at": "2025-10-16T23:48:11Z",
+  "age_days_at_collection": 420,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 38630.29655861333,
+  "volume_24h_at_collection": 3511.8196349726,
+  "price_usd": 0.0002041025686,
+  "fdv_usd": 204079.077776655,
+  "collected_at": "2026-12-11T04:27:14Z",
+  "discovery": [
+   "search 'ai' p1"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/EfPoo4wWgxKVToit7yX5VtXXBrhao4G8L7vrbKy6pump + /pools; discovered via search 'ai' p1"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EfPoo4wWgxKVToit7yX5VtXXBrhao4G8L7vrbKy6pump",
+    "fetched_at": "2026-12-11T04:27:14Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EfPoo4wWgxKVToit7yX5VtXXBrhao4G8L7vrbKy6pump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:27:18Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:43:54Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "EfPoo4wWgxKVToit7yX5VtXXBrhao4G8L7vrbKy6pump",
+  "network": "solana",
+  "name": "Dexter AI",
+  "symbol": "DEXTER",
+  "price_usd": 0.0002041025686,
+  "fdv_usd": 204079.077776655,
+  "market_cap_usd": 204079.077776655,
+  "total_reserve_usd": 38630.29655861333,
+  "volume_24h_usd": 3511.8196349726,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": -2.05,
+   "h24": -6.84
+  },
+  "transactions_24h": {
+   "buys": 17,
+   "sells": 17,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "Csqt5aXbzLcSd13DpY6AYLtRKcU5q1NztAPaM67eLxRo",
+    "dex": "pumpswap",
+    "name": "DEXTER / SOL",
+    "reserve_usd": 53271.4741,
+    "volume_24h_usd": 3511.1659103322,
+    "created_at": "2025-10-16T23:48:11Z",
+    "price_change_24h_pct": -6.84,
+    "transactions_24h": {
+     "buys": 17,
+     "sells": 14,
+     "buyers": 15,
+     "sellers": 11
+    }
+   },
+   {
+    "address": "F9KbYJgwSW3a56QnudQMrmGqhf33YnNx7aekcQnFjtD3",
+    "dex": "meteora",
+    "name": "DEXTER / SOL",
+    "reserve_usd": 3233.2457,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-10-24T15:28:11Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "6cDNThV93HrA5Jcz48xP1C3wzMFjNxGsEsYjzu9wWf9F",
+    "dex": "meteora-damm-v2",
+    "name": "LPPP / DEXTER",
+    "reserve_usd": 2775.5214,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-10-27T22:50:45Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "B1EANQQAaJLvn1ToNgx7Ro5gxVxFcZ6jmpp4a3wiVv9N",
+    "dex": "meteora",
+    "name": "DEXTER / SOL",
+    "reserve_usd": 2749.2042,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-05-14T11:00:30Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8a9nqbyN3ytfFoiT3pGovbvVM6wq7fwHyUsveVvWGADw",
+    "dex": "meteora",
+    "name": "DEXTER / SOL",
+    "reserve_usd": 2476.1013,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-05-18T06:47:57Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8LS7M269hCZHCLUN6g1xN93LsZLuaS5or3P4bVVszL9j",
+    "dex": "meteora",
+    "name": "DEXTER / SOL",
+    "reserve_usd": 1727.3062,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-10-24T16:24:50Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "28qsvuxqk7761JNMhdEjXmbxR3wk4aR4jmfyCw4UHox9",
+    "dex": "meteora-damm-v2",
+    "name": "DEXTER / SOL",
+    "reserve_usd": 1632.4943,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-11-16T13:26:41Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "HvWS1iK822W2AL1VHxP5RfCV5fezdiB5uKGpYbi7mSYH",
+    "dex": "meteora-damm-v2",
+    "name": "DEXTER / SOL",
+    "reserve_usd": 1366.4203,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-10-29T21:27:19Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "EUPYjnfqLwPGGQ6d6X6SLgpWVa1LdWMRzFkXabQAWyCU",
+    "dex": "meteora",
+    "name": "DEXTER / SOL",
+    "reserve_usd": 1315.3055,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-05-13T12:47:05Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "43Wwb6XFXvGY6kLzUszw11bXEVo69eFCowC5CzAs9yPa",
+    "dex": "meteora-damm-v2",
+    "name": "DEXTER / SYRA",
+    "reserve_usd": 1275.678,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-12-28T13:58:46Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9kGQ3XjyNGr1TjmkreVkNY9DoCZX2wiff76ovYvZVLbr",
+    "dex": "meteora-damm-v2",
+    "name": "OPAN / DEXTER",
+    "reserve_usd": 876.6023,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-11-13T15:38:59Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8WsQf8FqHXAx8w28RxjzZUnf9dK3MBgxJYdXgXo3PuBr",
+    "dex": "meteora",
+    "name": "DEXTER / XIAOXIAO",
+    "reserve_usd": 856.6276,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-12-05T19:56:34Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "FjEiz6kp58nnaV7ws4UEmRX3bBx2rNjJXwfZfcsZmRZC",
+    "dex": "meteora-damm-v2",
+    "name": "PFP / DEXTER",
+    "reserve_usd": 825.4656,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-11-13T11:35:12Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "7bNCf7JoKMhwAtnsdDeQYAraecBZAt9XE9DFZum39Jt2",
+    "dex": "meteora-damm-v2",
+    "name": "BOT / DEXTER",
+    "reserve_usd": 808.4531,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-11-13T12:42:05Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "DVrH4tGk9Ua43xrBYDQTbXpXKV45uJPM1MqiQdwcZVPD",
+    "dex": "meteora",
+    "name": "DEXTER / dreams",
+    "reserve_usd": 600.1898,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-01-16T15:39:36Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "GGoQHHe9hpTiQp9CfiPLgK6vMcFrtBL8oJHgaccm7C4p",
+    "dex": "meteora-damm-v2",
+    "name": "Zeroc / DEXTER",
+    "reserve_usd": 594.8063,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-12-16T23:59:47Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5r2d22XoHJdLBXXJBU8f4A3WpSC2HLuLAvqduzEzwEiw",
+    "dex": "meteora-damm-v2",
+    "name": "ZAUTH / DEXTER",
+    "reserve_usd": 558.8572,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-01-06T22:59:28Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "7Du2mBR81eGwYweDjqqrr4m9X2aaHY5LDJiHEK2t884t",
+    "dex": "meteora",
+    "name": "DEXTER / SOL",
+    "reserve_usd": 524.5871,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-10-24T16:29:46Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "4D8shpKzMQ8SJPjE4G83LorxgK7V6rHEUt4GGPwgddSG",
+    "dex": "meteora-damm-v2",
+    "name": "DEXTER / VINE",
+    "reserve_usd": 355.9608,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-12-16T14:50:38Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5mCyBoo7dwrzunwZwHW9tC2mowiLf2i6v8WYhQHV58Px",
+    "dex": "meteora",
+    "name": "DEXTER / KABUTO",
+    "reserve_usd": 30.1128,
+    "volume_24h_usd": 0.6537246404,
+    "created_at": "2025-12-06T05:29:38Z",
+    "price_change_24h_pct": -11.53,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 3,
+     "buyers": 0,
+     "sellers": 3
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "dexter-ai",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 999884906.579629,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:27:18Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:43:54.185625Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "Reserve inconsistency as returned: token total_reserve_usd ($38,630) is less than the deepest pool's reserve ($53,271). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (DEXTER / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

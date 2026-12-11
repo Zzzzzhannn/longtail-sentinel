@@ -1,0 +1,410 @@
+{
+ "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+  "symbol": "ZEC",
+  "name": "Zcash",
+  "label": "surviving",
+  "objective_label": "surviving",
+  "tags": [],
+  "label_reason": "earliest returned pool 419d old (>= 90d); liquidity $6,809,762.46, 24h volume $22,416,123.57; surviving: liquidity >= $100,000 and volume >= $25,000",
+  "pool_created_at": "2025-10-17T18:57:54Z",
+  "age_days_at_collection": 419,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 6809762.463471668,
+  "volume_24h_at_collection": 22416123.5728754,
+  "price_usd": 746.3892498533,
+  "fdv_usd": 78544440.3262452,
+  "collected_at": "2026-12-11T04:30:54Z",
+  "discovery": [
+   "top pools p3"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS + /pools; discovered via top pools p3"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "fetched_at": "2026-12-11T04:30:54Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:30:58Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:45:12Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+  "network": "solana",
+  "name": "Zcash",
+  "symbol": "ZEC",
+  "price_usd": 746.3892498533,
+  "fdv_usd": 78544440.3262452,
+  "market_cap_usd": 78720622.6465315,
+  "total_reserve_usd": 6809762.463471668,
+  "volume_24h_usd": 22416123.5728754,
+  "price_change_pct": {
+   "m5": 0.02,
+   "h1": 0.37,
+   "h6": -1.11,
+   "h24": -6.94
+  },
+  "transactions_24h": {
+   "buys": 36564,
+   "sells": 38534,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+    "dex": "orca",
+    "name": "ZEC / USDC",
+    "reserve_usd": 3053389.0404,
+    "volume_24h_usd": 6659513.7202006,
+    "created_at": "2026-05-01T00:05:06Z",
+    "price_change_24h_pct": -6.94,
+    "transactions_24h": {
+     "buys": 9052,
+     "sells": 10008,
+     "buyers": 287,
+     "sellers": 355
+    }
+   },
+   {
+    "address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+    "dex": "orca",
+    "name": "ZEC / SOL",
+    "reserve_usd": 2846363.2988,
+    "volume_24h_usd": 7439271.13281732,
+    "created_at": "2026-05-09T02:35:31Z",
+    "price_change_24h_pct": -6.86,
+    "transactions_24h": {
+     "buys": 6736,
+     "sells": 7495,
+     "buyers": 608,
+     "sellers": 594
+    }
+   },
+   {
+    "address": "BTccxxTFi7a9xJTE1exKn38Jgie35s6gNeRxd8DM61Rc",
+    "dex": "raydium-clmm",
+    "name": "ZEC / ZCAT",
+    "reserve_usd": 516397.7825,
+    "volume_24h_usd": 230911.278004566,
+    "created_at": "2026-08-30T23:29:55Z",
+    "price_change_24h_pct": -6.23,
+    "transactions_24h": {
+     "buys": 446,
+     "sells": 509,
+     "buyers": 164,
+     "sellers": 129
+    }
+   },
+   {
+    "address": "4GWh5saKgzoukhhj4Rh3p5FmPU6yPuAexV6FaH5JQYfm",
+    "dex": "raydium",
+    "name": "ZEC / MASK",
+    "reserve_usd": 398038.7861,
+    "volume_24h_usd": 125567.13551629,
+    "created_at": "2026-09-23T11:04:23Z",
+    "price_change_24h_pct": -6.42,
+    "transactions_24h": {
+     "buys": 188,
+     "sells": 210,
+     "buyers": 61,
+     "sellers": 116
+    }
+   },
+   {
+    "address": "9ToMYnmEeYKc1AWYAFo8yjPKM1bt3vPhgw1U6qh9RxBd",
+    "dex": "meteora",
+    "name": "ZEC / USDC",
+    "reserve_usd": 353348.6683,
+    "volume_24h_usd": 733177.065996196,
+    "created_at": "2025-10-19T02:50:22Z",
+    "price_change_24h_pct": -6.36,
+    "transactions_24h": {
+     "buys": 841,
+     "sells": 891,
+     "buyers": 90,
+     "sellers": 115
+    }
+   },
+   {
+    "address": "6CcaffJkS4tCaNEgcgVeiEJ6YXiqFfMTwqW4SKtwpfpS",
+    "dex": "zerofi",
+    "name": "ZEC / USDC",
+    "reserve_usd": 240912.4165,
+    "volume_24h_usd": 1371481.33950922,
+    "created_at": "2026-09-13T17:43:11Z",
+    "price_change_24h_pct": -4.01,
+    "transactions_24h": {
+     "buys": 1620,
+     "sells": 1407,
+     "buyers": 627,
+     "sellers": 610
+    }
+   },
+   {
+    "address": "ApoSSiAFFxLYtRoDxCQsm8aagxeaqDARSG3F8ksNneze",
+    "dex": "zerofi",
+    "name": "ZEC / USDC",
+    "reserve_usd": 240874.5574,
+    "volume_24h_usd": 2291193.98278731,
+    "created_at": "2026-06-16T19:50:04Z",
+    "price_change_24h_pct": -3.9,
+    "transactions_24h": {
+     "buys": 2163,
+     "sells": 1495,
+     "buyers": 711,
+     "sellers": 517
+    }
+   },
+   {
+    "address": "ForWDAgkpGS5CnvDN8YBuEcDFtKtuhiu7CDm4bpn15TZ",
+    "dex": "meteora",
+    "name": "ZEC / SOL",
+    "reserve_usd": 211498.0705,
+    "volume_24h_usd": 640192.785806604,
+    "created_at": "2026-05-01T00:00:17Z",
+    "price_change_24h_pct": -7.09,
+    "transactions_24h": {
+     "buys": 2237,
+     "sells": 2139,
+     "buyers": 476,
+     "sellers": 469
+    }
+   },
+   {
+    "address": "CidRADE9zNhmNjEKv8SfvUbnAvRkCi7DQ6UWrqQ4xMrT",
+    "dex": "orca",
+    "name": "HYPE / ZEC",
+    "reserve_usd": 142719.8024,
+    "volume_24h_usd": 390647.284852046,
+    "created_at": "2026-03-08T10:00:05Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 1807,
+     "sells": 1980,
+     "buyers": 100,
+     "sellers": 98
+    }
+   },
+   {
+    "address": "6ejg4aYJM3Mk1t2zBKjbJ43df3s7rBMpC9mgo526K51G",
+    "dex": "pumpswap",
+    "name": "SAPLING / ZEC",
+    "reserve_usd": 138029.0255,
+    "volume_24h_usd": 15041.6527804319,
+    "created_at": "2026-09-25T21:39:14Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 40,
+     "sells": 134,
+     "buyers": 30,
+     "sellers": 40
+    }
+   },
+   {
+    "address": "6oRRewEDBVnrrUu9hira9j9KjDEh3xNHq8YXoGs4CpXi",
+    "dex": "orca",
+    "name": "wNEAR / ZEC",
+    "reserve_usd": 66396.9988,
+    "volume_24h_usd": 84648.5124933034,
+    "created_at": "2026-09-30T17:00:00Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 1379,
+     "sells": 1360,
+     "buyers": 70,
+     "sellers": 79
+    }
+   },
+   {
+    "address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
+    "dex": "raydium",
+    "name": "ZOGE / ZEC",
+    "reserve_usd": 58710.713,
+    "volume_24h_usd": 34056.2743530594,
+    "created_at": "2026-12-07T22:31:03Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 175,
+     "sells": 199,
+     "buyers": 80,
+     "sellers": 124
+    }
+   },
+   {
+    "address": "8WFduUYU7iX94E3ZMejpTXi5TadKh9j5qp5ez5uSBJwa",
+    "dex": "humidifi",
+    "name": "ZEC / USDC",
+    "reserve_usd": 52133.6918,
+    "volume_24h_usd": 1406049.28448423,
+    "created_at": "2026-05-01T00:03:05Z",
+    "price_change_24h_pct": -6.55,
+    "transactions_24h": {
+     "buys": 2142,
+     "sells": 1720,
+     "buyers": 144,
+     "sellers": 154
+    }
+   },
+   {
+    "address": "3BRFxaZBNVwz5FmYCLWjEcozJws1enVzsJvtaCY1oQH5",
+    "dex": "orca",
+    "name": "ZEC / cbBTC",
+    "reserve_usd": 43156.5602,
+    "volume_24h_usd": 117354.992220432,
+    "created_at": "2026-10-01T09:03:07Z",
+    "price_change_24h_pct": -6.89,
+    "transactions_24h": {
+     "buys": 3891,
+     "sells": 4351,
+     "buyers": 479,
+     "sellers": 538
+    }
+   },
+   {
+    "address": "BrxKsMhe5cweBWC1RLzWMmH5ufKLCU1FpygTkSiapnHN",
+    "dex": "meteora",
+    "name": "ZEC / SOL",
+    "reserve_usd": 39445.3201,
+    "volume_24h_usd": 101561.10435522,
+    "created_at": "2025-10-26T16:44:00Z",
+    "price_change_24h_pct": -6.7,
+    "transactions_24h": {
+     "buys": 558,
+     "sells": 587,
+     "buyers": 107,
+     "sellers": 104
+    }
+   },
+   {
+    "address": "2gyt5wrgQqNNYuviocFjuBut9SWPJVaPwZQCCdyLHGFX",
+    "dex": "raydium-clmm",
+    "name": "ZEC / SOL",
+    "reserve_usd": 34294.2032,
+    "volume_24h_usd": 53762.385534919,
+    "created_at": "2026-02-23T00:48:39Z",
+    "price_change_24h_pct": -6.37,
+    "transactions_24h": {
+     "buys": 1462,
+     "sells": 1887,
+     "buyers": 90,
+     "sellers": 92
+    }
+   },
+   {
+    "address": "H6F12gG57TBqUrErq9VoFJYgmDhbvqRPbj4MsbTG6fvy",
+    "dex": "meteora",
+    "name": "ZEC / USDC",
+    "reserve_usd": 30774.0803,
+    "volume_24h_usd": 31870.9168202759,
+    "created_at": "2026-09-23T14:44:00Z",
+    "price_change_24h_pct": -6.23,
+    "transactions_24h": {
+     "buys": 82,
+     "sells": 128,
+     "buyers": 25,
+     "sellers": 34
+    }
+   },
+   {
+    "address": "8eybKAvjKJryVweQLg8SRgwUfdP7wHYJ5yyqgfE82DQA",
+    "dex": "meteora",
+    "name": "ZEC / SOL",
+    "reserve_usd": 26479.9233,
+    "volume_24h_usd": 41444.1651045194,
+    "created_at": "2025-10-17T18:57:54Z",
+    "price_change_24h_pct": -6.55,
+    "transactions_24h": {
+     "buys": 182,
+     "sells": 216,
+     "buyers": 36,
+     "sellers": 39
+    }
+   },
+   {
+    "address": "6jaReAWRd5gYksrxPE4hQUZtAaNzi1v7T3ebWHYQz5Hj",
+    "dex": "raydium",
+    "name": "ZEC / Zpepe",
+    "reserve_usd": 25888.5115,
+    "volume_24h_usd": 37904.5200163099,
+    "created_at": "2026-12-04T17:07:32Z",
+    "price_change_24h_pct": -6.92,
+    "transactions_24h": {
+     "buys": 270,
+     "sells": 417,
+     "buyers": 114,
+     "sellers": 138
+    }
+   },
+   {
+    "address": "6pm6pJ6wAGvRtrN4thGUijpKiJJPduJFzQQ6m5LqffUQ",
+    "dex": "orca",
+    "name": "wXMR / ZEC",
+    "reserve_usd": 25677.4535,
+    "volume_24h_usd": 27271.447192335,
+    "created_at": "2026-11-10T12:07:27Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 1293,
+     "sells": 1401,
+     "buyers": 87,
+     "sellers": 79
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "omnibridge-bridged-zcash-solana",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 8,
+   "supply": 105232.5449941,
+   "mint_authority": "FvULawNPGBbuwYus74ECaQoV1oH9Tk6XPN7VPN51NYds",
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:30:58Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:45:12.281179Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "price_change_pct is from the deepest pool (ZEC / USDC), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

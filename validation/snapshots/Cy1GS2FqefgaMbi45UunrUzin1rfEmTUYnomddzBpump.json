@@ -1,0 +1,412 @@
+{
+ "address": "Cy1GS2FqefgaMbi45UunrUzin1rfEmTUYnomddzBpump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "Cy1GS2FqefgaMbi45UunrUzin1rfEmTUYnomddzBpump",
+  "symbol": "MOBY",
+  "name": "Moby AI",
+  "label": "borderline",
+  "objective_label": "borderline",
+  "tags": [],
+  "label_reason": "earliest returned pool 696d old (>= 90d); liquidity $229,110.31, 24h volume $10,146.92; borderline: eligible but meets neither dead nor surviving rule",
+  "pool_created_at": "2025-01-13T18:07:24Z",
+  "age_days_at_collection": 696,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 229110.31339141197,
+  "volume_24h_at_collection": 10146.9197909188,
+  "price_usd": 0.0008624747962,
+  "fdv_usd": 862419.194328564,
+  "collected_at": "2026-12-11T04:28:24Z",
+  "discovery": [
+   "search 'ai' p1",
+   "search 'agent' p4"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/Cy1GS2FqefgaMbi45UunrUzin1rfEmTUYnomddzBpump + /pools; discovered via search 'ai' p1, search 'agent' p4"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Cy1GS2FqefgaMbi45UunrUzin1rfEmTUYnomddzBpump",
+    "fetched_at": "2026-12-11T04:28:24Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Cy1GS2FqefgaMbi45UunrUzin1rfEmTUYnomddzBpump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:28:28Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:47:00Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "Cy1GS2FqefgaMbi45UunrUzin1rfEmTUYnomddzBpump",
+  "network": "solana",
+  "name": "Moby AI",
+  "symbol": "MOBY",
+  "price_usd": 0.0008624747962,
+  "fdv_usd": 862419.194328564,
+  "market_cap_usd": 862419.194328564,
+  "total_reserve_usd": 229110.31339141197,
+  "volume_24h_usd": 10146.9197909188,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": 0.0,
+   "h24": 0.0
+  },
+  "transactions_24h": {
+   "buys": 169,
+   "sells": 156,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "8sfiUWmNBzugCSL9jrJcnqnxzuz2rGEMaz5JZdHd7brn",
+    "dex": "meteora",
+    "name": "MOBY / USDC",
+    "reserve_usd": 451906.8656,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-24T22:03:37Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "AemYRZmJryzAQ9Z4RLfUBLnPRUY5ecooc94EJvemfti4",
+    "dex": "raydium",
+    "name": "MOBY / SOL",
+    "reserve_usd": 189846.0632,
+    "volume_24h_usd": 10090.3218430531,
+    "created_at": "2025-01-13T18:07:24Z",
+    "price_change_24h_pct": -4.6,
+    "transactions_24h": {
+     "buys": 152,
+     "sells": 109,
+     "buyers": 44,
+     "sellers": 41
+    }
+   },
+   {
+    "address": "8a9djU7aTww76eRVESWDAB3jTygwcwKnKma9yZmE8trS",
+    "dex": "meteora",
+    "name": "MOBY / BUZZ",
+    "reserve_usd": 161128.6019,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-08T00:18:03Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "3xFAFsiTv59J9ArWYJjMMZhyzLDjWRmhJ5d4DdQgfEZG",
+    "dex": "raydium-clmm",
+    "name": "MOBY / USDC",
+    "reserve_usd": 123947.7323,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-18T10:47:58Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "DLcbpcE4uRMf2CUaz7hXdvZpbs3exJwTrixJtLVbAMt8",
+    "dex": "meteora",
+    "name": "MOBY / SOL",
+    "reserve_usd": 57260.2852,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-01-13T19:51:20Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "GrapWhiwgPRBpz5i5dspmtkiSkq6azCQCSsLDyneWaWC",
+    "dex": "meteora",
+    "name": "NOBODY / MOBY",
+    "reserve_usd": 47221.6582,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-12T07:24:00Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8etKbJUMZQ92qyWHgriXw9yRe552c5NtVxJnKb8XyfAp",
+    "dex": "meteora",
+    "name": "MOBY / arc",
+    "reserve_usd": 43355.3479,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-01-31T22:28:09Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5QWyeGjZvXU6aocbWTdQ35pK8fdrEjdWKnFM5RrFWt7B",
+    "dex": "meteora",
+    "name": "MOBY / USDC",
+    "reserve_usd": 37544.3288,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-23T04:40:53Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8rpxQivq5te4Rn6nZRvUCV28SAW22CUKBFViqjpkwbHD",
+    "dex": "raydium-clmm",
+    "name": "arc / MOBY",
+    "reserve_usd": 25304.3162,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-01-15T14:04:18Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "EANtJMhW7SSD1KZASpv9uP6F9a83FQKAWp7rbzc2Y1hU",
+    "dex": "meteora",
+    "name": "MOBY / SOL",
+    "reserve_usd": 21269.0616,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-01-14T16:39:13Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "FwwjuDSCZGRqB4ngwZd4zqjvLdbykU7PQaFTzocSAxmt",
+    "dex": "meteora",
+    "name": "MOBY / SOL",
+    "reserve_usd": 19659.4437,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-01-13T18:39:25Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "N1T1grUhhT3yWg8R41GAWHwYW2BJSJztcY4uCykwo3t",
+    "dex": "raydium-launchlab",
+    "name": "DICK / MOBY",
+    "reserve_usd": 14644.3574,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-11-07T20:33:13Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "23TE3dos69rbhPWZVjvvLQ6Br9dbFVeN2v2GjiYWYNZt",
+    "dex": "meteora",
+    "name": "MOBY / GOR",
+    "reserve_usd": 14394.3831,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-02T13:36:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "6THY9bK2PPmc9RcvfYmgxK9cTjM2BTUrXgwd7NP19yP4",
+    "dex": "orca",
+    "name": "MOBY / BUTTCOIN",
+    "reserve_usd": 12079.4518,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-04-25T15:05:05Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "kMDsFZ1hRydwpKxoezXNcQibaPSz68G9yaLmFqUD225",
+    "dex": "raydium-launchlab",
+    "name": "Floatabro / MOBY",
+    "reserve_usd": 10794.0718,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-11-03T18:47:59Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "EPsYCPk2iCdi8BYJdU6wfUkDhudMCUHs397Te4mCiiUc",
+    "dex": "meteora",
+    "name": "MOBY / SOL",
+    "reserve_usd": 4331.5753,
+    "volume_24h_usd": 15.1893025894,
+    "created_at": "2025-01-13T18:19:02Z",
+    "price_change_24h_pct": -0.42,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 3,
+     "buyers": 0,
+     "sellers": 3
+    }
+   },
+   {
+    "address": "fcdyWYBQcccmTG11V9nVjqHNfpg32aVGCknfzcuhhtF",
+    "dex": "orca",
+    "name": "MOBY / SOL",
+    "reserve_usd": 652.6188,
+    "volume_24h_usd": 5.8625195638,
+    "created_at": "2025-01-14T16:57:28Z",
+    "price_change_24h_pct": -5.03,
+    "transactions_24h": {
+     "buys": 16,
+     "sells": 15,
+     "buyers": 12,
+     "sellers": 10
+    }
+   },
+   {
+    "address": "2y1X3hCZp3y3zB7PMCgbnHL1sZUA87UzLqeqsW9wyHZd",
+    "dex": "meteora-dlmm-pro",
+    "name": "MOBY / USDC",
+    "reserve_usd": 355.6289,
+    "volume_24h_usd": 33.4024215998,
+    "created_at": "2026-12-04T13:18:47Z",
+    "price_change_24h_pct": -5.21,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 23,
+     "buyers": 0,
+     "sellers": 10
+    }
+   },
+   {
+    "address": "AFHDdub7ckXEcB99XL5evEHK41dL3A7fWJ84VMNnUEHc",
+    "dex": "meteora-damm-v2",
+    "name": "MOBY / Bert",
+    "reserve_usd": 237.9686,
+    "volume_24h_usd": 2.0299127489,
+    "created_at": "2025-08-01T12:38:52Z",
+    "price_change_24h_pct": -4.48,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 5,
+     "buyers": 0,
+     "sellers": 5
+    }
+   },
+   {
+    "address": "DJ6H9GRbUx8Hk68nwskzFhWkU98tVDD99jWSa7tiwnrs",
+    "dex": "meteora-damm-v2",
+    "name": "TRAP / MOBY",
+    "reserve_usd": 9.0643,
+    "volume_24h_usd": 0.1137913638,
+    "created_at": "2026-04-08T17:22:48Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 1,
+     "sells": 1,
+     "buyers": 1,
+     "sellers": 1
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "moby-ai",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 999935532.169928,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:28:28Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:47:00.194857Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "Reserve inconsistency as returned: token total_reserve_usd ($229,110) is less than the deepest pool's reserve ($451,907). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (MOBY / USDC), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

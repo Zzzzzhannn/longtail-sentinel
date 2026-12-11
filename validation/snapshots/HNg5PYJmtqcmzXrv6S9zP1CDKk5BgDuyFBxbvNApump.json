@@ -1,0 +1,413 @@
+{
+ "address": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+  "symbol": "ALCH",
+  "name": "Alchemist AI",
+  "label": "surviving",
+  "objective_label": "surviving",
+  "tags": [],
+  "label_reason": "earliest returned pool 743d old (>= 90d); liquidity $993,511.61, 24h volume $115,747.33; surviving: liquidity >= $100,000 and volume >= $25,000",
+  "pool_created_at": "2024-11-27T18:40:07Z",
+  "age_days_at_collection": 743,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 993511.6062839105,
+  "volume_24h_at_collection": 115747.328395094,
+  "price_usd": 0.02113084124,
+  "fdv_usd": 21129841.9275847,
+  "collected_at": "2026-12-11T04:27:53Z",
+  "discovery": [
+   "search 'ai' p1",
+   "search 'ai' p4",
+   "search 'agent' p2"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump + /pools; discovered via search 'ai' p1, search 'ai' p4, search 'agent' p2"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+    "fetched_at": "2026-12-11T04:27:53Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:27:57Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:47:06Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+  "network": "solana",
+  "name": "Alchemist AI",
+  "symbol": "ALCH",
+  "price_usd": 0.02113084124,
+  "fdv_usd": 21129841.9275847,
+  "market_cap_usd": 21129841.9275847,
+  "total_reserve_usd": 993511.6062839105,
+  "volume_24h_usd": 115747.328395094,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.73,
+   "h6": 0.3,
+   "h24": -4.25
+  },
+  "transactions_24h": {
+   "buys": 1049,
+   "sells": 1333,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "FyDF3vKQFbcvNTsBi7L7LremrFPmXKbQqgAgnPg1hXXd",
+    "dex": "raydium",
+    "name": "ALCH / SOL",
+    "reserve_usd": 1623807.6783,
+    "volume_24h_usd": 113853.228152348,
+    "created_at": "2026-05-01T00:00:04Z",
+    "price_change_24h_pct": -4.25,
+    "transactions_24h": {
+     "buys": 990,
+     "sells": 1272,
+     "buyers": 40,
+     "sellers": 43
+    }
+   },
+   {
+    "address": "HcuGm8KuFCsMH9xxerKkdesKAnLRG6dVMCp7U4ECRraw",
+    "dex": "meteora",
+    "name": "ALCH / USDC",
+    "reserve_usd": 83538.2346,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-01-21T20:48:01Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "EpSDozV7nncKXbxE5KDKNj1E5tdpTa674MMRGMURBNp3",
+    "dex": "meteora",
+    "name": "ALCH / arc",
+    "reserve_usd": 69940.0376,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-04-28T20:07:54Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8S6PJXiTCJc3yX4U14aNm6NPhEq2LSdYyJTzgFQeGCYw",
+    "dex": "meteora",
+    "name": "ALCH / FWOG",
+    "reserve_usd": 57000.2324,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-03-07T23:23:51Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "i2tBGXP6S1YURZNFisWVaM4AtMWYABDNtKWE758LSqg",
+    "dex": "meteora",
+    "name": "blormmy / ALCH",
+    "reserve_usd": 45854.5765,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-23T21:58:02Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "E2xT181aGC96L7sF1zm5HShm3JChuL7e4WzxB36B4KxE",
+    "dex": "meteora",
+    "name": "ALCH / USDC",
+    "reserve_usd": 37197.5009,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-06T09:58:02Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "4wYeFaAvekfSryLWMx4jscwfUMDVB6czJ3BxftKR9BuW",
+    "dex": "meteora",
+    "name": "GRIFT / ALCH",
+    "reserve_usd": 35759.7341,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-26T20:05:44Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "6PR4VhNFBNcXPuJkBBwEeTVPFJkoyRy1ac5hGiLzYff5",
+    "dex": "meteora",
+    "name": "GRIFT / ALCH",
+    "reserve_usd": 35499.9618,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-23T20:51:41Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "4KGKYpCKrGELXPSK1EaXqMz8WBVcCDWcVUvRXnDMq5Uo",
+    "dex": "raydium-clmm",
+    "name": "ALCH / swarms",
+    "reserve_usd": 30109.8062,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-03-14T23:27:03Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9X3uoiLcyhsCUtRPWuf9M8yn6KrxY4T7QTPMTCQhiReP",
+    "dex": "meteora",
+    "name": "listen / ALCH",
+    "reserve_usd": 28114.9864,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-01-26T16:56:03Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "CJraWu5iDd5nczM93GAALDowQaX2dRtxwSa4JcqbuAJe",
+    "dex": "meteora",
+    "name": "ALCH / nuit",
+    "reserve_usd": 19045.9718,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-22T11:18:02Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "GvML4iowt64YEU5kJwHGiv2XqkU4xjcnBUZpgLq6CDxa",
+    "dex": "meteora",
+    "name": "ALCH / SOL",
+    "reserve_usd": 12557.7886,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-27T18:40:07Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5baUNnstDw7SvxJgUmARkWms7Bfa9BfW5JvNJFBfcgQU",
+    "dex": "meteora",
+    "name": "RAPPER / ALCH",
+    "reserve_usd": 10290.9574,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-01-16T12:23:17Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "G1G9e8Xmo9yNZxu6uygj5gAS5r4WzHNPNjEKL3Y1CeHe",
+    "dex": "meteora",
+    "name": "ALCH / SOL",
+    "reserve_usd": 7879.985,
+    "volume_24h_usd": 35.4758991463,
+    "created_at": "2024-12-01T13:48:03Z",
+    "price_change_24h_pct": -4.78,
+    "transactions_24h": {
+     "buys": 4,
+     "sells": 7,
+     "buyers": 4,
+     "sellers": 7
+    }
+   },
+   {
+    "address": "FrAxiFBE3ZV2FakbF7CSrhxmWwppbQUtchomVPNt3ty6",
+    "dex": "orca",
+    "name": "ALCH / Coinomi",
+    "reserve_usd": 7166.6113,
+    "volume_24h_usd": 49.2733659392,
+    "created_at": "2026-05-09T16:05:15Z",
+    "price_change_24h_pct": -4.98,
+    "transactions_24h": {
+     "buys": 10,
+     "sells": 27,
+     "buyers": 8,
+     "sellers": 11
+    }
+   },
+   {
+    "address": "5q2Rgtc88RddcK2dMHQ5rGd926U3M3qtmdjgEVfFen3o",
+    "dex": "orca",
+    "name": "ALCH / SOL",
+    "reserve_usd": 4546.3162,
+    "volume_24h_usd": 22.6271947417,
+    "created_at": "2024-11-29T20:44:33Z",
+    "price_change_24h_pct": -5.03,
+    "transactions_24h": {
+     "buys": 20,
+     "sells": 16,
+     "buyers": 13,
+     "sellers": 5
+    }
+   },
+   {
+    "address": "2fJJshuibPZouYgewvuZWGVJyhdvWV4XRQ55po3ZbsYz",
+    "dex": "raydium-clmm",
+    "name": "ALCH / SOL",
+    "reserve_usd": 2381.9319,
+    "volume_24h_usd": 35.6994557862,
+    "created_at": "2024-11-27T21:41:18Z",
+    "price_change_24h_pct": -0.52,
+    "transactions_24h": {
+     "buys": 13,
+     "sells": 0,
+     "buyers": 7,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "83qA2dA8ah9rL2SyBgMhxNRRyb8SuKKW5miAJMykWE3T",
+    "dex": "meteora",
+    "name": "ALCH / Pawel",
+    "reserve_usd": 153.2483,
+    "volume_24h_usd": 1.4262600408,
+    "created_at": "2024-12-27T10:58:00Z",
+    "price_change_24h_pct": -4.7,
+    "transactions_24h": {
+     "buys": 5,
+     "sells": 4,
+     "buyers": 5,
+     "sellers": 4
+    }
+   },
+   {
+    "address": "5NtK31wjcS6QQpKWNk1zCDSd7CJ1gQCYGrVkmx38oV2E",
+    "dex": "raydium",
+    "name": "ALCH / duno",
+    "reserve_usd": 118.8807,
+    "volume_24h_usd": 1.1263464557,
+    "created_at": "2025-04-23T06:50:40Z",
+    "price_change_24h_pct": -5.37,
+    "transactions_24h": {
+     "buys": 5,
+     "sells": 6,
+     "buyers": 2,
+     "sellers": 6
+    }
+   },
+   {
+    "address": "E9eqUCGjNrppcg1Qgy6sraHFjXo7REmWa4Gwhndesbuz",
+    "dex": "meteora",
+    "name": "ALCH / SOL",
+    "reserve_usd": 5.3931,
+    "volume_24h_usd": 0.057606976,
+    "created_at": "2024-12-18T09:01:13Z",
+    "price_change_24h_pct": -2.23,
+    "transactions_24h": {
+     "buys": 2,
+     "sells": 1,
+     "buyers": 1,
+     "sellers": 1
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "alchemist-ai",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 999952708.271951,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:27:57Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:47:06.243151Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "Reserve inconsistency as returned: token total_reserve_usd ($993,512) is less than the deepest pool's reserve ($1,623,808). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (ALCH / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

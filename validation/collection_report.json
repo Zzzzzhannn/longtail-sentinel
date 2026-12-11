@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-11T04:33:00Z",
+  "criteria_version": "v1 (see collect_dataset.py header and README.md)",
+  "quotas": {
+    "dead": 16,
+    "borderline": 10,
+    "surviving": 16
+  },
+  "counts": {
+    "dead": 16,
+    "borderline": 10,
+    "surviving": 16,
+    "documented_rug": 0
+  },
+  "funnel": {
+    "pools_seen": 1060,
+    "pools_dropped_not_sol_quoted": 413,
+    "pools_dropped_excluded_symbol": 3,
+    "candidates_verified": 45,
+    "rejected": {
+      "missing price/liquidity/volume on token endpoint": 3
+    },
+    "verified_but_quota_full": 0,
+    "preliminary_vs_actual": {
+      "dead->dead": 15,
+      "surviving->surviving": 16,
+      "borderline->borderline": 8,
+      "surviving->borderline": 2,
+      "borderline->dead": 1
+    },
+    "unique_tokens_discovered": 569,
+    "tokens_with_discovered_pool_90d_plus": 273,
+    "preliminary_counts": {
+      "dead": 191,
+      "borderline": 61,
+      "surviving": 21
+    },
+    "documented_rugs_skipped": [
+      {
+        "address": "Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+        "reason": "not in cache (cache-only run; live run stopped on HTTP 429 before this case was verified)"
+      },
+      {
+        "address": "HAWKThXRcNL9ZGZKqgUXLm4W8tnRZ7U6MVdEepSutj34",
+        "reason": "not in cache (cache-only run; live run stopped on HTTP 429 before this case was verified)"
+      }
+    ]
+  },
+  "live_calls_this_run": 0,
+  "cache_hits_this_run": 141,
+  "cache_only_this_run": true,
+  "note": "Live figures move. Rerunning with an empty .cache/ rebuilds the same frame and rules, not necessarily the same rows or labels; dataset.json is the recorded snapshot."
+}

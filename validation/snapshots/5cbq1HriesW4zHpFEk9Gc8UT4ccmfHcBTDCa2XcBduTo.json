@@ -1,0 +1,412 @@
+{
+ "address": "5cbq1HriesW4zHpFEk9Gc8UT4ccmfHcBTDCa2XcBduTo",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "5cbq1HriesW4zHpFEk9Gc8UT4ccmfHcBTDCa2XcBduTo",
+  "symbol": "ELIX",
+  "name": "Elixir Games",
+  "label": "dead",
+  "objective_label": "dead",
+  "tags": [],
+  "label_reason": "earliest returned pool 924d old (>= 90d); liquidity $7,986.79, 24h volume $156.10; dead: volume < $1,000 and liquidity < $50,000",
+  "pool_created_at": "2024-05-30T10:13:42Z",
+  "age_days_at_collection": 924,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 7986.786499097328,
+  "volume_24h_at_collection": 156.1029234105,
+  "price_usd": 0.0002163016112,
+  "fdv_usd": 216288.058639324,
+  "collected_at": "2026-12-11T04:31:48Z",
+  "discovery": [
+   "search 'game' p1",
+   "search 'game' p4"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/5cbq1HriesW4zHpFEk9Gc8UT4ccmfHcBTDCa2XcBduTo + /pools; discovered via search 'game' p1, search 'game' p4"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/5cbq1HriesW4zHpFEk9Gc8UT4ccmfHcBTDCa2XcBduTo",
+    "fetched_at": "2026-12-11T04:31:48Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/5cbq1HriesW4zHpFEk9Gc8UT4ccmfHcBTDCa2XcBduTo/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:31:52Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:43:48Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "5cbq1HriesW4zHpFEk9Gc8UT4ccmfHcBTDCa2XcBduTo",
+  "network": "solana",
+  "name": "Elixir Games",
+  "symbol": "ELIX",
+  "price_usd": 0.0002163016112,
+  "fdv_usd": 216288.058639324,
+  "market_cap_usd": 0.0,
+  "total_reserve_usd": 7986.786499097328,
+  "volume_24h_usd": 156.1029234105,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": 0.0,
+   "h24": 0.0
+  },
+  "transactions_24h": {
+   "buys": 6,
+   "sells": 4,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "9Sv12ad4RyD4jaWQUtkYht84keTfyd7fZQCzABa1eHuT",
+    "dex": "raydium-clmm",
+    "name": "ELIX / USDT",
+    "reserve_usd": 22530.1002,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-04-10T14:57:47Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "EUVzre1PK2iHy3BYykFFZCvCNXQDfpJg5VEtTUDzcJqj",
+    "dex": "meteora-damm-v2",
+    "name": "ELIX / SOL",
+    "reserve_usd": 10768.3865,
+    "volume_24h_usd": 151.7275712718,
+    "created_at": "2025-08-14T12:39:40Z",
+    "price_change_24h_pct": -4.9,
+    "transactions_24h": {
+     "buys": 5,
+     "sells": 2,
+     "buyers": 4,
+     "sellers": 2
+    }
+   },
+   {
+    "address": "3HpSAmoe1Nv7wagkkfzVEAWTX4KQtWvVTv3WGSfPZbJ9",
+    "dex": "raydium-clmm",
+    "name": "ELIX / USDT",
+    "reserve_usd": 5617.739,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-02T22:20:37Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "GqH5jKYjrSiA4U4BVEr9RvmYi1Yg7V2yKu8WTYfKYML7",
+    "dex": "raydium-clmm",
+    "name": "ELIX / SOL",
+    "reserve_usd": 4214.7689,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-04T09:27:34Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "G8Fi8dF2cQMqMm4UqEMZdJh3ZjrHrKtTNBSVtLXgJwWx",
+    "dex": "meteora",
+    "name": "ELIX / SOL",
+    "reserve_usd": 3128.8527,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-05-30T10:13:42Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "4Cqj3tnELtFLN3gFQAEakr6dTQg2TsJK9oLHfnf46ree",
+    "dex": "orca",
+    "name": "ELIX / USDC",
+    "reserve_usd": 3062.1749,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-07-25T16:30:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "F36acMZgcWvey3Xe9DKHAtKqgozgrZjJR3ESC61u1a6G",
+    "dex": "raydium-clmm",
+    "name": "ELIX / SOL",
+    "reserve_usd": 2737.6786,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-23T18:32:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8RXEAvhZpDN4MnGqidWfifrQg3SnxTq89iReBJ3bdctC",
+    "dex": "raydium-clmm",
+    "name": "ELIX / USDT",
+    "reserve_usd": 1923.733,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-25T19:51:14Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "B3u1EhxTqfn2cRWRra7xTzYrN8ZB2Mbif5ioMryNzYpu",
+    "dex": "raydium-clmm",
+    "name": "ELIX / USDT",
+    "reserve_usd": 1689.6074,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-01T18:12:16Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "6gYxVw5oVhYGqNYy7X2RoFvjyUAedbdStgL8HXMekggT",
+    "dex": "meteora",
+    "name": "ELIX / USDC",
+    "reserve_usd": 1553.6544,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-07-20T17:53:22Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "3e4Z2mg2GL2UfTsvohK1SHxXiiCT9K4JzKcy82TtXs6b",
+    "dex": "raydium-clmm",
+    "name": "ELIX / USDT",
+    "reserve_usd": 1509.1705,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-05-12T18:14:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8BFf21S6BKtAji3kkimT8yc6x1SG24pXJg2ybtAP7cwo",
+    "dex": "raydium-clmm",
+    "name": "ELIX / USDT",
+    "reserve_usd": 1385.34,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-02T22:26:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "TRqJ9coyTKPmhsB1aav2qCsJarzUUX5U7XMpC4SZyks",
+    "dex": "raydium-clmm",
+    "name": "ELIX / SOL",
+    "reserve_usd": 713.2854,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-11-19T21:50:02Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "285qZDzLq1T1NUBtjGaGnLM58ZXyJaHw5fBKcWVTf1DS",
+    "dex": "orca",
+    "name": "ELIX / USDC",
+    "reserve_usd": 432.7409,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-16T09:49:59Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "CvNL4ffpG9SBNMwy2P1LaGFi5P15ReskUqoHjTYZCoYS",
+    "dex": "meteora",
+    "name": "ELIX / ORBT",
+    "reserve_usd": 412.0944,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-11T12:18:03Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9sHpLazEseKiTk5PVfTYtbBKdzbR2vEUgG6iUchFAza1",
+    "dex": "meteora",
+    "name": "WHALES / ELIX",
+    "reserve_usd": 318.2685,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-11T12:21:28Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "2TBsUhjNPujvDRwzjz11wLTvZYWMdij2Yo15Zt2R2mfg",
+    "dex": "raydium",
+    "name": "ELIX / SOL",
+    "reserve_usd": 258.3531,
+    "volume_24h_usd": 4.3753521387,
+    "created_at": "2024-11-27T13:28:12Z",
+    "price_change_24h_pct": 0.51,
+    "transactions_24h": {
+     "buys": 1,
+     "sells": 2,
+     "buyers": 1,
+     "sellers": 2
+    }
+   },
+   {
+    "address": "8KNd7cddntpvGN6G5gcyYEat3BYpF2F5eidKu8VEbXq9",
+    "dex": "orca",
+    "name": "ELIX / SOL",
+    "reserve_usd": 220.9147,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-07-16T09:49:59Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5Bny54PJLL32WDyyBhWoXcoZDmMQzi7qFCRtLf2RDYgM",
+    "dex": "raydium-clmm",
+    "name": "ELIX / USDC",
+    "reserve_usd": 168.9465,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-05-30T11:10:05Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8gH8MYMRutbz4eFU3M6dFGFr7JT1EDLnkC5uAL8d1b6P",
+    "dex": "orca",
+    "name": "ELIX / JUP",
+    "reserve_usd": 155.4584,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-08-18T11:51:03Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "elixir-token",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 9,
+   "supply": 999937344.3161557,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:31:52Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:43:48.473195Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "Reserve inconsistency as returned: token total_reserve_usd ($7,987) is less than the deepest pool's reserve ($22,530). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (ELIX / USDT), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

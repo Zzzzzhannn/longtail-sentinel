@@ -1,0 +1,58 @@
+{
+ "_fixture": {
+  "recorded": "2026-12-11",
+  "source": "POST api.mainnet-beta.solana.com getAccountInfo jsonParsed",
+  "note": "Real public API response, trimmed where noted. No keys, public data only."
+ },
+ "payload": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.5.0-rc.1",
+    "slot": 480066091
+   },
+   "value": {
+    "data": {
+     "parsed": {
+      "info": {
+       "decimals": 6,
+       "extensions": [
+        {
+         "extension": "metadataPointer",
+         "state": {
+          "authority": null,
+          "metadataAddress": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump"
+         }
+        },
+        {
+         "extension": "tokenMetadata",
+         "state": {
+          "additionalMetadata": [],
+          "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+          "name": "Pino",
+          "symbol": "PINO",
+          "updateAuthority": null,
+          "uri": "https://ipfs.io/ipfs/bafkreiadfq3learjwvkcmjdpzxbbsgvbgdyb6sk5bvtkyhc6nj4jfybu5q"
+         }
+        }
+       ],
+       "freezeAuthority": null,
+       "isInitialized": true,
+       "mintAuthority": null,
+       "supply": "924009082767627"
+      },
+      "type": "mint"
+     },
+     "program": "spl-token-2022",
+     "space": 406
+    },
+    "executable": false,
+    "lamports": 2712720,
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "rentEpoch": 18446744073709551615,
+    "space": 406
+   }
+  },
+  "id": 1
+ }
+}

@@ -1,0 +1,427 @@
+{
+ "address": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU",
+  "symbol": "HOLO",
+  "name": "Holoworld AI",
+  "label": "dead",
+  "objective_label": "dead",
+  "tags": [],
+  "label_reason": "earliest returned pool 455d old (>= 90d); liquidity $31,438.99, 24h volume $792.17; dead: volume < $1,000 and liquidity < $50,000",
+  "pool_created_at": "2025-09-11T09:49:37Z",
+  "age_days_at_collection": 455,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 31438.986667415662,
+  "volume_24h_at_collection": 792.1659400543,
+  "price_usd": 0.03316598391,
+  "fdv_usd": 36011943.2972293,
+  "collected_at": "2026-12-11T04:27:22Z",
+  "discovery": [
+   "search 'ai' p2"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU + /pools; discovered via search 'ai' p2"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU",
+    "fetched_at": "2026-12-11T04:27:22Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:27:26Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:46:54Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU",
+  "network": "solana",
+  "name": "Holoworld AI",
+  "symbol": "HOLO",
+  "price_usd": 0.03316598391,
+  "fdv_usd": 36011943.2972293,
+  "market_cap_usd": 28744054.8131628,
+  "total_reserve_usd": 31438.986667415662,
+  "volume_24h_usd": 792.1659400543,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": 0.0,
+   "h24": 0.0
+  },
+  "transactions_24h": {
+   "buys": 37,
+   "sells": 6,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "EzrMLZnNyU5EHV7MqvV33WMD7Uy6EmqTK67DFVLVoUmn",
+    "dex": "meteora",
+    "name": "HOLO / USDC",
+    "reserve_usd": 214541.0501,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T10:49:19Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "EsVgWSfkRVduERQJT2VNPdCeYVnZbfx1axnHFUPoZXEW",
+    "dex": "orca",
+    "name": "HOLO / USDC",
+    "reserve_usd": 213547.0255,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T11:54:39Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "GWi6mzKzBFK6fiA36hRSWCNsGnLpMjrADHn3Joxmwda3",
+    "dex": "meteora",
+    "name": "HOLO / USDC",
+    "reserve_usd": 67329.4793,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T10:51:12Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5qCdQs1AhYuY6mjjvdk7CcugQQxVMFB2zk8n2kfW2LCc",
+    "dex": "meteora",
+    "name": "HOLO / SOL",
+    "reserve_usd": 45375.294,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T11:18:05Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "HKHHFo8zamw6RHpWvYnq1Fd4oTCDY1dUor4KbSfCg11J",
+    "dex": "meteora-damm-v2",
+    "name": "HOLO / SOL",
+    "reserve_usd": 37631.1053,
+    "volume_24h_usd": 754.4021790098,
+    "created_at": "2025-09-11T11:09:52Z",
+    "price_change_24h_pct": -1.41,
+    "transactions_24h": {
+     "buys": 37,
+     "sells": 6,
+     "buyers": 3,
+     "sellers": 4
+    }
+   },
+   {
+    "address": "G8AFuuNPnvRSRWydQ5nn55nT7UMFVKAXQwzCp7R1uYgz",
+    "dex": "meteora",
+    "name": "HOLO / USDC",
+    "reserve_usd": 33498.1936,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T09:49:37Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "DTE49eyBYnpjwF6R3Qe4oFE9qatUwQwJZKipAjEE31UG",
+    "dex": "meteora",
+    "name": "HOLO / USDC",
+    "reserve_usd": 8162.9022,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T10:57:18Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "EGc45qu84XaB7huwD27UsU2LmXj9iSG4suS3g8Zi36De",
+    "dex": "meteora",
+    "name": "HOLO / USDC",
+    "reserve_usd": 5950.5255,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T09:53:10Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "HYxDtyyhZhRpb7Z1iZYeSULnCs7vZ1nQxARqmk3H77x9",
+    "dex": "meteora",
+    "name": "HOLO / SOL",
+    "reserve_usd": 4329.9598,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T10:09:12Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "HTb5TBC3w3j6U6UUDt4ctwAxxctRe7rFA6e2az8pTrMk",
+    "dex": "meteora",
+    "name": "HOLO / SOL",
+    "reserve_usd": 2492.5722,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T10:17:22Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "7sb2BnagajiMwThaveCDFR656y2EaBpdZZXaGrH8P6EW",
+    "dex": "orca",
+    "name": "HOLO / USDC",
+    "reserve_usd": 930.869,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T11:31:19Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "CFaciVf7baDqnrimFDhVtBHH3mcfmF7qcKvTVtfdoU24",
+    "dex": "meteora",
+    "name": "HOLO / SOL",
+    "reserve_usd": 877.2958,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T12:11:11Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "B3cRn8YQNa2HQXa3gRGommRegLuymWmRq1nbsTdSvCoX",
+    "dex": "raydium-clmm",
+    "name": "HOLO / USDC",
+    "reserve_usd": 257.5262,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T10:42:20Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "6ZbMUyYzyKdeVMMBb6fZ4Rtuv52E6yLS2H3rig6gwHLU",
+    "dex": "meteora-damm-v2",
+    "name": "HOLO / USDC",
+    "reserve_usd": 234.6462,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T11:01:59Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "DREkH3wnpE6cQGPBqZLbD1qMfB1FBQACtYiH5Zcf9v5V",
+    "dex": "meteora",
+    "name": "HOLO / SOL",
+    "reserve_usd": 143.5941,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T09:58:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "2TrMiR3Hmx1UCXHLZGUT2r1fohttvmfm3rNRLGTQJBJ5",
+    "dex": "meteora-damm-v2",
+    "name": "HOLO / SOL",
+    "reserve_usd": 75.7302,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T10:42:48Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "G9D8vp1TNNnXU6PdUgR5LdG3AQHbH3r6Jfn77N7eVcwC",
+    "dex": "orca",
+    "name": "HOLO / SOL",
+    "reserve_usd": 66.7977,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-12T13:27:14Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "EPnSz9ZNzKF5E62VwtahUFENLg66AvE5RZeS8ZN3vaBv",
+    "dex": "orca",
+    "name": "HOLO / SOL",
+    "reserve_usd": 37.1863,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T12:00:25Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "6p6bFEXFHMcCGEnc7nzSWkBspHSKSS82FB169EexMQrv",
+    "dex": "meteora-damm-v2",
+    "name": "HOLO / SOL",
+    "reserve_usd": 20.9189,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T11:35:29Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "8qvXiUCcJkSbWk5GtQU1m5GuB1UCwKaDyNrUcpF4GRRZ",
+    "dex": "meteora",
+    "name": "HOLO / SOL",
+    "reserve_usd": 4.0285,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-09-11T12:13:08Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "holoworld",
+  "onchain": {
+   "program": "token-2022",
+   "decimals": 9,
+   "supply": 1085809587.173515,
+   "mint_authority": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU",
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [
+    "metadataPointer",
+    "tokenMetadata"
+   ],
+   "extension_details": {
+    "metadataPointer": {
+     "authority": "9bRSUPjfS3xS6n5EfkJzHFTRDa4AHLda8BU2pP4HoWnf",
+     "metadataAddress": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU"
+    },
+    "tokenMetadata": {
+     "additionalMetadata": [],
+     "mint": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU",
+     "name": "Holoworld AI",
+     "symbol": "HOLO",
+     "updateAuthority": "9bRSUPjfS3xS6n5EfkJzHFTRDa4AHLda8BU2pP4HoWnf",
+     "uri": "https://raw.githubusercontent.com/hyperlane-xyz/hyperlane-registry/08642706676a384708f804dd04031c85535e1322/deployments/warp_routes/HOLO/metadata.json"
+    }
+   },
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:27:26Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:46:54.183241Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "Reserve inconsistency as returned: token total_reserve_usd ($31,439) is less than the deepest pool's reserve ($214,541). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (HOLO / USDC), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

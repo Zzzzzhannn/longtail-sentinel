@@ -1,0 +1,410 @@
+{
+ "address": "HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p",
+  "symbol": "PBTC",
+  "name": "Purple Bitcoin",
+  "label": "borderline",
+  "objective_label": "borderline",
+  "tags": [],
+  "label_reason": "earliest returned pool 736d old (>= 90d); liquidity $134,501.92, 24h volume $10,627.18; borderline: eligible but meets neither dead nor surviving rule",
+  "pool_created_at": "2024-12-04T19:10:21Z",
+  "age_days_at_collection": 736,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 134501.91990874155,
+  "volume_24h_at_collection": 10627.1829875933,
+  "price_usd": 0.08148855183,
+  "fdv_usd": 1573496.1164433,
+  "collected_at": "2026-12-11T04:29:29Z",
+  "discovery": [
+   "search 'agent' p4"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p + /pools; discovered via search 'agent' p4"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p",
+    "fetched_at": "2026-12-11T04:29:29Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:29:33Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:45:24Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p",
+  "network": "solana",
+  "name": "Purple Bitcoin",
+  "symbol": "PBTC",
+  "price_usd": 0.08148855183,
+  "fdv_usd": 1573496.1164433,
+  "market_cap_usd": 0.0,
+  "total_reserve_usd": 134501.91990874155,
+  "volume_24h_usd": 10627.1829875933,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": -0.38,
+   "h6": -2.87,
+   "h24": -1.84
+  },
+  "transactions_24h": {
+   "buys": 386,
+   "sells": 336,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "ATH32pbLRupjq8YNUHQWaJbgBbGPRbrw2GZw5jdZXiRr",
+    "dex": "raydium",
+    "name": "PBTC / SOL",
+    "reserve_usd": 133617.9158,
+    "volume_24h_usd": 10416.0569361221,
+    "created_at": "2024-12-04T19:10:21Z",
+    "price_change_24h_pct": -1.84,
+    "transactions_24h": {
+     "buys": 245,
+     "sells": 237,
+     "buyers": 119,
+     "sellers": 122
+    }
+   },
+   {
+    "address": "Fga3pdeNxQvDXZfdMgHgYCnYH3wEJfCT5HgYHXsENt9G",
+    "dex": "meteora",
+    "name": "PBTC / SOL",
+    "reserve_usd": 66458.737,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-20T05:18:02Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5Em2iwYmdvV6rFRv7F5gVy9ndVxReoCpoPeF4wYaRzTE",
+    "dex": "meteora",
+    "name": "PBTC / USDC",
+    "reserve_usd": 60298.0771,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-04-22T15:38:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "EPvvz9xp31EpgmgJ26TCzeRRNVqkrE172Wri7aE8tKLq",
+    "dex": "meteora",
+    "name": "PBTC / USDC",
+    "reserve_usd": 35216.2498,
+    "volume_24h_usd": 0.0,
+    "created_at": "2026-05-09T20:22:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9UMDzuBjs6ZyAhRC669DTNfYZ2uYUL8Lw2EJruX5qUay",
+    "dex": "meteora",
+    "name": "PBTC / USDC",
+    "reserve_usd": 26541.7827,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-03-21T12:50:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "74SjiXsNJg52EmDnaSpEc4QuktwEzaxgQV5J3meRGKcm",
+    "dex": "meteora",
+    "name": "PBTC / USDC",
+    "reserve_usd": 6353.6982,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-11-15T22:29:13Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9FoGkHhSEFixiSQSHF3aNzBtBuGd1EFrHLAQJRSztmUV",
+    "dex": "meteora",
+    "name": "PBTC / SOL",
+    "reserve_usd": 5960.0723,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-05T15:43:36Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5K4HK6gMDUoEakfebr8cuYNQRDxYYThVwUzwXmzGb1s9",
+    "dex": "meteora",
+    "name": "PBTC / SOL",
+    "reserve_usd": 5778.7148,
+    "volume_24h_usd": 0.0,
+    "created_at": "2024-12-05T19:09:24Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "4NRNMkz8bK7NruCSk5ghDddvynSLG6AgkEvrHYidJGA4",
+    "dex": "orca",
+    "name": "Coinomi / PBTC",
+    "reserve_usd": 5633.0011,
+    "volume_24h_usd": 165.4813394975,
+    "created_at": "2026-05-11T14:04:00Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 42,
+     "sells": 30,
+     "buyers": 23,
+     "sellers": 23
+    }
+   },
+   {
+    "address": "CYpo1kwGR5U8426qHPZxXyRdXGLXMNMuxFRL63huK2oM",
+    "dex": "meteora",
+    "name": "PBTC / USDC",
+    "reserve_usd": 5287.3903,
+    "volume_24h_usd": 0.0,
+    "created_at": "2025-02-28T11:12:00Z",
+    "price_change_24h_pct": 0.0,
+    "transactions_24h": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "J5hUkUeATpGfs6iugJZtEenUThTWh7Uur9F2gmNHbAvC",
+    "dex": "meteora",
+    "name": "PBTC / SOL",
+    "reserve_usd": 2474.0515,
+    "volume_24h_usd": 5.9655838526,
+    "created_at": "2025-01-04T22:51:45Z",
+    "price_change_24h_pct": -4.12,
+    "transactions_24h": {
+     "buys": 3,
+     "sells": 1,
+     "buyers": 3,
+     "sellers": 1
+    }
+   },
+   {
+    "address": "9S6hJQpUEAnZKAbMfw42v4MEaJsDCwKxqi72r8QCSPQJ",
+    "dex": "raydium-clmm",
+    "name": "PBTC / SOL",
+    "reserve_usd": 851.6007,
+    "volume_24h_usd": 19.3118126695,
+    "created_at": "2024-12-05T16:41:39Z",
+    "price_change_24h_pct": 1.57,
+    "transactions_24h": {
+     "buys": 10,
+     "sells": 4,
+     "buyers": 9,
+     "sellers": 4
+    }
+   },
+   {
+    "address": "84PimMVyRosDcWjFJestzSdkrMkA5nQP91nnhywt9812",
+    "dex": "meteora",
+    "name": "PBTC / SOL",
+    "reserve_usd": 319.9616,
+    "volume_24h_usd": 11.2832241607,
+    "created_at": "2024-12-05T23:37:29Z",
+    "price_change_24h_pct": -1.12,
+    "transactions_24h": {
+     "buys": 13,
+     "sells": 8,
+     "buyers": 10,
+     "sellers": 7
+    }
+   },
+   {
+    "address": "4QXURQmNRZ73YhkyKXmxjjYXn9wYk9xwsY9YAUFYQiBN",
+    "dex": "pumpswap",
+    "name": "REI / PBTC",
+    "reserve_usd": 67.8919,
+    "volume_24h_usd": 4.6846313617,
+    "created_at": "2026-05-01T20:53:17Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 27,
+     "sells": 17,
+     "buyers": 18,
+     "sellers": 11
+    }
+   },
+   {
+    "address": "9efkJ4Mt9rKthvgf849qsUsFfc8652BFJbc7WbuLDdER",
+    "dex": "meteora-damm-v2",
+    "name": "PBTC / USDT",
+    "reserve_usd": 37.0033,
+    "volume_24h_usd": 1.6543347372,
+    "created_at": "2026-04-07T09:00:24Z",
+    "price_change_24h_pct": -0.64,
+    "transactions_24h": {
+     "buys": 7,
+     "sells": 11,
+     "buyers": 3,
+     "sellers": 8
+    }
+   },
+   {
+    "address": "HXz5RF8XmiRaMG8JKHLwy5gPLvdy24RQjLKo26f9SSQq",
+    "dex": "meteora-damm-v2",
+    "name": "CSR / PBTC",
+    "reserve_usd": 23.2641,
+    "volume_24h_usd": 0.8534905191,
+    "created_at": "2026-07-02T15:59:10Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 9,
+     "sells": 6,
+     "buyers": 6,
+     "sellers": 6
+    }
+   },
+   {
+    "address": "6TLxzsE7Tc6jCnaGEmcvUyqQhTYN1KnbnjF7B5KiUpgk",
+    "dex": "meteora",
+    "name": "PBTC / SOL",
+    "reserve_usd": 17.4933,
+    "volume_24h_usd": 0.7610681268,
+    "created_at": "2025-01-13T00:30:11Z",
+    "price_change_24h_pct": -2.05,
+    "transactions_24h": {
+     "buys": 13,
+     "sells": 8,
+     "buyers": 10,
+     "sellers": 5
+    }
+   },
+   {
+    "address": "E7SDepH4EeBLNqMGF42ht8Np9Z7FGH6EtucFhtt1nEAb",
+    "dex": "meteora",
+    "name": "PBTC / USDC",
+    "reserve_usd": 10.4866,
+    "volume_24h_usd": 0.527166981,
+    "created_at": "2026-03-12T22:09:47Z",
+    "price_change_24h_pct": -1.38,
+    "transactions_24h": {
+     "buys": 5,
+     "sells": 7,
+     "buyers": 4,
+     "sellers": 5
+    }
+   },
+   {
+    "address": "GzxMLDKLZ7mc9if2UkCYHfC38HsaeULRGqyWSTDyCij7",
+    "dex": "meteora-damm-v2",
+    "name": "ESR / PBTC",
+    "reserve_usd": 7.3274,
+    "volume_24h_usd": 0.4144595599,
+    "created_at": "2026-07-28T19:15:04Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 7,
+     "sells": 4,
+     "buyers": 7,
+     "sellers": 3
+    }
+   },
+   {
+    "address": "AhNMociuaQABE95T1okFCopWckXTxzSyL5TWoLNVUaEX",
+    "dex": "raydium",
+    "name": "PBTC / SOL",
+    "reserve_usd": 5.1782,
+    "volume_24h_usd": 0.1889400052,
+    "created_at": "2025-01-16T20:10:33Z",
+    "price_change_24h_pct": 1.75,
+    "transactions_24h": {
+     "buys": 5,
+     "sells": 3,
+     "buyers": 3,
+     "sellers": 1
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "purple-bitcoin",
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 9,
+   "supply": 19309413.175473273,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:29:33Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:45:24.241842Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "price_change_pct is from the deepest pool (PBTC / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

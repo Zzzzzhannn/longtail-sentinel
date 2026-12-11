@@ -1,0 +1,443 @@
+{
+ "address": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+  "symbol": "ZCAT",
+  "name": "Anonymous Cat",
+  "label": "surviving",
+  "objective_label": "surviving",
+  "tags": [],
+  "label_reason": "earliest returned pool 102d old (>= 90d); liquidity $398,645.65, 24h volume $336,925.09; surviving: liquidity >= $100,000 and volume >= $25,000",
+  "pool_created_at": "2026-08-30T23:29:55Z",
+  "age_days_at_collection": 102,
+  "pool_count_returned": 20,
+  "liquidity_usd_at_collection": 398645.651692463,
+  "volume_24h_at_collection": 336925.089036511,
+  "price_usd": 0.01860587263,
+  "fdv_usd": 17953303.7089544,
+  "collected_at": "2026-12-11T04:28:39Z",
+  "discovery": [
+   "search 'cat' p1",
+   "search 'cat' p4"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR + /pools; discovered via search 'cat' p1, search 'cat' p4"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+    "fetched_at": "2026-12-11T04:28:39Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:28:43Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:46:18Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+  "network": "solana",
+  "name": "Anonymous Cat",
+  "symbol": "ZCAT",
+  "price_usd": 0.01860587263,
+  "fdv_usd": 17953303.7089544,
+  "market_cap_usd": 17953354.1429967,
+  "total_reserve_usd": 398645.651692463,
+  "volume_24h_usd": 336925.089036511,
+  "price_change_pct": {
+   "m5": null,
+   "h1": null,
+   "h6": null,
+   "h24": null
+  },
+  "transactions_24h": {
+   "buys": 1632,
+   "sells": 1479,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "BTccxxTFi7a9xJTE1exKn38Jgie35s6gNeRxd8DM61Rc",
+    "dex": "raydium-clmm",
+    "name": "ZEC / ZCAT",
+    "reserve_usd": 518081.4996,
+    "volume_24h_usd": 229321.055289377,
+    "created_at": "2026-08-30T23:29:55Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 508,
+     "sells": 444,
+     "buyers": 129,
+     "sellers": 163
+    }
+   },
+   {
+    "address": "GuPbekwP9MqB23CghhiMQZTaigPdUJooovo1neCErhM8",
+    "dex": "meteora",
+    "name": "ZCAT / SOL",
+    "reserve_usd": 223802.0381,
+    "volume_24h_usd": 89904.0836267338,
+    "created_at": "2026-09-06T00:18:18Z",
+    "price_change_24h_pct": 0.93,
+    "transactions_24h": {
+     "buys": 481,
+     "sells": 473,
+     "buyers": 183,
+     "sellers": 255
+    }
+   },
+   {
+    "address": "86uTMS774PnKXVjXdzaJ1qEKjpwkk9vcCFpWEVW8UX3J",
+    "dex": "raydium",
+    "name": "BAG / ZCAT",
+    "reserve_usd": 22424.7389,
+    "volume_24h_usd": 2199.4315191706,
+    "created_at": "2026-10-02T23:21:51Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 18,
+     "sells": 21,
+     "buyers": 11,
+     "sellers": 12
+    }
+   },
+   {
+    "address": "HXMUEuh1h9NvZodH9yRVwv2PRegC9w3kw8biM9pxFzXH",
+    "dex": "raydium",
+    "name": "TACZ / ZCAT",
+    "reserve_usd": 20949.6317,
+    "volume_24h_usd": 2435.4367327154,
+    "created_at": "2026-09-12T14:17:02Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 19,
+     "sells": 34,
+     "buyers": 9,
+     "sellers": 23
+    }
+   },
+   {
+    "address": "7t477j7S8SDcdg1pzCSvjRjYK3nPc14FmrbzPYTjfHYs",
+    "dex": "meteora",
+    "name": "ZCAT / SOL",
+    "reserve_usd": 10168.8249,
+    "volume_24h_usd": 2599.3797176922,
+    "created_at": "2026-08-31T20:04:58Z",
+    "price_change_24h_pct": 2.43,
+    "transactions_24h": {
+     "buys": 46,
+     "sells": 52,
+     "buyers": 26,
+     "sellers": 31
+    }
+   },
+   {
+    "address": "GVJ3uPdWMQto2NeC3KPcxGGZAUDGgxTWYQ519b7YKAyy",
+    "dex": "orca",
+    "name": "ZCAT / SOL",
+    "reserve_usd": 4565.2728,
+    "volume_24h_usd": 921.7173274789,
+    "created_at": "2026-09-06T16:57:17Z",
+    "price_change_24h_pct": 2.48,
+    "transactions_24h": {
+     "buys": 55,
+     "sells": 44,
+     "buyers": 24,
+     "sellers": 17
+    }
+   },
+   {
+    "address": "5Ef7yJsnVMaC2x4hJCmmxALrpLKAqD3sQwEsutX46m5K",
+    "dex": "meteora-damm-v2",
+    "name": "HIKIKOMORI / ZCAT",
+    "reserve_usd": 3290.4527,
+    "volume_24h_usd": 111.8464637441,
+    "created_at": "2026-11-16T15:01:52Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 26,
+     "sells": 0,
+     "buyers": 12,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "9tNksomiHqtukKodS9sVAC1s6xEXvcdQMGm1uhjBXTmY",
+    "dex": "meteora",
+    "name": "ZCAT / SOL",
+    "reserve_usd": 3224.0799,
+    "volume_24h_usd": 8463.9064564819,
+    "created_at": "2026-09-05T22:39:56Z",
+    "price_change_24h_pct": 1.01,
+    "transactions_24h": {
+     "buys": 153,
+     "sells": 129,
+     "buyers": 66,
+     "sellers": 87
+    }
+   },
+   {
+    "address": "CZt61djgJ6ggjA1aCfYskFViBQxcprA9HT3nE7PZdE1X",
+    "dex": "raydium-clmm",
+    "name": "ZCAT / USDC",
+    "reserve_usd": 2764.9448,
+    "volume_24h_usd": 641.0185438176,
+    "created_at": "2026-09-06T15:44:00Z",
+    "price_change_24h_pct": 0.64,
+    "transactions_24h": {
+     "buys": 199,
+     "sells": 228,
+     "buyers": 74,
+     "sellers": 89
+    }
+   },
+   {
+    "address": "EwMQq2R3EHiTkwtEoMf2wg4cea17YXS7DmdMaxbGAe34",
+    "dex": "pump-fun",
+    "name": "ZENU / ZCAT",
+    "reserve_usd": 2299.0366,
+    "volume_24h_usd": 9.078436807,
+    "created_at": "2026-12-10T18:39:30Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 2,
+     "sells": 3,
+     "buyers": 2,
+     "sellers": 2
+    }
+   },
+   {
+    "address": "3cihPq7qYLH9vWX7jDfNezbnDMon28e7f9ScVnM4jPFS",
+    "dex": "raydium-launchlab",
+    "name": "ZKITTY / ZCAT",
+    "reserve_usd": 1785.9656,
+    "volume_24h_usd": 7.1517960403,
+    "created_at": "2026-10-02T22:25:20Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 4,
+     "sells": 5,
+     "buyers": 1,
+     "sellers": 1
+    }
+   },
+   {
+    "address": "6owCzNxLMCkk5N5VXiv5QvUpLkeRxaPHEedYcokhNHM5",
+    "dex": "stonkfun",
+    "name": "ZKIT / ZCAT",
+    "reserve_usd": 1593.1655,
+    "volume_24h_usd": 977.2875889957,
+    "created_at": "2026-12-10T19:53:50Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 8,
+     "sells": 7,
+     "buyers": 7,
+     "sellers": 7
+    }
+   },
+   {
+    "address": "kLxx14Lozunz5JtFYfm4aLmJczxdAxF4dM6ZAeXXsMo",
+    "dex": "raydium",
+    "name": "ZCULT / ZCAT",
+    "reserve_usd": 1173.7184,
+    "volume_24h_usd": 18.7273247462,
+    "created_at": "2026-09-16T15:07:54Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 10,
+     "sells": 0,
+     "buyers": 3,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "137TFSYs5XLVGrYKryHFxjvcf82fQjJYAspBkP6gQSgX",
+    "dex": "pump-fun",
+    "name": "A Cat / ZCAT",
+    "reserve_usd": 1030.0738,
+    "volume_24h_usd": 27.6639159303,
+    "created_at": "2026-10-26T02:23:41Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 1,
+     "sells": 0,
+     "buyers": 1,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "5aYVB7JPb7Z8uLK8QRmAuK9PNa3eQoh2MSuzstnaiH3",
+    "dex": "meteora",
+    "name": "ZCAT / SOL",
+    "reserve_usd": 1015.61,
+    "volume_24h_usd": 836.2261338198,
+    "created_at": "2026-09-05T04:26:45Z",
+    "price_change_24h_pct": 5.81,
+    "transactions_24h": {
+     "buys": 15,
+     "sells": 10,
+     "buyers": 13,
+     "sellers": 5
+    }
+   },
+   {
+    "address": "5XLqd76PToFkfMsSN4vNdeYbhEAcPJR5Zd41Tka8uKnj",
+    "dex": "pump-fun",
+    "name": "ZCAT / ZCAT",
+    "reserve_usd": 885.6718,
+    "volume_24h_usd": 24.9553992627,
+    "created_at": "2026-10-23T21:21:29Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 1,
+     "sells": 0,
+     "buyers": 1,
+     "sellers": 0
+    }
+   },
+   {
+    "address": "C78UyLuDqnrzFXHCG2DdrZCq2VFQKLNNDZ3YJf2kqkEK",
+    "dex": "meteora-damm-v2",
+    "name": "ZCAT / SOL",
+    "reserve_usd": 754.7307,
+    "volume_24h_usd": 36.6905491799,
+    "created_at": "2026-09-03T22:05:17Z",
+    "price_change_24h_pct": 3.78,
+    "transactions_24h": {
+     "buys": 19,
+     "sells": 3,
+     "buyers": 6,
+     "sellers": 2
+    }
+   },
+   {
+    "address": "J6nHiirmZrDS6XRH6uWXHiNYeKyT5zMfkjHXa4GC4vAj",
+    "dex": "meteora",
+    "name": "ZCAT / STONK",
+    "reserve_usd": 736.3778,
+    "volume_24h_usd": 315.9451510055,
+    "created_at": "2026-09-06T02:18:06Z",
+    "price_change_24h_pct": -1.13,
+    "transactions_24h": {
+     "buys": 33,
+     "sells": 11,
+     "buyers": 23,
+     "sellers": 7
+    }
+   },
+   {
+    "address": "6hLcWmWt6PPHYBhCYsKBpKghJ9mvTPEKGZvQX967csMM",
+    "dex": "meteora",
+    "name": "ZCAT / STONK",
+    "reserve_usd": 328.063,
+    "volume_24h_usd": 25.6587354341,
+    "created_at": "2026-09-07T14:06:57Z",
+    "price_change_24h_pct": 3.1,
+    "transactions_24h": {
+     "buys": 7,
+     "sells": 3,
+     "buyers": 6,
+     "sellers": 3
+    }
+   },
+   {
+    "address": "EWjoYbT8sGiRp2AgrTHSjmxhtmWG8tBLYKjm7sRgd1Y6",
+    "dex": "orca",
+    "name": "AVEN / ZCAT",
+    "reserve_usd": 308.6877,
+    "volume_24h_usd": 146.1101367152,
+    "created_at": "2026-10-06T16:13:24Z",
+    "price_change_24h_pct": null,
+    "transactions_24h": {
+     "buys": 27,
+     "sells": 12,
+     "buyers": 12,
+     "sellers": 11
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": "anonymous-cat",
+  "onchain": {
+   "program": "token-2022",
+   "decimals": 9,
+   "supply": 964926056.1486578,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [
+    "transferFeeConfig",
+    "metadataPointer",
+    "tokenMetadata"
+   ],
+   "extension_details": {
+    "transferFeeConfig": {
+     "newerTransferFee": {
+      "epoch": 1025,
+      "maximumFee": 1000000000000000000,
+      "transferFeeBasisPoints": 300
+     },
+     "olderTransferFee": {
+      "epoch": 1025,
+      "maximumFee": 1000000000000000000,
+      "transferFeeBasisPoints": 300
+     },
+     "transferFeeConfigAuthority": null,
+     "withdrawWithheldAuthority": "5KXDF6QnqhBj72hDtJNkkpFaQVUfbFXNybMsp3DiK6tD",
+     "withheldAmount": 1775886787859
+    },
+    "metadataPointer": {
+     "authority": null,
+     "metadataAddress": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR"
+    },
+    "tokenMetadata": {
+     "additionalMetadata": [],
+     "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+     "name": "Anonymous Cat",
+     "symbol": "ZCAT",
+     "updateAuthority": null,
+     "uri": "https://gateway.irys.xyz/GNy6d9dhhEuxFBqKb8Egm5beiRML4fDUS6zuKQuTs7Ys"
+    }
+   },
+   "transfer_fee_bps": 300,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:28:43Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:46:18.165106Z"
+   }
+  },
+  "warnings": [
+   "Only the first page of pools (20) was fetched; the token-endpoint aggregate is meant to cover all pools, though it does not always (see scoring.total_liquidity).",
+   "Reserve inconsistency as returned: token total_reserve_usd ($398,646) is less than the deepest pool's reserve ($518,081). Both kept verbatim.",
+   "transactions_24h buys/sells are summed across the 20 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

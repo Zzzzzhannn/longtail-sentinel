@@ -1,0 +1,125 @@
+{
+ "address": "vKtYHkNvmhQnNkx4y5aDhswiNiEiPcMiYzupHDQpump",
+ "kind": "dataset",
+ "dataset_row": {
+  "address": "vKtYHkNvmhQnNkx4y5aDhswiNiEiPcMiYzupHDQpump",
+  "symbol": "mooncat",
+  "name": "Moon Cat",
+  "label": "dead",
+  "objective_label": "dead",
+  "tags": [],
+  "label_reason": "earliest returned pool 869d old (>= 90d); liquidity $1,205.99, 24h volume $321.58; dead: volume < $1,000 and liquidity < $50,000",
+  "pool_created_at": "2024-07-24T13:31:49Z",
+  "age_days_at_collection": 869,
+  "pool_count_returned": 1,
+  "liquidity_usd_at_collection": 1205.9929543582368,
+  "volume_24h_at_collection": 321.5784144026,
+  "price_usd": 1.300410678e-06,
+  "fdv_usd": 1298.1165148224,
+  "collected_at": "2026-12-11T04:31:33Z",
+  "discovery": [
+   "search 'moon' p4"
+  ],
+  "source": "GeckoTerminal (CoinGecko onchain data, public tier): GET /networks/solana/tokens/vKtYHkNvmhQnNkx4y5aDhswiNiEiPcMiYzupHDQpump + /pools; discovered via search 'moon' p4"
+ },
+ "documented_case": null,
+ "provenance": {
+  "market_cache": {
+   "token": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/vKtYHkNvmhQnNkx4y5aDhswiNiEiPcMiYzupHDQpump",
+    "fetched_at": "2026-12-11T04:31:33Z"
+   },
+   "pools": {
+    "recorded_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/vKtYHkNvmhQnNkx4y5aDhswiNiEiPcMiYzupHDQpump/pools?page=1&include_inactive_source=true",
+    "fetched_at": "2026-12-11T04:31:36Z"
+   }
+  },
+  "pools_query_note": "collector used include_inactive_source=true&page=1; product asks include=dex&page=1"
+ },
+ "phases": {
+  "market_mint": {
+   "at": "2026-12-11T04:43:42Z",
+   "ohlcv_requested": false,
+   "ohlcv_candles": 0,
+   "geckoterminal_429": false,
+   "solana_rpc_429": false
+  }
+ },
+ "snapshot": {
+  "address": "vKtYHkNvmhQnNkx4y5aDhswiNiEiPcMiYzupHDQpump",
+  "network": "solana",
+  "name": "Moon Cat",
+  "symbol": "mooncat",
+  "price_usd": 1.300410678e-06,
+  "fdv_usd": 1298.1165148224,
+  "market_cap_usd": null,
+  "total_reserve_usd": 1205.9929543582368,
+  "volume_24h_usd": 321.5784144026,
+  "price_change_pct": {
+   "m5": 0.0,
+   "h1": 0.0,
+   "h6": 19.07,
+   "h24": 19.07
+  },
+  "transactions_24h": {
+   "buys": 9,
+   "sells": 4,
+   "buyers": null,
+   "sellers": null
+  },
+  "pools": [
+   {
+    "address": "J2twZKaGhFkSCByz76ZK9UfLw4YkXVHUS6LtyQW18k6R",
+    "dex": "raydium",
+    "name": "mooncat / SOL",
+    "reserve_usd": 2355.433,
+    "volume_24h_usd": 321.5784144026,
+    "created_at": "2024-07-24T13:31:49Z",
+    "price_change_24h_pct": 19.07,
+    "transactions_24h": {
+     "buys": 9,
+     "sells": 4,
+     "buyers": 7,
+     "sellers": 3
+    }
+   }
+  ],
+  "ohlcv_daily": [],
+  "coingecko_coin_id": null,
+  "onchain": {
+   "program": "spl-token",
+   "decimals": 6,
+   "supply": 997995566.354934,
+   "mint_authority": null,
+   "freeze_authority": null,
+   "mint_authority_verified": true,
+   "freeze_authority_verified": true,
+   "extensions": [],
+   "extension_details": {},
+   "transfer_fee_bps": null,
+   "permanent_delegate": null,
+   "transfer_hook_program": null,
+   "largest_accounts": [],
+   "holder_count": null
+  },
+  "holder_count_source": null,
+  "sources": {
+   "market": {
+    "label": "GeckoTerminal (CoinGecko onchain data, public tier)",
+    "fetched_at": "2026-12-11T04:31:36Z"
+   },
+   "onchain": {
+    "label": "Solana JSON-RPC (https://api.mainnet-beta.solana.com)",
+    "fetched_at": "2026-12-11T04:43:42.356590Z"
+   }
+  },
+  "warnings": [
+   "Reserve inconsistency as returned: token total_reserve_usd ($1,206) is less than the deepest pool's reserve ($2,355). Both kept verbatim.",
+   "price_change_pct is from the deepest pool (mooncat / SOL), the token endpoint does not carry it in this tier.",
+   "transactions_24h buys/sells are summed across the 1 returned pools; unique buyers/sellers are left null at token level (summing would double-count) - per-pool buyers/sellers are in pools[].",
+   "Daily OHLCV not requested this run; drawdown and volatility are unverified.",
+   "Holder count not provided by this API tier (left null, not estimated).",
+   "getTokenLargestAccounts not requested this run; holder concentration is unverified."
+  ]
+ }
+}

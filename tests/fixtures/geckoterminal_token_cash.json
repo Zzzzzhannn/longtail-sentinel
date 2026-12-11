@@ -1,0 +1,48 @@
+{
+ "_fixture": {
+  "recorded": "2026-12-11",
+  "source": "GET api.geckoterminal.com/api/v2/networks/solana/tokens/{address}",
+  "note": "Real public API response, trimmed where noted. No keys, public data only."
+ },
+ "payload": {
+  "data": {
+   "id": "solana_CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+   "type": "token",
+   "attributes": {
+    "address": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+    "name": "CASH",
+    "symbol": "CASH",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/69679/large/cash.jpg?1759283906",
+    "coingecko_coin_id": "cash-4",
+    "total_supply": "137496917168684.0",
+    "normalized_total_supply": "137496917.168684",
+    "price_usd": "0.9993744825",
+    "fdv_usd": "137410910.438733",
+    "total_reserve_in_usd": "436138.538465977633929584641",
+    "volume_usd": {
+     "h24": "7174144.43432459"
+    },
+    "market_cap_usd": "137410910.438733"
+   },
+   "relationships": {
+    "top_pools": {
+     "data": [
+      {
+       "id": "solana_3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
+       "type": "pool"
+      },
+      {
+       "id": "solana_4FXYufEqW2iFMLdfq5Z6PyvKHXrXT5nsNfWN92hTAbuw",
+       "type": "pool"
+      },
+      {
+       "id": "solana_AV3uusRwX13kvqN83FKW89jVTJCpuooWeURPHo29JDXS",
+       "type": "pool"
+      }
+     ]
+    }
+   }
+  }
+ }
+}
